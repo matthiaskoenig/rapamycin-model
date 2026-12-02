@@ -1,24 +1,23 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Leelahavanichkul2005	all	12.0	NA	species	12.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
-Leelahavanichkul2005	all	12.0	NA	healthy	12.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
-Leelahavanichkul2005	all	12.0	NA	sex	12.0	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
-Leelahavanichkul2005	all	12.0	NA	age	12.0	NA	NA	35.7	NA	0.34	NA	20.0	41.0	years	NA
-Leelahavanichkul2005	all	12.0	NA	weight	12.0	NA	NA	64.73	NA	1.39	NA	45.0	86.0	kg	NA
-Leelahavanichkul2005	all	12.0	NA	height	12.0	NA	NA	160.0	NA	7.0	NA	145.0	170.0	cm	NA
-Leelahavanichkul2005	all	12.0	NA	bmi	12.0	NA	NA	25.12	NA	4.64	NA	18.03	32.85	kg/m^2	NA
-Leelahavanichkul2005	all	12.0	NA	overnight fast	12.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
-Leelahavanichkul2005	all	12.0	NA	body surface area	12.0	NA	NA	1.69	NA	0.16	NA	1.41	2.02	m^2	NA
-Leelahavanichkul2005	all	12.0	NA	blood pressure systolic	12.0	NA	NA	120.66	NA	11.62	NA	110.0	150.0	mmHg	NA
-Leelahavanichkul2005	all	12.0	NA	blood pressure diastolic	12.0	NA	NA	78.0	NA	7.74	NA	70.0	90.0	mmHg	NA
-Leelahavanichkul2005	all	12.0	NA	blood urea nitrogen	12.0	NA	NA	11.13	NA	2.94	NA	NA	NA	mg/dl	NA
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	creatinine	NA	0.8	NA	0.17	NA	NA	NA	mg/dl	NA
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	got	NA	22.37	NA	6.52	NA	NA	NA	IU/l	NA
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	alt	NA	22.33	NA	11.96	NA	NA	NA	IU/l	NA
-Leelahavanichkul2005	all	12.0	NA	hematocrit	12.0	NA	NA	39.78	NA	4.95	NA	NA	NA	percent	NA
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	haemoglobin	NA	13.18	NA	1.8	NA	NA	NA	g/dl	NA
-Leelahavanichkul2005	all	12.0	NA	blood urea nitrogen	12.0	NA	NA	12.3	NA	3.24	NA	NA	NA	mg/dl	post dose
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	creatinine	NA	0.88	NA	0.12	NA	NA	NA	mg/dl	post dose
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	got	NA	21.6	NA	4.89	NA	NA	NA	IU/l	post dose
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	alt	NA	21.93	NA	9.8	NA	NA	NA	IU/l	post dose
-Leelahavanichkul2005	all	12.0	NA	hematocrit	12.0	NA	NA	38.17	NA	3.83	NA	NA	NA	percent	post dose
-Leelahavanichkul2005	all	12.0	NA	concentration	12.0	haemoglobin	NA	12.85	NA	1.32	NA	NA	NA	g/dl	post dose
+Leelahavanichkul2005	all	12	NA	age	12	NA	NA	35.7	NA	0.34	NA	20.0	41.0	years	SD 0.34 years as printed in Table 1, implausibly small for the range 20-41 years.
+Leelahavanichkul2005	all	12	NA	blood pressure diastolic	12	NA	NA	78.0	NA	7.74	NA	70.0	90.0	mmHg	NA
+Leelahavanichkul2005	all	12	NA	blood pressure systolic	12	NA	NA	120.66	NA	11.62	NA	110.0	150.0	mmHg	NA
+Leelahavanichkul2005	all	12	NA	bmi	12	NA	NA	25.12	NA	4.64	NA	18.03	32.85	kg/m^2	As printed in Table 1; the inclusion criterion was a BMI of 18-24 kg/m^2.
+Leelahavanichkul2005	all	12	NA	body surface area	12	NA	NA	1.69	NA	0.16	NA	1.41	2.02	m^2	NA
+Leelahavanichkul2005	all	12	NA	height	12	NA	NA	160.0	NA	7.0	NA	145.0	170.0	cm	NA
+Leelahavanichkul2005	all	12	NA	weight	12	NA	NA	64.73	NA	1.39	NA	45.0	86.0	kg	SD 1.39 kg as printed in Table 1, implausibly small for the range 45-86 kg.
+Leelahavanichkul2005	all	12	NA	blood urea nitrogen	12	NA	NA	11.13	NA	2.94	NA	NA	NA	mg/dl	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	concentration	12	alt	NA	22.33	NA	11.96	NA	NA	NA	IU/l	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	concentration	12	ast	NA	22.37	NA	6.52	NA	NA	NA	IU/l	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	concentration	12	creatinine	NA	0.8	NA	0.17	NA	NA	NA	mg/dl	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	concentration	12	haemoglobin	NA	13.18	NA	1.8	NA	NA	NA	g/dl	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	hematocrit	12	NA	NA	39.78	NA	4.95	NA	NA	NA	percent	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	neutrophil fraction	12	NA	NA	55.86	NA	7.18	NA	NA	NA	percent	Pre dosing laboratory value, Table 2 (before the drug administration).
+Leelahavanichkul2005	all	12	NA	platelet count	12	NA	NA	2.54	NA	0.9	NA	NA	NA	1e5/µl	Pre dosing laboratory value, Table 2 (before the drug administration). Printed as Platelet (x 10^5) without a volume; per µl assumed.
+Leelahavanichkul2005	all	12	NA	white blood cell count	12	NA	NA	6.95	NA	0.79	NA	NA	NA	1e3/µl	Pre dosing laboratory value, Table 2 (before the drug administration). Printed as Total WBC (x 10^3) without a volume; per µl assumed.
+Leelahavanichkul2005	all	12	NA	ethnicity	12	NA	thai	NA	NA	NA	NA	NA	NA	NA	Twelve healthy Thai volunteers.
+Leelahavanichkul2005	all	12	NA	healthy	12	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Leelahavanichkul2005	all	12	NA	medication	12	NA	N	NA	NA	NA	NA	NA	NA	NA	Inclusion criterion: not taking any medications; no psychoactive, recreational or prescription drugs within 30 days of the study.
+Leelahavanichkul2005	all	12	NA	overnight fast	12	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Leelahavanichkul2005	all	12	NA	sex	12	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Leelahavanichkul2005	all	12	NA	species	12	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

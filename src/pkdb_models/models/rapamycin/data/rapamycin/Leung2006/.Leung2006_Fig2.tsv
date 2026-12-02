@@ -1,34 +1,23 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	0.0	hr	NA	NA	NA	NA	NA	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	0.5	hr	NA	74.1942707212286	NA	45.453752471689185	18.5564167417347	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	1.0	hr	NA	151.549865600027	NA	37.53622430333593	15.324099402305	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	2.0	hr	NA	111.249046219393	NA	42.73100454527383	17.4448595554116	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	4.0	hr	NA	61.2402615762105	NA	23.522519830023715	9.6030285080095	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	12.0	hr	NA	23.4622884814226	NA	6.9009276675623425	2.8172919228971	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	24.0	hr	NA	17.4076738333023	NA	6.301006395521205	2.5723750891734	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	48.0	hr	NA	11.006941712522	NA	3.2374552320131555	1.32168556392266	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	72.0	hr	NA	8.70592286202534	NA	2.7596283937691455	1.12661357407179	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	96.0	hr	NA	6.39080484186031	NA	2.1702847377477665	0.886015034005339	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP40_B2	144.0	hr	NA	3.40727673124321	NA	1.2333223083374516	0.50350172396971	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	0.0	hr	NA	NA	NA	NA	NA	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	0.5	hr	NA	0.605909005547453	NA	0.4327086523648254	0.176652567596862	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	1.0	hr	NA	2.0866251828387	NA	1.0811531846460716	0.44137893936132	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	2.0	hr	NA	1.45223546029667	NA	0.9401951876540332	0.38383307806211	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	4.0	hr	NA	0.39556897523163	NA	0.14402676210593143	0.058798679410792	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	12.0	hr	NA	0.131938143966414	NA	0.01769307909752375	0.00722316929460598	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	24.0	hr	NA	0.12778547200855	NA	0.035210549912111394	0.014374646807912	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	48.0	hr	NA	NA	NA	NA	NA	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	72.0	hr	NA	NA	NA	NA	NA	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	96.0	hr	NA	NA	NA	NA	NA	ng/ml
-Leung2006	NA	all	6.0	RAP40	concentration	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_P2	144.0	hr	NA	NA	NA	NA	NA	ng/ml
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	0.0	hr	NA	NA	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	0.5	hr	NA	158.876263377512	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	1.0	hr	NA	85.1807290999349	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	2.0	hr	NA	93.2432752428711	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	4.0	hr	NA	159.554745843957	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	12.0	hr	NA	204.388524439085	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	24.0	hr	NA	154.133988462044	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	48.0	hr	NA	NA	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	72.0	hr	NA	NA	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	96.0	hr	NA	NA	NA	NA	NA	dimensionless
-Leung2006	NA	all	6.0	RAP40	bp_ratio	rapamycin	plasma	LC MS/MS	rapamycin_RAP40_BP2	144.0	hr	NA	NA	NA	NA	NA	dimensionless
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	0.5	hr	NA	74.03	NA	44.11531026752505	18.010000000000005	0.5959112558087943	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	1.0	hr	NA	150.7	NA	30.863570759068097	12.600000000000023	0.20480139853396218	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	2.0	hr	NA	110.5	NA	38.4569889616959	15.700000000000003	0.3480270494271122	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	4.0	hr	NA	60.7	NA	21.531014839064113	8.789999999999992	0.35471194133548783	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	12.0	hr	NA	23.45	NA	6.442158023519755	2.629999999999999	0.27471889226097035	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	24.0	hr	NA	17.38	NA	5.682816203256974	2.3200000000000003	0.3269744650895842	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	48.0	hr	NA	10.97	NA	2.865902999056318	1.17	0.26124913391579924	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	72.0	hr	NA	8.658	NA	2.5425703530089394	1.0380000000000003	0.29366716943970195	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	96.0	hr	NA	6.439	NA	2.2020912787620768	0.899	0.34199274402268626	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_blood	144.0	hr	NA	3.38	NA	1.2712851765044697	0.5190000000000001	0.37611987470546443	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_bp_ratio	0.5	hr	NA	162.2	NA	92.10081432864747	37.599999999999994	0.5678225297697131	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma ratio of sirolimus (inset of Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_bp_ratio	1.0	hr	NA	84.29	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma ratio of sirolimus (inset of Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_bp_ratio	2.0	hr	NA	93.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma ratio of sirolimus (inset of Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_bp_ratio	4.0	hr	NA	160.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma ratio of sirolimus (inset of Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_bp_ratio	12.0	hr	NA	205.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma ratio of sirolimus (inset of Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_bp_ratio	24.0	hr	NA	150.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma ratio of sirolimus (inset of Figure 2). Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	plasma	LC MS/MS	rapamycin_plasma	0.5	hr	NA	0.6047	NA	0.4320899906269526	0.1764	0.7145526552454979	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2); not detectable after 24 h. Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	plasma	LC MS/MS	rapamycin_plasma	1.0	hr	NA	2.083	NA	1.0557300791395487	0.4309999999999996	0.5068315310319484	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2); not detectable after 24 h. Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	plasma	LC MS/MS	rapamycin_plasma	2.0	hr	NA	1.45	NA	0.8940637561158599	0.365	0.6165956938730068	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2); not detectable after 24 h. Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	plasma	LC MS/MS	rapamycin_plasma	4.0	hr	NA	0.3939	NA	0.14623453764415578	0.05970000000000003	0.37124787419181465	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2); not detectable after 24 h. Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	plasma	LC MS/MS	rapamycin_plasma	12.0	hr	NA	0.1297	NA	0.021555509736491972	0.008800000000000002	0.16619514060518095	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2); not detectable after 24 h. Error bar type not stated; SEM inferred.
+Leung2006	all	NA	6	RAP42	concentration	sample mean	NA	rapamycin	plasma	LC MS/MS	rapamycin_plasma	24.0	hr	NA	0.127	NA	0.03723224409030428	0.015199999999999991	0.2931672763016085	NA	NA	NA	NA	NA	ng/ml	Unchanged sirolimus by LC/MS/MS (Figure 2); not detectable after 24 h. Error bar type not stated; SEM inferred.

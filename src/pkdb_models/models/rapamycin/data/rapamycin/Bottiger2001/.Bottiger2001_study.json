@@ -1,0 +1,23 @@
+{
+  "study": "Bottiger2001",
+  "collected": "2025-07-30",
+  "dating": "git",
+  "dating_commit": "d0645710e2d3bbd430c633b7fffe9a1fcdff3003",
+  "updated": "2026-10-25",
+  "released": "2025-08-12",
+  "pkdb_id": "PKDB01038",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Bottiger2001_Fig1.tsv": "eb4d9856b6a9c042dc3e495dd8b25d602378d38e698f77172c9d4c2486120394",
+    ".Bottiger2001_Fig2.tsv": "4ee568bc84cd198d46502ecb5dcdb1aa8eeadffea193a347fee859c5e32dd85d",
+    ".Bottiger2001_Fig3.tsv": "2a00ad0f5b1be2f859559eb9c03a76ccf9bd1ad37f558b0b15af6ffbb25d4e03",
+    ".Bottiger2001_Tab1.tsv": "7796bccb91fac08f0030e7a6c70cfcfb4cd0d5d79ca2f62f2fb8c7e13c5e4501",
+    ".Bottiger2001_Tab2.tsv": "8e6f5bd8d8bb967e65dd128798d889c703877cbed23f4172fce557eec3868224",
+    ".Bottiger2001_TabGroups.tsv": "9764b9dbcd482a03f15e35368e17bd3bc033110082830e80cfaad885055c0ac5",
+    ".Bottiger2001_TabIndividuals.tsv": "5123397e24784ec50699d5e2c929ac83f4121657a638f03651a417a887099df4",
+    ".Bottiger2001_TabInterventions.tsv": "743775c58b82b68f7e17b387f5c96d916cc6e015ecd5e4b5f4e9d53b758724c4"
+  },
+  "versions": {}
+}

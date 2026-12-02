@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -253,21 +253,19 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1_CYP3A4</span>
       <span class="exp">
-<a href="Zhang2017_Fig1_CYP3A4.svg">svg</a>      </span>
+<a href="Zhang2017_Fig1_CYP3A4.svg">svg</a><a href="Zhang2017_Fig1_CYP3A4.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Zhang2017_Fig1_CYP3A4.svg" alt="Fig1_CYP3A4">
-    </figure>
+    <figure data-figure="Fig1_CYP3A4">
+  <img loading="lazy" src="Zhang2017_Fig1_CYP3A4.svg" alt="Fig1_CYP3A4" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1_CYP3A4">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Zhang2017 (5 mg, CYP3A4)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"CYP3A4 *1/*1","legend":"CYP3A4 *1/*1","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0355345,0.0538833,0.085573,0.14187,0.253408,0.675166,0.790799,0.910685,1.03688,1.17569,1.25141,1.32713,1.40916,1.45332,1.49749,1.54166,1.58583,1.68047,1.90763,2.93765,3.61088,4.18929,4.8151,5.21353,5.61212,6.02495,6.46099,6.89052,7.3534,7.83903,8.32466,8.87512,9.40939,9.94367,10.5265,11.1094,11.7408,12.3722,13.0523,13.7081,14.4368,15.1655,16.0057,16.886,17.7664,18.7568,19.7472,20.8476,21.948,23.1585,24.479,25.9096,27.4502,29.2109,31.0817,33.1725,35.5935,38.2345,41.2057,44.5622,48.3627,52.4937,56.7899,61.5818,66.539,71.6651,76.8898,82.3634,87.8467,93.4692,99.0917,105.089,110.918,117.125,123.333,129.541,136.313,150.0],"y":[0.0,0.000579509,0.00431085,0.0321652,0.222398,1.41997,10.7515,12.801,14.4236,15.6311,16.4726,16.7596,16.9489,17.0627,17.0908,17.099018641595915,17.0896,17.0646,16.9673,16.5654,14.0538,12.6048,11.5252,10.4967,9.90621,9.35998,8.83707,8.32807,7.86652,7.40964,6.971502116987841,6.57175,6.16064,5.80011,5.4737,5.15253,4.86397,4.58409,4.3344,4.09522,3.89029,3.688498318419737,3.51049,3.3307,3.16731,3.02558,2.88784,2.76928,2.65606,2.55881,2.46677,2.38064,2.30059,2.22634,2.15302,2.08523,2.01852,1.94988,1.88249,1.8133,1.74113,1.66502,1.58745,1.51138,1.43128,1.35311,1.27686,1.20362,1.13141,1.06343,0.997965,0.936535,0.875175,0.819397,0.763897,0.712158,0.663924,0.615024,0.526915]},{"id":"e1","kind":"curve","label":"CYP3A4 *1/*1 \u00b1 SD (n=18)","legend":"CYP3A4 *1/*1 \u00b1 SD (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,4.0,6.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[6.543627079327203,13.325721344092946,15.946672611573383,16.963986751288243,14.270838996473202,14.233646866634166,13.435109961266585,10.705863962784244,6.549096510185885,3.9751823480901134,2.869263428464603,2.1790212540989287,1.5620694532395931,1.3651699423270394],"yerr":[null,10.1818924865225,4.836070765246667,7.192301579166894,4.981557626087612,5.692583637716277,6.205616252260651,4.550566474423463,2.4798399513264404,1.3432922188923115,0.7110260116286662,0.4419300133815095,0.5294409071204224,0.34676191644044185],"error_cap":3.0},{"id":"e2","kind":"curve","label":"CYP3A4 *1/*1G","legend":"CYP3A4 *1/*1G","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.0,0.052658,0.0823638,0.136172,0.241693,0.649129,0.761334,0.879776,0.998217,1.12913,1.2725035018144386,1.35354,1.39718,1.44082,1.47822,1.51562,1.59666,1.78991,2.02679,2.7881,3.27487,3.92078,4.613501374572226,4.99264,5.37227,5.78002,6.18804,6.61122,7.05555,7.489504697413228,7.96581,8.44265,8.96955,9.49645,10.0234,10.5982,11.173,11.7957,12.4663,13.0911,13.8123,14.5335,15.3268,16.1214,16.9896,17.9663,18.9429,20.0281,21.1133,22.4156,23.7178,25.1286,26.7564,28.4927,30.446,32.6164,35.1124,37.9339,41.081,44.6621,48.4622,52.534,56.9315,61.6548,66.5409,71.5933,76.7414,82.1346,87.4162,98.5133,110.351,122.562,135.884,150.0],"y":[0.0,0.00371345,0.0260797,0.179446,1.12584,8.61598,10.2603,11.5813,12.5177,13.1838,13.5716,13.6709,13.6958,13.703590164557497,13.6981,13.6825,13.6191,13.3483,12.887,11.2466,10.3071,9.22155,8.22336,7.73733,7.28808,6.84347,6.43442,6.04478,5.67024,5.3356,5.00052,4.6957,4.39099,4.1166,3.86933,3.6272,3.41071,3.20176,3.00287,2.83889,2.6719,2.5256,2.38515,2.26282,2.14694,2.03511,1.9395046484088145,1.8488,1.77135,1.69235,1.62535,1.56324,1.50194,1.44576,1.39091,1.3374971086144596,1.28308,1.22796,1.17213,1.11384,1.05655,0.999282,0.941414,0.883265,0.827025,0.7727,0.721044,0.670642,0.624705,0.538191,0.459077,0.389635,0.325806,0.269542]},{"id":"e3","kind":"curve","label":"CYP3A4 *1/*1G \u00b1 SD (n=10)","legend":"CYP3A4 *1/*1G \u00b1 SD (n=10)","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,4.0,6.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[4.540721498877838,8.909702868793058,13.066470321391416,12.552343820675302,11.343599600906568,10.29565664838309,9.620728880421725,7.409984927342441,5.013280325067966,2.9578682083752526,2.1954295466749745,1.6966174523631714,1.535816185117919,1.2349974878904066],"yerr":[null,2.8441040465146648,4.265062183600261,null,2.460150000235186,2.625326812167382,2.6515800802890563,2.2676260340095773,null,null,null,null,null,null],"error_cap":3.0},{"id":"e4","kind":"curve","label":"CYP3A4 *1G/*1G","legend":"CYP3A4 *1G/*1G","axis":"y","style":{"color":"#00008b","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#00008b","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0503896,0.0797975,0.13088,0.233487,0.626575,0.738512,0.850812,0.969351,1.09413,1.23762,1.31249,1.34992,1.3936,1.43103,1.46846,1.54957,1.730496409026523,1.9551,2.67978,3.13909,3.74837,4.40452,5.13576,5.5157,5.9097,6.31804,6.74072,7.17401,7.61798,8.09366,8.58593,9.06406,9.59001,10.116,10.6897,11.3113,11.9329,12.5544,13.2486,13.967,14.7573,15.5476,16.4474,17.3124,18.2855,19.3668,20.448,21.6374,23.043,24.4487,26.0705,27.8005,29.7468,32.0174,34.5043,37.3155,40.4512,47.8054,56.0883,65.6703,75.7548,86.5106,97.5625,109.72,122.277,135.595,150.0],"y":[0.0,0.0024212,0.0181574,0.121996,0.780515,5.93995,7.10844,8.0013,8.66971,9.12158,9.39536,9.45836,9.47339,9.478863094160541,9.4743,9.46211,9.41325,9.22273,8.89657,7.72727,7.06415,6.30161,5.60106,4.93649,4.63177,4.34148,4.06576,3.80485,3.56089,3.33329,3.11213,2.90553,2.72433,2.54484,2.38392,2.22715,2.07678,1.94415,1.82696,1.71195,1.6081,1.50907,1.42353,1.33986,1.27091,1.20442,1.14173,1.08853,1.0387,0.988981,0.946907,0.905517,0.867683,0.830839,0.79339,0.757262,0.7208,0.68407,0.608811,0.536258,0.463843,0.398367,0.338727,0.286743,0.238732,0.197566,0.161639,0.130097]},{"id":"e5","kind":"curve","label":"CYP3A4 *1G/*1G \u00b1 SD (n=3)","legend":"CYP3A4 *1G/*1G \u00b1 SD (n=3)","axis":"y","style":{"color":"#00008b","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#00008b","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,4.0,6.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[3.715931325388584,7.477805869990099,9.6830803922107,9.200676590474941,7.581725056305056,7.23933868455156,5.57881947585569,5.500059671490668,3.642640951882245,2.5837591376413998,1.764438395010829,1.4318969988029604,1.0380979769778529,1.1102944643124557],"yerr":[2.1483924412903086,0.4616199644727646,1.3695454870139838,0.8149451979436264,0.9549626279258862,1.011844708856179,2.1013553359056436,1.972276767640748,1.338916674205366,0.5294409071204224,0.3631702090164881,null,null,null],"error_cap":3.0}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">Fig1_CYP3A5</span>
       <span class="exp">
-<a href="Zhang2017_Fig1_CYP3A5.svg">svg</a>      </span>
+<a href="Zhang2017_Fig1_CYP3A5.svg">svg</a><a href="Zhang2017_Fig1_CYP3A5.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Zhang2017_Fig1_CYP3A5.svg" alt="Fig1_CYP3A5">
-    </figure>
+    <figure data-figure="Fig1_CYP3A5">
+  <img loading="lazy" src="Zhang2017_Fig1_CYP3A5.svg" alt="Fig1_CYP3A5" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1_CYP3A5">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Zhang2017 (5 mg, CYP3A5)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"CYP3A5 *1/*1","legend":"CYP3A5 *1/*1","axis":"y","style":{"color":"#cc3333","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#cc3333","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0524385,0.0820014,0.135553,0.240635,0.636047,0.747858,0.859845,0.978054,1.10248,1.23936,1.32024,1.35757,1.40112,1.43844,1.482,1.57532,1.78685,2.73651,3.34392,3.87657,4.45595,4.82039,5.19915,5.59217,5.99922,6.42868,6.85157,7.30624,7.75042,8.22632,8.75154,9.27776,9.80397,10.378,10.9521,11.574,12.1959,12.8181,13.5372,14.2563,15.0473,15.8383,16.704,17.678,18.6519,19.7341,20.8163,22.0066,23.4135,24.8203,26.4435,28.175020173687102,30.1229,32.3955,34.8845,37.6981,40.8364,48.0888,56.5374,66.1233,76.2787,87.0093,98.0203,109.765,122.469,135.734,150.0],"y":[0.0,0.00283705,0.0199412,0.137318,0.862352,6.43818,7.70216,8.66819,9.3918,9.8808,10.1691,10.2456,10.2622,10.268576168673897,10.2641,10.2487,10.1845,9.92975,8.34093,7.44603,6.77052,6.12817,5.7654,5.41791,5.0861,4.77047,4.46559,4.19101,3.92157,3.68177,3.44809,3.21534,3.00586,2.81757,2.63368,2.46969,2.31183,2.17207,2.04808,1.92196,1.81176,1.70625,1.61475,1.52812,1.44474,1.37362,1.3063,1.24893,1.19501,1.14102,1.0952,1.05002,1.00864,0.968265,0.927161,0.88743,0.847236,0.806626,0.724095,0.641168,0.559396,0.484329,0.415974,0.35586,0.301288,0.251646,0.20852,0.170354]},{"id":"e1","kind":"curve","label":"CYP3A5 *1/*1 \u00b1 SD (n=2)","legend":"CYP3A5 *1/*1 \u00b1 SD (n=2)","axis":"y","style":{"color":"#cc3333","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#cc3333","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,4.0,6.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[2.760968697462699,7.661578746841815,9.120822899938185,8.64717018757632,7.3509150740686735,7.102602913084509,5.742902401616152,5.72211856435316,3.5835710986084783,2.4503050246895586,1.855230947264951,1.443929746692061,0.8007246777110519,0.9691831481584591],"yerr":[null,0.34785580261217885,1.470183014813736,null,1.2382791464056164,1.3804843487313487,2.8987983551014866,2.7084621612193507,1.8967986217909345,0.763532547872014,0.41020731440115393,null,null,null],"error_cap":3.0},{"id":"e2","kind":"curve","label":"CYP3A5 *1/*3","legend":"CYP3A5 *1/*3","axis":"y","style":{"color":"#ff6666","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff6666","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0348539,0.0533036,0.0834627,0.137262,0.245225,0.653545,0.765983,0.88499,1.004,1.13553,1.27959,1.36102,1.3986,1.44244,1.48003,1.51761,1.59903,1.7932,2.02495,2.7839,3.27319,3.92245,4.61876,5.37647,5.78606,6.19576,6.62005,7.06557,7.50105,7.97906,8.45764,8.98661,9.51557,10.0445,10.6216,11.1986,11.8238,12.497,13.1467,13.8686,14.5906,15.3847,16.2167,17.086,18.064,19.0419,20.1285,21.2151,22.5191,23.823,25.2356,26.8655,28.6041,30.4513,32.6245,35.1237,37.8403,40.9914,44.4686,48.2722,52.3476,56.749,61.4764,66.3669,71.4207,76.5572,81.9383,87.204,92.7279,98.6202,110.591,122.755,136.024,150.0],"y":[0.0,0.000500766,0.00389309,0.0273681,0.184249,1.17978,8.89869,10.5956,11.9617,12.9277,13.612,14.0072,14.1065,14.1283,14.1371978442163,14.1321,14.1165,14.0518,13.7734,13.3123,11.6416,10.6772,9.56397,8.54047,7.58668,7.12998,6.70971,6.30964,5.92473,5.58023,5.23496,4.92056,4.60592,4.32231,4.06652,3.8158,3.59143,3.37466,3.16813,2.99195,2.8194,2.66801,2.52248,2.39013,2.27045,2.1548,2.05579,1.96175,1.88137,1.79931,1.72966,1.66507,1.60133,1.5429,1.48884,1.43298,1.37614,1.32072,1.2623,1.20309,1.14303,1.08295,1.02216,0.960965,0.901668,0.844305,0.789774,0.736434,0.687735,0.640109,0.59294,0.507547,0.433373,0.364765,0.304215]},{"id":"e3","kind":"curve","label":"CYP3A5 *1/*3 \u00b1 SD (n=14)","legend":"CYP3A5 *1/*3 \u00b1 SD (n=14)","axis":"y","style":{"color":"#ff6666","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff6666","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,4.0,6.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[5.253935282849977,9.453364296146054,14.247867386866737,12.910044598833109,11.38626116160429,10.2748728111201,9.247713695859611,7.392482748594658,5.1686121614545355,3.1722698980355886,2.2446544244031132,1.6856785906458074,1.443929746692061,1.0698206759582087],"yerr":[null,2.138547465744681,5.089852357089516,null,4.105354802526747,3.213837572561571,3.0825712319532026,2.9348965987687885,2.1560496444924637,1.0960739440798828,0.8641700756717638,0.5272531347769498,0.5053754113422213,0.5633513784442512],"error_cap":3.0},{"id":"e4","kind":"curve","label":"CYP3A5 *3/*3","legend":"CYP3A5 *3/*3","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.035297,0.0535043,0.0849565,0.140864,0.2499,0.671175,0.792535,0.911875,1.0374963709461622,1.17568,1.25105,1.32642,1.40808,1.45205,1.49601,1.5337,1.57139,1.65932,1.86031,2.10215,2.88519,3.413499951138941,4.09276,4.81919,5.21102,5.60783,6.03298,6.45871,6.90589,7.3534987104088705,7.83343,8.31335,8.82599,9.35469,9.88339,10.4602,11.0369,11.6618,12.2866,12.9366,13.6592,14.3819,15.1045,15.9369,16.8078,17.6786,18.6583,19.638,20.7265,21.81504828385655,23.1213,24.4275,25.8427,27.4755,29.2171,31.0677,33.2447,35.6395,38.3609,41.2999,44.7844,48.5441,52.6308,56.8809,61.7849,66.6889,71.8388,76.9902,82.3869,87.6642,93.1906,99.0855,104.612,110.696,116.779,123.416,136.137,142.794,150.0],"y":[0.0,0.000562718,0.00418681,0.0312601,0.216287,1.3525040766828949,10.4057,12.4804,14.0262,15.1769,15.9805,16.2554,16.4373,16.5472,16.5747,16.583141289353964,16.5768,16.5593,16.4812,16.1612,15.631,13.7392,12.5958,11.3148,10.1362,9.56898,9.03766,8.51229,8.02785,7.56007,7.13035,6.70865,6.32375,5.949495692932795,5.59958,5.2827,4.97083,4.69055,4.41862,4.17596,3.95091,3.72952,3.53457,3.36256,3.18895,3.03135,2.89454,2.76151,2.64692,2.53743,2.44331,2.34672,2.26433,2.18762,2.11163,2.04179,1.97704,1.91001,1.84451,1.7774993884197445,1.71142,1.63912,1.5665040433585065,1.49247,1.41988,1.34092,1.26657,1.19302,1.12376,1.05553,0.992828,0.93116,0.869601,0.815593,0.760012,0.708219,0.655737,0.565773,0.523726,0.481725]},{"id":"e5","kind":"curve","label":"CYP3A5 *3/*3 \u00b1 SD (n=15)","legend":"CYP3A5 *3/*3 \u00b1 SD (n=15)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,4.0,6.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[6.196865162886762,13.610131748744411,15.28049593298591,17.319499757102577,14.580408783074606,14.848410895150026,14.2106752570277,11.223272122015565,6.570974233620614,4.015656136444361,2.861606225262448,2.1024492220773796,1.459244153096371,1.195617585707896],"yerr":[null,10.944331148222778,4.479463873260599,7.0774435311345725,4.3361647847631275,5.64882819084682,6.286563828969147,4.373356914602165,2.2807526680704155,1.2010870165665783,0.6158579146875984,0.4266156069771997,0.5961679635963433,0.43755446869456405],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -275,7 +273,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py">zhang2017.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py">zhang2017.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Zhang2017.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -380,23 +378,24 @@ class Zhang2017(RapamycinSimulationExperiment):
         )
 
     def f_cyp3a(self, group: str) -&gt; tuple[float, float]:
-        &#34;&#34;&#34;Get the activity of CYP3A4 and CYP3A5 of a group.
+        &#34;&#34;&#34;Get the activity of CYP3A4 and the CYP3A5 genotype of a group.
 
         Args:
             group: the group.
 
         Returns:
-            The activity of CYP3A4 and of CYP3A5, the genotype of the group for
-            its enzyme and the mean of the cohort for the other enzyme.
+            The activity of CYP3A4 (`f_cyp3a4`) and the fraction of functional
+            CYP3A5 alleles (`g_cyp3a5`), the genotype of the group for its
+            enzyme and the mean of the cohort for the other enzyme.
         &#34;&#34;&#34;
         if group in self.cyp3a4_groups:
             return (
                 self.cyp3a4_activity[self.genotypes[group]],
-                self.mean_activity(self.cyp3a5_groups, self.cyp3a5_activity),
+                self.mean_activity(self.cyp3a5_groups, self.cyp3a5_genotype),
             )
         return (
             self.mean_activity(self.cyp3a4_groups, self.cyp3a4_activity),
-            self.cyp3a5_activity[self.genotypes[group]],
+            self.cyp3a5_genotype[self.genotypes[group]],
         )
 
     def group_label(self, group: str) -&gt; str:
@@ -414,7 +413,7 @@ class Zhang2017(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith(&#34;rapamycin_&#34;):
-                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
+                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
 
                 dsets[self.to_sid(label)] = dset
 
@@ -424,7 +423,7 @@ class Zhang2017(RapamycinSimulationExperiment):
     def simulations(self) -&gt; dict[str, Simulation]:
         simulations = {}
         for group in self.groups:
-            f_cyp3a4, f_cyp3a5 = self.f_cyp3a(group)
+            f_cyp3a4, g_cyp3a5 = self.f_cyp3a(group)
             simulations[f&#34;rap_RAP5_{group}&#34;] = Simulation(
                 time_unit=&#34;hr&#34;,
                 end=150,
@@ -436,12 +435,12 @@ class Zhang2017(RapamycinSimulationExperiment):
                     # dose
                     &#34;PODOSE_rap&#34;: Q(5, &#34;mg&#34;),
                     # fasted
-                    &#34;GU__fed&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
-                    # CYP3A4 and CYP3A5 activity
+                    &#34;FED&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
+                    # the activity of CYP3A4 (the *1G alleles) and the
+                    # CYP3A5 genotype of the group
                     &#34;GU__f_cyp3a4&#34;: Q(f_cyp3a4, &#34;dimensionless&#34;),
                     &#34;LI__f_cyp3a4&#34;: Q(f_cyp3a4, &#34;dimensionless&#34;),
-                    &#34;GU__f_cyp3a5&#34;: Q(f_cyp3a5, &#34;dimensionless&#34;),
-                    &#34;LI__f_cyp3a5&#34;: Q(f_cyp3a5, &#34;dimensionless&#34;),
+                    &#34;g_cyp3a5&#34;: Q(g_cyp3a5, &#34;dimensionless&#34;),
                 },
             )
 
@@ -469,7 +468,7 @@ class Zhang2017(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_RAP5_{group}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -506,7 +505,7 @@ class Zhang2017(RapamycinSimulationExperiment):
                 plots[0].add_data(
                     task=f&#34;task_rap_RAP5_{group}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                     label=self.group_label(group),
                     color=self.colors[group],
                 )
@@ -534,11 +533,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py">zhang2017.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zhang2017.py">zhang2017.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -652,14 +650,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

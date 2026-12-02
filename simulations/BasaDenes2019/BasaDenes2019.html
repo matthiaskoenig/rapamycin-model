@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -201,15 +202,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <span class="sub">simulation experiment</span>
     <div class="badges">
 <span class="badge">models <b>1</b></span>
-<span class="badge">datasets <b>45</b></span>
+<span class="badge">datasets <b>53</b></span>
 <span class="badge">figures <b>3</b></span>
     </div>
   </div>
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,51 +236,59 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
+      <tr><td class="mono">rapamycin_A1</td><td><a href="datasets/BasaDenes2019_rapamycin_A1.tsv">datasets/BasaDenes2019_rapamycin_A1.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A2</td><td><a href="datasets/BasaDenes2019_rapamycin_A2.tsv">datasets/BasaDenes2019_rapamycin_A2.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A3</td><td><a href="datasets/BasaDenes2019_rapamycin_A3.tsv">datasets/BasaDenes2019_rapamycin_A3.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A4</td><td><a href="datasets/BasaDenes2019_rapamycin_A4.tsv">datasets/BasaDenes2019_rapamycin_A4.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A5</td><td><a href="datasets/BasaDenes2019_rapamycin_A5.tsv">datasets/BasaDenes2019_rapamycin_A5.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A6</td><td><a href="datasets/BasaDenes2019_rapamycin_A6.tsv">datasets/BasaDenes2019_rapamycin_A6.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A7</td><td><a href="datasets/BasaDenes2019_rapamycin_A7.tsv">datasets/BasaDenes2019_rapamycin_A7.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_A8</td><td><a href="datasets/BasaDenes2019_rapamycin_A8.tsv">datasets/BasaDenes2019_rapamycin_A8.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B1</td><td><a href="datasets/BasaDenes2019_rapamycin_B1.tsv">datasets/BasaDenes2019_rapamycin_B1.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B2</td><td><a href="datasets/BasaDenes2019_rapamycin_B2.tsv">datasets/BasaDenes2019_rapamycin_B2.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B3</td><td><a href="datasets/BasaDenes2019_rapamycin_B3.tsv">datasets/BasaDenes2019_rapamycin_B3.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B4</td><td><a href="datasets/BasaDenes2019_rapamycin_B4.tsv">datasets/BasaDenes2019_rapamycin_B4.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B5</td><td><a href="datasets/BasaDenes2019_rapamycin_B5.tsv">datasets/BasaDenes2019_rapamycin_B5.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B6</td><td><a href="datasets/BasaDenes2019_rapamycin_B6.tsv">datasets/BasaDenes2019_rapamycin_B6.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B7</td><td><a href="datasets/BasaDenes2019_rapamycin_B7.tsv">datasets/BasaDenes2019_rapamycin_B7.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_B8</td><td><a href="datasets/BasaDenes2019_rapamycin_B8.tsv">datasets/BasaDenes2019_rapamycin_B8.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C1</td><td><a href="datasets/BasaDenes2019_rapamycin_C1.tsv">datasets/BasaDenes2019_rapamycin_C1.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C2</td><td><a href="datasets/BasaDenes2019_rapamycin_C2.tsv">datasets/BasaDenes2019_rapamycin_C2.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C3</td><td><a href="datasets/BasaDenes2019_rapamycin_C3.tsv">datasets/BasaDenes2019_rapamycin_C3.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C4</td><td><a href="datasets/BasaDenes2019_rapamycin_C4.tsv">datasets/BasaDenes2019_rapamycin_C4.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C5</td><td><a href="datasets/BasaDenes2019_rapamycin_C5.tsv">datasets/BasaDenes2019_rapamycin_C5.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C6</td><td><a href="datasets/BasaDenes2019_rapamycin_C6.tsv">datasets/BasaDenes2019_rapamycin_C6.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C7</td><td><a href="datasets/BasaDenes2019_rapamycin_C7.tsv">datasets/BasaDenes2019_rapamycin_C7.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_C8</td><td><a href="datasets/BasaDenes2019_rapamycin_C8.tsv">datasets/BasaDenes2019_rapamycin_C8.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D1</td><td><a href="datasets/BasaDenes2019_rapamycin_D1.tsv">datasets/BasaDenes2019_rapamycin_D1.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D1_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D1_FD.tsv">datasets/BasaDenes2019_rapamycin_D1_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D1_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D1_late.tsv">datasets/BasaDenes2019_rapamycin_D1_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D2</td><td><a href="datasets/BasaDenes2019_rapamycin_D2.tsv">datasets/BasaDenes2019_rapamycin_D2.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D2_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D2_FD.tsv">datasets/BasaDenes2019_rapamycin_D2_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D2_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D2_late.tsv">datasets/BasaDenes2019_rapamycin_D2_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D3</td><td><a href="datasets/BasaDenes2019_rapamycin_D3.tsv">datasets/BasaDenes2019_rapamycin_D3.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D3_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D3_FD.tsv">datasets/BasaDenes2019_rapamycin_D3_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D3_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D3_late.tsv">datasets/BasaDenes2019_rapamycin_D3_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D4</td><td><a href="datasets/BasaDenes2019_rapamycin_D4.tsv">datasets/BasaDenes2019_rapamycin_D4.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D4_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D4_FD.tsv">datasets/BasaDenes2019_rapamycin_D4_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D4_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D4_late.tsv">datasets/BasaDenes2019_rapamycin_D4_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D5</td><td><a href="datasets/BasaDenes2019_rapamycin_D5.tsv">datasets/BasaDenes2019_rapamycin_D5.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D5_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D5_FD.tsv">datasets/BasaDenes2019_rapamycin_D5_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D5_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D5_late.tsv">datasets/BasaDenes2019_rapamycin_D5_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D6</td><td><a href="datasets/BasaDenes2019_rapamycin_D6.tsv">datasets/BasaDenes2019_rapamycin_D6.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D6_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D6_FD.tsv">datasets/BasaDenes2019_rapamycin_D6_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D6_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D6_late.tsv">datasets/BasaDenes2019_rapamycin_D6_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D7</td><td><a href="datasets/BasaDenes2019_rapamycin_D7.tsv">datasets/BasaDenes2019_rapamycin_D7.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D7_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D7_FD.tsv">datasets/BasaDenes2019_rapamycin_D7_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D7_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D7_late.tsv">datasets/BasaDenes2019_rapamycin_D7_late.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D8</td><td><a href="datasets/BasaDenes2019_rapamycin_D8.tsv">datasets/BasaDenes2019_rapamycin_D8.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D8_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_D8_FD.tsv">datasets/BasaDenes2019_rapamycin_D8_FD.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_D8_late</td><td><a href="datasets/BasaDenes2019_rapamycin_D8_late.tsv">datasets/BasaDenes2019_rapamycin_D8_late.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_RAP05</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05.tsv">datasets/BasaDenes2019_rapamycin_RAP05.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_RAP10</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10.tsv">datasets/BasaDenes2019_rapamycin_RAP10.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_RAP2</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2.tsv">datasets/BasaDenes2019_rapamycin_RAP2.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_RAP40</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40.tsv">datasets/BasaDenes2019_rapamycin_RAP40.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_RAP40_FD</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S1</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S1.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S1.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S2</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S2.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S2.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S3</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S3.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S3.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S4</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S4.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S4.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S5</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S5.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S5.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S6</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S6.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S6.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S7</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S7.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S7.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP05_S8</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP05_S8.tsv">datasets/BasaDenes2019_rapamycin_RAP05_S8.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B1</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B1.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B1.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B2</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B2.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B2.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B3</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B3.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B3.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B4</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B4.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B4.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B5</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B5.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B5.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B6</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B6.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B6.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B7</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B7.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B7.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_B8</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP10_B8.tsv">datasets/BasaDenes2019_rapamycin_RAP10_B8.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A1</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A1.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A1.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A2</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A2.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A2.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A3</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A3.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A3.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A4</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A4.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A4.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A5</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A5.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A5.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A6</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A6.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A6.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A7</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A7.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A7.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP2_A8</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP2_A8.tsv">datasets/BasaDenes2019_rapamycin_RAP2_A8.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C1</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C1.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C1.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C2</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C2.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C2.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C3</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C3.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C3.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C4</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C4.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C4.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C5</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C5.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C5.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C6</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C6.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C6.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C7</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C7.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C7.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_C8</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_C8.tsv">datasets/BasaDenes2019_rapamycin_RAP40_C8.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D1</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D1.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D1.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D2</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D2.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D2.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D3</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D3.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D3.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D4</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D4.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D4.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D5</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D5.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D5.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D6</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D6.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D6.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D7</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D7.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D7.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP40_FD_D8</td><td><a href="datasets/BasaDenes2019_rapamycin_RAP40_FD_D8.tsv">datasets/BasaDenes2019_rapamycin_RAP40_FD_D8.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -290,33 +298,30 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <h2>Figures (3)</h2>
   <div class="card mapping" data-filter="card">
     <header>
-      <span class="name mono">Fig1C</span>
+      <span class="name mono">Fig1_individuals</span>
       <span class="exp">
-<a href="BasaDenes2019_Fig1C.svg">svg</a>      </span>
+<a href="BasaDenes2019_Fig1_individuals.svg">svg</a><a href="BasaDenes2019_Fig1_individuals.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="BasaDenes2019_Fig1C.svg" alt="Fig1C">
-    </figure>
+    <figure data-figure="Fig1_individuals">
+  <img loading="lazy" src="BasaDenes2019_Fig1_individuals.svg" alt="Fig1_individuals" width="2520" height="360">  <script type="application/json" data-figure-spec="Fig1_individuals">{"contract":"figure/1","width":2520.0,"height":360.0,"title":"BasaDenes2019 (individuals)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":5,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"title":"0.5 mg","x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":50.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"0.5 mg","legend":"0.5 mg","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.0,3.98729e-14,0.00118217,0.00915337,0.0320312,0.0667577,0.0916612,0.12256,0.160054,0.206485,0.262827,0.327217,0.402448,0.491223,0.539646,0.596139,0.652632,0.717288,0.784037,0.856855,0.935741,1.02676,1.12385,1.1724,1.22701,1.28163,1.34231,1.40299,1.43333,1.46974,1.51531,1.56999,1.62467,1.67935,1.79782,1.93452,2.19881,2.78207,3.10104,3.42,3.74809,4.18113,4.6604,5.16704,5.69441,6.18757,6.69288,7.18836,7.68384,8.1639,8.675495038060486,9.18709,9.65218,10.1173,10.6289,11.094,11.6056,12.1172,12.6295,13.1192,13.6088,14.0985,14.6581,15.1478,15.7087,16.2367,16.7646,17.2926,17.9261,18.454,18.982,19.5099,20.1435,20.6714,21.304956730933743,21.9385,22.572,23.2056,23.9447,24.5782,25.3174,26.0565,26.7956,27.6403,28.48504479041366,29.3298,30.1745,31.1248,32.0751,33.131,34.1869,35.2444,36.5137,39.0522,42.0666,45.7157,49.999446775983756,50.15810311759804,51.0],"y":[0.0,1.0521901860856484e-102,5.93523e-15,1.70662e-08,2.68881e-05,0.000891374,0.00337825,0.010424967105041181,0.0270556,0.0622153,0.126942,0.226272,0.365511,0.54336,0.639953,0.748351,0.849771,0.955301,1.05129,1.1407,1.22021,1.29145,1.34634,1.36672,1.38475,1.39817,1.40835,1.41422,1.41573,1.4164371506584283,1.41578,1.413,1.40836,1.40215,1.38448,1.35912,1.30272,1.17681,1.11493,1.0586,1.00576,0.942602,0.879833,0.820166,0.764212,0.716816,0.672621,0.63314,0.597101,0.565162,0.534055,0.505693,0.482078,0.460347,0.43843,0.420156,0.401709,0.384839,0.369381,0.355829,0.343366,0.331895,0.31989,0.310264,0.300148,0.291433,0.283426,0.27606,0.267984,0.261827,0.25614,0.25088,0.245075,0.24062,0.235686,0.231154,0.226982,0.223131,0.218999,0.215732,0.212203,0.208944,0.205922,0.202724,0.199762,0.197007,0.194431,0.191718,0.189175,0.186521,0.18402,0.181646,0.178945,0.17393,0.168473,0.162375,0.15571355699498773,0.155475068481766,0.154218]},{"id":"e1","kind":"curve","label":"A1 (n=1)","legend":"A1 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[1.83554,5.57444,7.76659,8.13523145920368,7.58938,5.74837,4.7409,3.67546,3.22368,2.22606,1.89352,1.49097,0.9828567253051642]},{"id":"e2","kind":"curve","label":"A2 (n=1)","legend":"A2 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[1.58504,4.38867,4.63261,5.240808648789139,3.37573,2.49953,2.07729,1.73928,1.41221,1.03733,0.931116,0.81046,0.44750883285736526]},{"id":"e3","kind":"curve","label":"A3 (n=1)","legend":"A3 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[0.618702,3.00709,4.92686,5.839164384728956,4.45759,3.03116,2.19215,1.76663,1.57301,1.20109,0.998062,0.816695,0.4984839284602819]},{"id":"e4","kind":"curve","label":"A4 (n=1)","legend":"A4 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[2.24356,3.76187,4.85139,4.926863317500789,3.35057,2.61767,1.6999,1.59817,0.990405,1.14639,0.952994,0.683898,0.44750883285736526]},{"id":"e5","kind":"curve","label":"A5 (n=1)","legend":"A5 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[1.01359,4.12614,6.4047,8.13523145920368,5.48912,4.09442,2.87145,2.44155,2.14183,1.34876,1.20109,0.938336,0.5816192775122491]},{"id":"e6","kind":"curve","label":"A6 (n=1)","legend":"A6 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[1.89352,6.81163,8.587006448130817,7.94927,5.12048,3.94018,2.93818,2.55751,1.90774,1.42315,1.32798,1.20109,0.7054471921528107]},{"id":"e7","kind":"curve","label":"A7 (n=1)","legend":"A7 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[0.785848,4.19068,6.453928413244817,6.35548,4.32194,3.73234,2.69971,2.46124,2.06088,1.63536,1.42315,1.12889,0.7108072343943193]},{"id":"e8","kind":"curve","label":"A8 (n=1)","legend":"A8 (n=1)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[2.49953,4.63261,5.240808648789139,5.0811,4.06269,3.05413,2.67893,2.31357,1.95259,1.64739,1.42315,1.06162,0.6787563695624423]}]},{"id":"p1","row":0,"column":1,"row_span":1,"column_span":1,"title":"2 mg","x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":50.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e9","kind":"curve","label":"2 mg","legend":"2 mg","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.0,1.99364e-14,0.00110256,0.00909518,0.0317675,0.0661598,0.0912502,0.12162,0.159581,0.205913,0.260613,0.327857,0.4067,0.495827,0.598795,0.660757,0.722719,0.789845,0.862134,0.9447495972809024,1.03253,1.13064,1.18227,1.23391,1.2907,1.35267,1.41463,1.48435,1.53094,1.57753,1.63188,1.68623,1.8027,1.94246,2.20645,2.80501,3.11993,3.43486,3.77312,4.20468,4.68291,5.19612,5.72215,6.21364,6.70695,7.2101,7.7009,8.21959,8.69837,9.17716,9.65595,10.1347,10.6135,11.1326,11.613,12.0933,12.6338,13.1141,13.6546,14.1349,14.676,15.2185,15.7609,16.3034,16.8458,17.3883,17.9307,18.4732,19.0156,19.5581,20.1909,20.7334,21.3662,21.9991,22.6319,23.2648,23.9881,24.6209,25.3442,26.0674,26.8811,27.6948,28.5084,30.2717,32.1708,34.2056,36.5117,39.0892,42.0735,45.6005,49.94143028571917,50.077083637204026,51.0],"y":[0.0,6.783190556882957e-105,1.10515e-14,5.4072e-08,8.52999e-05,0.00284446,0.0110272,0.0337219,0.0893079,0.206054,0.414966,0.762726,1.25693,1.86215,2.54383,2.91993,3.26112,3.58752,3.88787,4.16871,4.40037,4.58838,4.66136,4.71876,4.76592,4.80064,4.82031,4.827222209590482,4.8242,4.81595,4.80058,4.77996,4.72186,4.63468,4.44446,4.00741,3.80072,3.61217,3.42743,3.21399,3.00135,2.79612,2.60659,2.44608,2.29924,2.16269,2.04112,1.92392,1.8251,1.73445,1.65125,1.57487,1.50471,1.43505,1.376,1.3217,1.26577,1.22023,1.17326,1.13496,1.09535,1.05905,1.02583,0.9954,0.967492,0.941865,0.918302,0.896607,0.876604,0.858132,0.838327,0.822698,0.805874,0.790413,0.776169,0.763013,0.74916,0.737962,0.726098,0.715117,0.703693,0.693129,0.683316,0.664193,0.646181,0.629093,0.611752,0.594209,0.575619,0.555324,0.5320952154960259,0.5313941773962327,0.52666]},{"id":"e10","kind":"curve","label":"B1 (n=1)","legend":"B1 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[3.27291,19.1977,23.923290575875285,22.5122,14.494,10.5374,7.77753,6.68146,5.28019,4.04847,3.12742,2.47109,1.5675388840982754]},{"id":"e11","kind":"curve","label":"B2 (n=1)","legend":"B2 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[8.78281,14.2752,14.94248510591936,13.236,6.78428,6.58191,5.16095,4.36789,3.55841,2.83317,2.13964,2.02806,1.1835848378187954]},{"id":"e12","kind":"curve","label":"B3 (n=1)","legend":"B3 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[11.989,29.1521,30.27876923366382,27.6425,17.1303,12.4484,9.33194,7.89676,6.48128,4.96952,3.72359,2.988497021183872,1.7830344599303478]},{"id":"e13","kind":"curve","label":"B4 (n=1)","legend":"B4 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[5.82823,22.8622,31.6899,32.915034907548566,22.6872,16.1239,12.7438,10.8623,8.71609,6.05357,5.16095,4.14145,2.5279709428828427]},{"id":"e14","kind":"curve","label":"B5 (n=1)","legend":"B5 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[14.7237,30.7382,34.183942866762806,33.4182,19.9415,15.4019,11.814,9.76731,8.01819,5.96277,4.67636,3.64045,2.4524927970330306]},{"id":"e15","kind":"curve","label":"B6 (n=1)","legend":"B6 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[7.71846,21.8449,34.1839,38.30789373420908,27.2268,20.5541,15.4019,13.3345,10.3,7.66048,6.00872,5.045,2.8769206316667577]},{"id":"e16","kind":"curve","label":"B7 (n=1)","legend":"B7 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[7.77753,22.6872,27.850341932408995,25.236,16.4958,12.7438,10.5385,8.78281,7.31919,5.52631,4.82076,3.53106,2.62642069833912]},{"id":"e17","kind":"curve","label":"B8 (n=1)","legend":"B8 (n=1)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[9.54853,20.2478,23.9233,24.10925122507047,15.7629,10.8634,7.77753,6.00762,4.82076,3.78047,2.94255,2.52797,1.6528620054937149]}]},{"id":"p2","row":0,"column":2,"row_span":1,"column_span":1,"title":"10 mg","x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":50.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e18","kind":"curve","label":"10 mg","legend":"10 mg","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.0,8.91585e-15,0.00102001,0.00833098,0.0306924,0.0644317,0.0886949,0.118763,0.156815,0.202794,0.258324,0.325004,0.401408,0.491208,0.541495,0.595375,0.651198,0.716108,0.781017,0.856745,0.937882,1.02443,1.12179,1.17047,1.22457,1.28407,1.34357,1.40848,1.47339,1.52207,1.57075,1.67352,1.78711,1.91964,2.17941,3.07237,3.37273,3.68932,4.10333,4.55797,5.04513,5.55665,6.04998,6.54393,7.056496800587102,7.55337,8.05024,8.54868,9.04711,9.54555,10.044,10.5424,11.0409,11.5394,12.038,12.5367,13.0353,13.534,14.0326,14.5936,15.0625,15.6263,16.1901,16.7539,17.3177,17.8815,18.3513,18.9151,19.4789,20.0426,20.6064,21.2642,22.4857,23.8012,25.2107,26.7141,28.4055,30.1908,32.0701,34.0905,36.4898,39.1714,42.1352,45.6636,49.89763287563607,50.0387676073322,51.0],"y":[0.0,2.5423131587588124e-107,3.57628e-14,1.5847e-07,0.000373212,0.0132392,0.0513552,0.161119,0.438921,1.02451,2.10942,3.88578,6.35608,9.51285,11.2749,13.0924,14.8591,16.7294,18.3816,20.027,21.46500404542556,22.6594,23.6369,23.9997,24.3168,24.5731,24.7447,24.8487,24.87931138927198,24.8612,24.8131,24.6304,24.3317,23.898,22.9148,19.6003,18.6546,17.74497078344929,16.6682,15.6056,14.5807,13.6102,12.7623,11.9896,11.2598,10.6153,10.0267,9.48725,8.99422,8.54337,8.13091,7.75338,7.40765,7.09085,6.80033,6.53385,6.28926,6.06462,5.85815,5.64559,5.482499042804163,5.30231,5.13786,4.9876,4.85012,4.72415,4.62716,4.51946,4.42035,4.329,4.24465,4.1542,4.00586,3.86978,3.74559,3.63242,3.52343,3.42434,3.33329,3.24666,3.15483,3.06234,2.96888,2.86602,2.7510517391796734,2.7473466708327057,2.7223]},{"id":"e19","kind":"curve","label":"C1 (n=1)","legend":"C1 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[40.2988,102.617,148.878,169.4429680019699,136.955,93.6695,78.6504,63.1063,51.0079,37.92503357410133,31.6024,29.7318,21.451107827750995]},{"id":"e20","kind":"curve","label":"C2 (n=1)","legend":"C2 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[103.405,139.0329324276977,131.923,111.576,67.0552,47.2668,36.503,29.513,24.5906,18.0054,15.5879,14.5596,11.070128057972466]},{"id":"e21","kind":"curve","label":"C3 (n=1)","legend":"C3 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[34.0964,87.489,105.78973166862819,103.405,69.1227,49.8484,39.3908,31.3617,26.7346,18.8477,15.9489,13.1923,8.550908204463516]},{"id":"e22","kind":"curve","label":"C4 (n=1)","legend":"C4 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[85.5091,146.69,155.8787794724384,147.784,93.6695,67.5584,57.5931,49.4765,38.7892,29.2833,22.7966,20.6526,15.008118276223543]},{"id":"e23","kind":"curve","label":"C5 (n=1)","legend":"C5 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[37.6406,121.312,157.08205426134842,148.878,104.193,79.2521,63.1063,52.5722,41.8521,29.2833,23.1357,20.8057,15.347222989461828]},{"id":"e24","kind":"curve","label":"C6 (n=1)","legend":"C6 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[66.0379,121.31197644556785,114.967,116.827,76.8783,55.0334,39.6862,34.0964,25.936,20.9589,16.6927,13.0829,10.030936194822878]},{"id":"e25","kind":"curve","label":"C7 (n=1)","legend":"C7 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[75.7188,125.03118942947164,122.187,111.576,72.3496,53.3816,39.0955,33.0791,25.5422,19.7228,15.8285,14.0127,9.510246377076347]},{"id":"e26","kind":"curve","label":"C8 (n=1)","legend":"C8 (n=1)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[82.9494,121.31197644556785,120.327,110.701,75.15,53.3816,40.6051,32.8275,26.5377,19.4274,15.5879,12.9844,9.295844687416011]}]},{"id":"p3","row":0,"column":3,"row_span":1,"column_span":1,"title":"40 mg","x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":50.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e27","kind":"curve","label":"40 mg","legend":"40 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,4.45792e-15,0.000998264,0.00827961,0.030457,0.0635861,0.0882836,0.118396,0.157217,0.202469,0.258164,0.322682,0.398686,0.489206,0.591947,0.651221,0.714447,0.78368,0.855002,0.938211,1.02736,1.12246,1.17595,1.22944,1.28293,1.34237,1.40775,1.47312,1.56822,1.6752,1.79407,1.93077,2.19229,3.08394,3.71707,4.1451,4.6088,5.10817,5.63001,6.12524,6.62721,7.13033,7.62341,8.13687,8.62012,9.09184,9.59455,10.0516,10.5543,11.057,11.5597,12.0624,12.5429,13.0243,13.5745,14.056,14.6062,15.1564,15.7071,16.2242,16.7414,17.2586,17.8791,18.9135,20.0512,21.2924,22.5336,23.8782,25.2228,26.7742,28.4291,30.1875,32.0492,34.1179,36.4968,39.0826,42.1339,49.894735686365266,50.0499530406771,51.0],"y":[0.0,1.9938686988139292e-109,1.0568e-13,6.10647e-07,0.00143951,0.05015,0.202368,0.639586,1.77855,4.09456,8.45896,15.3341,25.1646,37.9435,52.169,59.7313,67.0719,74.1579,80.392,86.3475,91.2863,95.1186,96.7115,97.952,98.8795,99.5878,100.028,100.16821487881116,99.9342,99.1924,97.944,96.1472,92.1817,78.9549,71.3396,66.8926,62.5666,58.3748,54.4283,51.0369,47.9095,45.0551,42.5029,40.0785,37.994,36.1272,34.3042,32.7831,31.2465,29.8404,28.5532,27.3739,26.3388,25.3841,24.3848,23.5836,22.7437,21.9771,21.2759,20.672,20.1161,19.6037,19.0408,18.213,17.4369,16.7211,16.1151,15.5573,15.081,14.6107,14.1813,13.7872,13.4221,13.0634,12.6954,12.334,11.9442,11.06280864618581,11.04632162717028,10.9462]},{"id":"e28","kind":"curve","label":"D1 (n=1)","legend":"D1 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[94.0523,295.67743222035153,261.876,200.838,133.345,105.385,87.1827,81.4289,66.8474,58.7636,53.2394,46.4464,40.21125567303042]},{"id":"e29","kind":"curve","label":"D2 (n=1)","legend":"D2 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[168.677,203.9003824116668,191.868,171.303,115.405,88.5063,67.3615,64.3643,58.7636,47.1574,42.7272,36.9952,32.269642066224094]},{"id":"e30","kind":"curve","label":"D3 (n=1)","legend":"D3 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[124.484,297.974593180998,284.739,246.453,155.222,123.609,98.4279,83.9339,78.9895,65.3378,53.6442,47.1574,34.81839684636992]},{"id":"e31","kind":"curve","label":"D4 (n=1)","legend":"D4 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[87.1827,184.757,191.8676345225663,172.615,119.89,95.4853,72.1199,57.8775,51.6533,39.90496754494423,32.5103,26.4939,18.12569386567231]},{"id":"e32","kind":"curve","label":"D5 (n=1)","legend":"D5 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[42.7272,139.58,189.02353047605163,182.023,131.376,104.586,80.8054,69.429,56.5649,44.0399,39.3033,34.8184,26.493923079455843]},{"id":"e33","kind":"curve","label":"D6 (n=1)","legend":"D6 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[132.36,274.1278746371443,274.1278746371443,269.971,179.179,135.314,112.78,96.9511,82.66497799812049,68.9039,61.4983,50.8766,38.13287194673125]},{"id":"e34","kind":"curve","label":"D7 (n=1)","legend":"D7 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[59.2121,246.45255449221315,225.012,187.601,111.139,89.1845,74.8984,69.429,59.2121,51.2595,50.1,43.7117,36.99523032812539]},{"id":"e35","kind":"curve","label":"D8 (n=1)","legend":"D8 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[76.6267,232.01325702529252,226.763,189.024,126.453,91.9302,76.6267,65.841,54.8803,43.0554,35.8904,31.0664,21.91054001988029]}]},{"id":"p4","row":0,"column":4,"row_span":1,"column_span":1,"title":"40 mg fed","x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":50.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e36","kind":"curve","label":"40 mg fed","legend":"40 mg fed","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.0,1.07694e-14,0.00181137,0.0165362,0.0339962,0.0633609,0.0955252,0.137881,0.193551,0.261792,0.347129,0.453617,0.514618,0.583752,0.656954,0.73627,0.827994,0.925833,1.02979,1.14597,1.26525,1.40288,1.54969,1.70568,1.87084,1.95352,2.05003,2.14653,2.24304,2.35334,2.46364,2.57393,2.68423,2.80831,2.93239,3.07026,3.20813,3.35991,3.50481,3.71181,3.93952,4.20862,4.49843,4.97453,6.36145,7.23086,8.26588,9.42509,10.4808,11.6202,12.833,14.0768,15.4451,16.7824,18.1355,19.513,20.9173,22.2514,23.5872,24.9583,26.2238,27.5949,28.8604,30.2315,31.6025,32.9735,34.3446,35.8211,37.2976,38.8795,40.4615,42.1489,43.8364,45.7347,47.7385,49.95328261893351,50.05874684753817,51.0],"y":[0.0,4.1260307132854905e-107,8.76434e-13,3.58686e-06,0.00019479,0.00393663,0.0232195,0.0995594,0.343239,0.945443,2.25116,4.76004,6.60335,9.00434,11.8559,15.2384,19.4392,24.1542,29.3111,35.1224,41.0131,47.5761,54.1664,60.5911,66.664,69.4083,72.3597,75.0416,77.4591,79.9085,82.038,83.8651,85.4091,86.833,87.954,88.88,89.5079,89.8992,90.02119363571,89.8431,89.2701,88.2237,86.7993,84.108,76.108,71.7132,67.1406,62.6739,59.0552,55.5252,52.1241,48.9649,45.8292,43.0709,40.5566,38.2534,36.14502245328554,34.3436,32.7173,31.2145,29.9624,28.738,27.7177,26.7193,25.8204,25.0101,24.2784,23.5677,22.927,22.3078,21.7483,21.2071,20.7144,20.2081,19.7187,19.221129661230957,19.198402528122617,18.999]},{"id":"e37","kind":"curve","label":"D1 (n=1)","legend":"D1 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[79.5036,123.937,128.75040241337544,124.922,123.937,114.092,105.823,75.9923,62.9641,46.2495,40.3863,35.5404,27.511237219170706]},{"id":"e38","kind":"curve","label":"D2 (n=1)","legend":"D2 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[59.2886,145.159,168.67724768175438,163.755,129.626,100.397,78.3113,59.7262,53.3598,42.8913,36.8968,31.503921746008604]},{"id":"e39","kind":"curve","label":"D3 (n=1)","legend":"D3 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[128.75040241337544,236.717,244.04600491439302,227.966,184.648,163.755,140.893,145.159,109.06,75.9923,64.3971,57.5275,43.21944264530555]},{"id":"e40","kind":"curve","label":"D4 (n=1)","legend":"D4 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[68.4007,109.06,114.092,109.06,121.2025878283942,107.431,104.247,83.1791,69.429,46.5996,33.7136,28.1457,18.191327035976496]},{"id":"e41","kind":"curve","label":"D5 (n=1)","legend":"D5 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[97.4215,127.76590485881266,124.922,114.092,123.937,122.078,99.6421,80.7069,49.4874,48.0216,41.3051,32.9588,25.52036438661044]},{"id":"e42","kind":"curve","label":"D6 (n=1)","legend":"D6 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[49.1155,123.062,151.831,166.27069810393428,166.27069810393428,147.346,106.621,83.8026,59.2886,54.9787,45.5494,40.9989,28.998922412732227]},{"id":"e43","kind":"curve","label":"D7 (n=1)","legend":"D7 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[60.1856,161.2388217139468,144.065,132.579,115.843,117.593,102.683,98.1544,81.9321,50.997,52.5503,48.7436,36.07636594386679]},{"id":"e44","kind":"curve","label":"D8 (n=1)","legend":"D8 (n=1) (2)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0],"y":[35.5404,128.641,141.877,142.97092264594875,103.471,107.431,95.9666,77.7316,63.4345,42.8913,34.2277,29.88497021183872,18.322593376584866]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
-      <span class="name mono">Fig1A_dose</span>
+      <span class="name mono">Fig1_dose</span>
       <span class="exp">
-<a href="BasaDenes2019_Fig1A_dose.svg">svg</a>      </span>
+<a href="BasaDenes2019_Fig1_dose.svg">svg</a><a href="BasaDenes2019_Fig1_dose.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="BasaDenes2019_Fig1A_dose.svg" alt="Fig1A_dose">
-    </figure>
+    <figure data-figure="Fig1_dose">
+  <img loading="lazy" src="BasaDenes2019_Fig1_dose.svg" alt="Fig1_dose" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1_dose">{"contract":"figure/1","width":504.0,"height":360.0,"title":"BasaDenes2019 (dose)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"0.5 mg","legend":"0.5 mg","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.0,3.98729e-14,0.00118217,0.00915337,0.0320312,0.0667577,0.0916612,0.12256,0.160054,0.206485,0.262827,0.327217,0.402448,0.491223,0.539646,0.596139,0.652632,0.717288,0.784037,0.856855,0.935741,1.02676,1.12385,1.1724,1.22701,1.28163,1.34231,1.40299,1.46974,1.56087,1.67023,1.78871,1.92541,2.1897,3.11015,3.42912,3.76631,4.20852,4.68778,5.19443,5.73551,6.22866,6.72385,7.21933,7.71481,8.2104,8.722,9.2336,9.69869,10.1638,10.6754,11.1405,11.6521,12.1172,12.6295,13.1192,13.6788,14.1685,14.7281,15.2877,15.8143,16.3422,16.8702,17.3981,18.0317,19.0876,20.2491,21.4105,22.6776,24.0503,25.4229,27.0068,28.6962,30.4912,32.3919,34.6098,36.9896,39.6868,42.8599,51.0],"y":[0.0,1.0521901860856484e-102,5.93523e-15,1.70662e-08,2.68881e-05,0.000891374,0.00337825,0.010424967105041181,0.0270556,0.0622153,0.126942,0.226272,0.365511,0.54336,0.639953,0.748351,0.849771,0.955301,1.05129,1.1407,1.22021,1.29145,1.34634,1.36672,1.38475,1.39817,1.40835,1.41422,1.4164371506584283,1.4136,1.40328,1.38601,1.36093,1.30474,1.11324,1.05707,1.00296,0.938827,0.876443,0.817114,0.760089,0.713063,0.670046,0.63079,0.594955,0.562214,0.531367,0.503242,0.479822,0.458271,0.436535,0.41841,0.400112,0.384839,0.369381,0.355829,0.341668,0.330332,0.318467,0.307653,0.298345,0.289777,0.281903,0.274658,0.266713,0.255055,0.244158,0.234904,0.226319,0.218438,0.211721,0.205098,0.199055,0.193506,0.188361,0.183056,0.177969,0.172741,0.167106,0.154218]},{"id":"e1","kind":"curve","label":"0.5 mg \u00b1 SD (n=8)","legend":"0.5 mg \u00b1 SD (n=8)","axis":"y","style":{"color":"#ffb347","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb347","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,48.0],"y":[1.5653511117548022,4.581195287232084,6.139983081956468,6.49002665691212,4.748559871507755,3.609824366730152,2.752217608088807,2.3299775457985525,1.9153946867104537,1.464713583955053,1.2743773900729174,1.021252129933112,0.6342352023727704,0.45538481329386743],"yerr":[0.6935238328808837,1.1671765452427496,1.4876851935615167,1.4122070477117055,1.3772026902161394,1.072008448301682,0.9287093598042121,0.6683644509309467,0.6508622721831641,0.38832959096642544,0.32269642066224086,0.26187634951369654,0.18158510450824406,0.11737398622731673],"error_cap":3.0},{"id":"e2","kind":"curve","label":"2 mg","legend":"2 mg","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.0,1.99364e-14,0.00110256,0.00909518,0.0317675,0.0661598,0.0912502,0.12162,0.159581,0.205913,0.260613,0.327857,0.4067,0.495827,0.598795,0.660757,0.722719,0.789845,0.862134,0.9447495972809024,1.03253,1.13064,1.18227,1.23391,1.2907,1.35267,1.41463,1.48435,1.57753,1.68623,1.8027,1.94246,2.20645,3.11993,3.77312,4.21635,4.69457,5.20779,5.7397,6.23119,6.73343,7.23659,7.7408,8.25948,8.73827,9.21706,9.69584,10.1746,10.6933,11.1926,11.673,12.1534,12.6938,13.1742,13.7146,14.255029041909173,14.7664,15.2185,15.7609,16.3034,16.8458,17.3883,18.0211,19.106,20.2813,21.4566,22.7223,24.0785,25.524986641495676,27.0619,28.7797,30.543,32.4421,34.6126,37.0544,39.7674,42.8875,51.0],"y":[0.0,6.783190556882957e-105,1.10515e-14,5.4072e-08,8.52999e-05,0.00284446,0.0110272,0.0337219,0.0893079,0.206054,0.414966,0.762726,1.25693,1.86215,2.54383,2.91993,3.26112,3.58752,3.88787,4.16871,4.40037,4.58838,4.66136,4.71876,4.76592,4.80064,4.82031,4.827222209590482,4.81595,4.77996,4.72186,4.63468,4.44446,3.80072,3.42743,3.20853,2.99644,2.7917,2.6006,2.44062,2.29173,2.15584,2.0317,1.91536,1.81724,1.72724,1.64464,1.56879,1.49358,1.4274,1.36896,1.31522,1.25987,1.21479,1.1683,1.12586,1.08907,1.05905,1.02583,0.9954,0.967492,0.941865,0.914562,0.873423,0.835639,0.803586,0.774226,0.74751,0.723274,0.701275,0.680195,0.661473,0.643785,0.625895,0.607918,0.589843,0.570796,0.52666]},{"id":"e3","kind":"curve","label":"2 mg \u00b1 SD (n=8)","legend":"2 mg \u00b1 SD (n=8)","axis":"y","style":{"color":"#ff944d","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff944d","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,48.0],"y":[8.734681081315232,22.74189351039996,27.751892176952715,27.281521123106064,17.644383950108292,13.203206092858466,10.098757137470534,8.486368920331067,6.835694687180824,5.111730080524243,4.0856648514354905,3.306817897159167,2.0893225880165427,1.5095629169962455],"yerr":[3.516844042132557,5.294409071204224,6.661766785874735,7.875980436502149,6.005435082832893,4.244278346337269,3.2357152959963003,2.8462918188581376,2.2030867498771296,1.556600022380911,1.3071939752250097,0.9943425301083965,0.6071068253137074,0.4517749889271373],"error_cap":3.0},{"id":"e4","kind":"curve","label":"10 mg","legend":"10 mg","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.0,8.91585e-15,0.00102001,0.00833098,0.0306924,0.0644317,0.0886949,0.118763,0.156815,0.202794,0.258324,0.325004,0.401408,0.491208,0.541495,0.595375,0.651198,0.716108,0.781017,0.856745,0.937882,1.02443,1.12179,1.17047,1.22457,1.28407,1.34357,1.40848,1.47339,1.57075,1.67352,1.78711,1.91964,2.17941,3.07237,3.69744,4.11956,4.57015,5.05731,5.58101,6.08657,6.58052,7.0841,7.58097,8.09178,8.59021,9.08865,9.58709,10.0855,10.584,11.0824,11.6017,12.1003,12.599,13.0977,13.5963,14.094966678075533,14.656,15.1565,15.7203,16.2841,16.8478,17.4116,17.9754,19.103,20.2306,21.4521,22.6736,24.0831,25.4926,26.996,28.6874,30.4727,32.352,34.5139,36.9132,39.5948,42.6998,51.0],"y":[0.0,2.5423131587588124e-107,3.57628e-14,1.5847e-07,0.000373212,0.0132392,0.0513552,0.161119,0.438921,1.02451,2.10942,3.88578,6.35608,9.51285,11.2749,13.0924,14.8591,16.7294,18.3816,20.027,21.46500404542556,22.6594,23.6369,23.9997,24.3168,24.5731,24.7447,24.8487,24.87931138927198,24.8131,24.6304,24.3317,23.898,22.9148,19.6003,17.7227,16.6282,15.5787,14.5564,13.5664,12.7026,11.9352,11.2224,10.5812,9.97985,9.44445,8.95509,8.50759,8.09816,7.7234,7.38019,7.05314,6.76575,6.50212,6.26013,6.03785,5.83354,5.62318,5.4513,5.27385,5.11187,4.96383,4.82836,4.7042,4.48551,4.30014,4.1298,3.98504,3.84332,3.723,3.61304,3.50681,3.40991,3.32058,3.22969,3.1396,3.048498826656352,2.95189,2.7223]},{"id":"e5","kind":"curve","label":"10 mg \u00b1 SD (n=8)","legend":"10 mg \u00b1 SD (n=8)","axis":"y","style":{"color":"#d2691e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d2691e","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,48.0],"y":[65.86288640024924,120.76503335969966,132.4696153972792,127.65651624163903,86.9858283764793,62.41714495927954,49.42177723905099,40.78007648233336,32.67437994976657,24.20770098052675,19.689951091255377,17.414667854043646,12.54687438981662,8.928298933712577],"yerr":[25.487547801458355,18.924230771039888,19.58056247408174,24.393661629721933,23.60606358607172,16.320781682307235,15.620694532395936,12.579690974968711,9.87779213077978,7.186832148308213,5.874168742224522,5.9069853273766135,4.419300133815095,3.498247977213037],"error_cap":3.0},{"id":"e6","kind":"curve","label":"40 mg","legend":"40 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,4.45792e-15,0.000998264,0.00827961,0.030457,0.0635861,0.0882836,0.118396,0.157217,0.202469,0.258164,0.322682,0.398686,0.489206,0.591947,0.651221,0.714447,0.78368,0.855002,0.938211,1.02736,1.12246,1.17595,1.22944,1.28293,1.34237,1.40775,1.47312,1.56822,1.6752,1.79407,1.93077,2.19229,3.08394,3.39605,3.72599,4.15402,4.61772,5.11708,5.6434,6.13863,6.64734,7.15046,7.65361,8.16707,8.65033,9.13754,9.64025,10.0973,10.6,11.1027,11.6054,12.1081,12.6117,13.0931,13.6433,14.1247,14.6749,15.1564,15.7071,16.2242,16.8448,17.362,17.9826,18.4997,19.1203,20.2581,21.4992,22.7404,24.08502929412615,25.5331,27.0845,28.7394,30.4978,32.463,34.63502568070543,37.0139,39.7032,42.7547,51.0],"y":[0.0,1.9938686988139292e-109,1.0568e-13,6.10647e-07,0.00143951,0.05015,0.202368,0.639586,1.77855,4.09456,8.45896,15.3341,25.1646,37.9435,52.169,59.7313,67.0719,74.1579,80.392,86.3475,91.2863,95.1186,96.7115,97.952,98.8795,99.5878,100.028,100.16821487881116,99.9342,99.1924,97.944,96.1472,92.1817,78.9549,75.0255,71.2418,66.8049,62.4878,58.3039,54.3323,50.9497,47.7902,44.9464,42.3539,39.9428,37.8696,35.9546,34.1465,32.6377,31.1135,29.7187,28.4416,27.2717,26.1975,25.254,24.2664,23.4744,22.644,21.9771,21.2759,20.672,20.0103,19.5061,18.9521,18.5288,18.0622,17.3089,16.6131,16.0232,15.4792,14.9808,14.5251,14.1076,13.723,13.3469,12.9799,12.6203,12.2519,11.8686,10.9462]},{"id":"e7","kind":"curve","label":"40 mg \u00b1 SD (n=8)","legend":"40 mg \u00b1 SD (n=8)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,48.0],"y":[98.92012651012355,236.2794130950645,232.4508114939871,204.22854826318772,134.985553592273,105.11152224215161,84.41519587289875,74.23111561403276,64.05797421688416,52.61592486052131,46.490162298797415,40.00341730040051,31.372655405400234,21.790212540989284],"yerr":[41.753635175178744,57.21024678181425,39.05173633098982,36.535798135996096,23.627941309506447,17.84128346102085,15.029995999658265,12.710957315577089,11.409232771210746,11.070128057972465,9.976241886236055,8.67451734186973,7.996307915393158,5.852291018789789],"error_cap":3.0}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
-      <span class="name mono">Fig1A_food</span>
+      <span class="name mono">Fig1_food</span>
       <span class="exp">
-<a href="BasaDenes2019_Fig1A_food.svg">svg</a>      </span>
+<a href="BasaDenes2019_Fig1_food.svg">svg</a><a href="BasaDenes2019_Fig1_food.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="BasaDenes2019_Fig1A_food.svg" alt="Fig1A_food">
-    </figure>
+    <figure data-figure="Fig1_food">
+  <img loading="lazy" src="BasaDenes2019_Fig1_food.svg" alt="Fig1_food" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1_food">{"contract":"figure/1","width":504.0,"height":360.0,"title":"BasaDenes2019 (food)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"40 mg","legend":"40 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0366099,0.05587,0.0882836,0.117238,0.145034,0.200729,0.258164,0.359373,0.576141,0.682834,0.795567,0.914437,0.973872,1.03331,1.09869,1.16406,1.23539,1.30671,1.34237,1.38397,1.42558,1.44935,1.47312,1.50879,1.55039,1.59199,1.6336,1.72869,1.82973,2.0437,2.66483,2.99477,3.2177,3.44064,3.67249,3.91325,4.17185,4.44829,4.72472,5.01899,5.32218,5.63001,5.95124,6.28586,6.64734,7.00958,7.39196,7.77443,8.16707,8.58992,9.00044,9.45744,9.86875,10.3258,10.7828,11.2855,11.7882,12.2909,12.818,13.3682,13.8496,14.3998,14.95,15.5002,16.0174,16.638,17.2586,17.8791,18.4997,19.2238,19.9478,20.7752,21.6027,22.4301,23.2576,24.1885,25.1193,26.1537,27.188,28.3257,29.5669,30.8081,32.1527,33.7041,37.0139,40.9443,45.5486,51.0],"y":[0.0,0.00369742,0.028039,0.202368,0.616325,1.34191,3.98478,8.45896,19.9056,50.0567,63.5018,75.2717,84.78504087208913,88.4925,91.5669,94.2867,96.3894,98.0698,99.201,99.5878,99.9058,100.094,100.149,100.16821487881116,100.136,100.012,99.8079,99.5317,98.6764,97.5054,94.4872,84.8416,80.1472,77.2257,74.4932,71.832,69.2409,66.6301,64.0126,61.5536,59.0916,56.7066,54.4283,52.192,50.004,47.7902,45.7162,43.6723,41.7662,39.9428,38.119,36.4766,34.7852,33.3767,31.928,30.5919,29.2413,28.0044,26.871,25.7836,24.7487,23.9191,23.0497,22.2564,21.5319,20.9076,20.2237,19.6037,19.0408,18.5288,17.9885,17.5023,17.0045,16.5602,16.162,15.8034,15.4409,15.1152,14.7899,14.4971,14.2064,13.9201,13.6602,13.4031,13.1319,12.6203,12.0923,11.5408,10.9462]},{"id":"e1","kind":"curve","label":"40 mg \u00b1 SD (n=8)","legend":"40 mg \u00b1 SD (n=8)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,48.0],"y":[98.92012651012355,236.2794130950645,232.4508114939871,204.22854826318772,134.985553592273,105.11152224215161,84.41519587289875,74.23111561403276,64.05797421688416,52.61592486052131,46.490162298797415,40.00341730040051,31.372655405400234,21.790212540989284],"yerr":[41.753635175178744,57.21024678181425,39.05173633098982,36.535798135996096,23.627941309506447,17.84128346102085,15.029995999658265,12.710957315577089,11.409232771210746,11.070128057972465,9.976241886236055,8.67451734186973,7.996307915393158,5.852291018789789],"error_cap":3.0},{"id":"e2","kind":"curve","label":"40 mg fed","legend":"40 mg fed","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0657418,0.103865,0.137881,0.170206,0.20253,0.233059,0.293223,0.355215,0.419902,0.486151,0.551218,0.665087,0.791305,1.33865,1.60475,1.75156,1.88919,2.03624,2.17411,2.31198,2.46364,2.61529,2.69801,2.78074,2.86346,2.94618,3.0289,3.12541,3.22192,3.31851,3.40131,3.44271,3.50481,3.58761,3.69111,3.77392,3.87742,3.98092,4.08442,4.20862,4.33282,4.51913,4.72613,5.80254,6.11305,6.40285,6.73406,7.08596,7.43787,7.81047,8.14168,8.49358,8.84549,9.21809,9.6114,10.0047,10.4187,10.8327,11.3404,11.869,12.3976,12.9574,13.5171,14.0768,14.6366,15.2274,15.8182,16.4091,17.0157,17.6689,18.3221,18.9753,19.6535,20.2854,20.9173,21.6195,22.2514,22.9544,23.5872,24.3255,25.0637,25.802,26.5402,27.3839,28.1222,28.9659,29.8096,30.6533,31.497,32.3408,33.1845,34.1336,35.0828,36.032,36.9812,38.0358,39.0905,40.2506,41.4107,42.5708,43.8364,45.1019,47.844,51.0],"y":[0.0,0.00464733,0.0327104,0.0995594,0.217369,0.401814,0.646612,1.35245,2.40792,3.86388,5.7089,7.83598,12.1899,17.7278,44.5527,56.5065,62.3557,67.2903,71.9547,75.759,79.0283,82.038,84.4762,85.5832,86.5438,87.3669,88.0611,88.6353,89.1648,89.5558,89.8211,89.9574,89.9965,90.02119363571,89.9953,89.8772,89.7215,89.4595,89.1318,88.7476,88.2237,87.6429,86.6892,85.5472,79.2244,77.4664,75.8861,74.1565,72.4076,70.7459,69.0739,67.6566,66.21503670064368,64.8334,63.4296,62.0075,60.6412,59.2581,57.9269,56.3601,54.7995,53.3063,51.7939,50.348,48.9649,47.6414,46.3059,45.0305,43.8122,42.6184,41.394,40.23,39.1233,38.0321,37.0655,36.14502245328554,35.1737,34.3436,33.4667,32.7173,31.8882,31.1054,30.3662,29.6682,28.918,28.3007,27.6371,27.0154,26.4326,25.8863,25.3738,24.8927,24.3862,23.9136,23.4721,23.0589,22.63,22.23,21.8198,21.4374,21.0798,20.7144,20.3718,19.6941,18.999]},{"id":"e3","kind":"curve","label":"40 mg fed \u00b1 SD (n=8)","legend":"40 mg fed \u00b1 SD (n=8)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.25,0.5,0.75,1.0,2.0,3.0,4.0,5.0,6.0,8.0,10.0,12.0,24.0,48.0],"y":[72.63404180329762,145.15869498942158,153.14406404309736,148.6591307389781,134.32922188923112,123.06219432034611,104.60833460315287,88.4844524317582,68.92576768111117,51.325139177872344,43.8757743483474,38.340710319361165,27.905036240995816,20.641632060666055],"yerr":[29.666192977491423,41.45828590880994,41.56767452598357,39.27051356533711,27.675320144931163,21.658946200380928,17.46936216263046,25.279709428828433,19.252396622560816,11.026372611103008,10.632573589277902,10.337224322909076,8.510434416109264,6.803971988200467],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -324,7 +329,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py">basadenes2019.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py">basadenes2019.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study BasaDenes2019.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -363,8 +368,11 @@ class BasaDenes2019(RapamycinSimulationExperiment):
     The formulation has a higher bioavailability than Rapamune (Cmax per dose
     about twice the one of the solution) and its absorption is less than dose
     proportional from 10 to 40 mg, neither of which the model describes: a
-    limitation of the model. The means and SD (Fig1A) are mapped, the
-    individual curves of the same subjects (Fig1C, 0-24 h) are plotted.
+    limitation of the model. The means and SD (Fig1) are mapped, the
+    individual curves of the same subjects (Fig1, 0-48 h) are plotted.
+
+    5 of the 32 subjects of the four cohorts were women, so the study runs
+    on the male build of the model (D18).
     &#34;&#34;&#34;
 
     interventions: ClassVar[list[str]] = [&#34;RAP05&#34;, &#34;RAP2&#34;, &#34;RAP10&#34;, &#34;RAP40&#34;, &#34;RAP40_FD&#34;]
@@ -413,31 +421,31 @@ class BasaDenes2019(RapamycinSimulationExperiment):
         &#34;RAP40&#34;: RapamycinSimulationExperiment.fasting_map[&#34;fasted&#34;],
         &#34;RAP40_FD&#34;: RapamycinSimulationExperiment.fasting_map[&#34;fed&#34;],
     }
-    #: the subjects of the individual curves in the data (S: 0.5 mg, A: 2 mg,
-    #: B: 10 mg, C: 40 mg, D: 40 mg fed)
+    #: the labels of the individual curves in the data (A: 0.5 mg, B: 2 mg,
+    #: C: 10 mg, D: 40 mg fasted and fed)
     intervention_subjects: ClassVar[dict[str, list[str]]] = {
-        &#34;RAP05&#34;: [f&#34;S{i}&#34; for i in range(1, 9)],
-        &#34;RAP2&#34;: [f&#34;A{i}&#34; for i in range(1, 9)],
-        &#34;RAP10&#34;: [f&#34;B{i}&#34; for i in range(1, 9)],
-        &#34;RAP40&#34;: [f&#34;C{i}&#34; for i in range(1, 9)],
-        &#34;RAP40_FD&#34;: [f&#34;D{i}&#34; for i in range(1, 9)],
+        &#34;RAP05&#34;: [f&#34;A{i}&#34; for i in range(1, 9)],
+        &#34;RAP2&#34;: [f&#34;B{i}&#34; for i in range(1, 9)],
+        &#34;RAP10&#34;: [f&#34;C{i}&#34; for i in range(1, 9)],
+        &#34;RAP40&#34;: [f&#34;D{i}&#34; for i in range(1, 9)],
+        &#34;RAP40_FD&#34;: [f&#34;D{i}_FD&#34; for i in range(1, 9)],
     }
 
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
         dsets = {}
-        for fig_id in [&#34;Fig1A&#34;, &#34;Fig1C&#34;]:
-            df = self.load_dataframe(fig_id)
-            for label, df_label in df.groupby(&#34;label&#34;):
-                label = str(label)
-                dset = DataSet.from_df(df_label, self.ureg)
-                if label.startswith(&#34;rapamycin_&#34;):
-                    if fig_id == &#34;Fig1A&#34;:
-                        dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
-                    elif fig_id == &#34;Fig1C&#34;:
-                        dset.unit_conversion(&#34;value&#34;, 1 / self.Mr.rap)
+        df = self.load_dataframe(&#34;Fig1&#34;)
+        for label, df_label in df.groupby(&#34;label&#34;):
+            label = str(label)
+            dset = DataSet.from_df(df_label, self.ureg)
+            if label.startswith(&#34;rapamycin_&#34;):
+                # the means of the groups, else the individuals
+                if df_label[&#34;count&#34;].iloc[0] &gt; 1:
+                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
+                else:
+                    dset.unit_conversion(&#34;value&#34;, 1 / self.Mr[&#34;rap&#34;])
 
-                dsets[label] = dset
+            dsets[label] = dset
 
         return dsets
 
@@ -456,7 +464,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
                     # dose
                     &#34;PODOSE_rap&#34;: Q(self.doses[intervention], &#34;mg&#34;),
                     # fasted or fed
-                    &#34;GU__fed&#34;: Q(self.fed[intervention], &#34;dimensionless&#34;),
+                    &#34;FED&#34;: Q(self.fed[intervention], &#34;dimensionless&#34;),
                 },
             )
 
@@ -481,7 +489,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -503,15 +511,15 @@ class BasaDenes2019(RapamycinSimulationExperiment):
     def figures(self) -&gt; dict[str, Figure]:
         figures = {}
 
-        # individual data (Fig1C)
+        # individual data (Fig1)
         fig1c = Figure(
             experiment=self,
-            sid=&#34;Fig1C&#34;,
+            sid=&#34;Fig1_individuals&#34;,
             num_cols=len(self.interventions),
             name=f&#34;{self.__class__.__name__} (individuals)&#34;,
         )
         plots1c = fig1c.create_plots(
-            xaxis=Axis(self.label_time, unit=self.unit_time, min=0, max=25),
+            xaxis=Axis(self.label_time, unit=self.unit_time, min=0, max=50),
             legend=True,
         )
         for kp, intervention in enumerate(self.interventions):
@@ -522,18 +530,18 @@ class BasaDenes2019(RapamycinSimulationExperiment):
             plots1c[kp].add_data(
                 task=f&#34;task_rap_{intervention}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
             for subject in self.intervention_subjects[intervention]:
                 plots1c[kp].add_data(
-                    dataset=f&#34;rapamycin_{intervention}_{subject}&#34;,
+                    dataset=f&#34;rapamycin_{subject}&#34;,
                     xid=&#34;time&#34;,
                     yid=&#34;value&#34;,
                     count=&#34;count&#34;,
                     yid_sd=None,
-                    label=subject,
+                    label=subject.removesuffix(&#34;_FD&#34;),
                     color=self.colors[intervention],
                 )
         figures |= self.figures_by_sid(fig1c)
@@ -541,7 +549,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
         # mean data (dose dependency)
         fig1a = Figure(
             experiment=self,
-            sid=&#34;Fig1A_dose&#34;,
+            sid=&#34;Fig1_dose&#34;,
             name=f&#34;{self.__class__.__name__} (dose)&#34;,
         )
         plots1a = fig1a.create_plots(
@@ -560,7 +568,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
             plots1a[0].add_data(
                 task=f&#34;task_rap_{intervention}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
@@ -578,7 +586,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
         # mean data (fasted vs. fed)
         fig1a = Figure(
             experiment=self,
-            sid=&#34;Fig1A_food&#34;,
+            sid=&#34;Fig1_food&#34;,
             name=f&#34;{self.__class__.__name__} (food)&#34;,
         )
         plots1a = fig1a.create_plots(
@@ -591,7 +599,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
             plots1a[0].add_data(
                 task=f&#34;task_rap_{intervention}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
@@ -618,11 +626,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py">basadenes2019.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/basadenes2019.py">basadenes2019.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -736,14 +743,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

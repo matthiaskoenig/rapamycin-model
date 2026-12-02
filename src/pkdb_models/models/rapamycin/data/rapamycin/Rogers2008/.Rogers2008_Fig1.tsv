@@ -1,53 +1,78 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	unit	comments
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	0.5	hr	6.401	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	1.0	hr	13.971	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	3.0	hr	12.033	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	4.0	hr	9.567	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	6.0	hr	6.036	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	8.0	hr	5.234	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	12.0	hr	3.671	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	12.5	hr	3.337	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	13.0	hr	3.397	ug/l	NA
-Rogers2008	NA	P5	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P5	14.0	hr	0.698	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	0.0	hr	0	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	0.5	hr	11.668	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	1.0	hr	22.636	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	2.0	hr	34.701	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	3.0	hr	20.668	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	6.0	hr	15.736	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	8.0	hr	14.437	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	12.0	hr	9.1	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	13.0	hr	8.532	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	14.0	hr	8.136	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	15.0	hr	7.771	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	18.0	hr	6.269	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	20.0	hr	6.371	ug/l	NA
-Rogers2008	NA	P6	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P6	24.0	hr	5.031	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	0.0	hr	0	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	0.5	hr	4.067	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	1.0	hr	7.873	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	2.0	hr	8.004	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	3.0	hr	7.03	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	6.0	hr	3.905	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	8.0	hr	2.9	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	12.0	hr	2.464	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	13.0	hr	2.169	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	14.0	hr	2.038	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	15.0	hr	1.835	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	18.0	hr	1.632	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	20.0	hr	1.733	ug/l	NA
-Rogers2008	NA	P7	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P7	24.0	hr	1.439	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	1.0	hr	12.296	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	2.0	hr	16.203	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	3.0	hr	14.569	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	4.0	hr	9.171	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	6.0	hr	10.673	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	8.0	hr	6.137	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	12.0	hr	4.169	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	12.5	hr	4.473	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	13.0	hr	4.301	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	14.0	hr	3.337	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	15.0	hr	3.671	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	16.0	hr	3.499	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	18.0	hr	3.103	ug/l	NA
-Rogers2008	NA	P8	1.0	RAP6, MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2	concentration	rapamycin	blood	LC MS/MS	rapamycin_P8	20.0	hr	2.2	ug/l	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Rogers2008	PRE_ALL	NA	4	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	sample mean	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	24.0	hr	NA	145.7	NA	93.7	46.85	0.6431022649279342	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	NA	4	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	181.1	NA	121.7	60.85	0.6720044174489233	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	NA	4	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	sample mean	NA	rapamycin	blood	LC MS/MS	auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	30.2	NA	20.3	10.15	0.6721854304635762	NA	NA	NA	NA	NA	hr*ug/l/mg	AUC0-inf/dose of the Fig. 1 table; the mean equals mean AUC0-inf/6 mg (181.1/6), not the mean of the individual values.
+Rogers2008	PRE_ALL	NA	4	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	18.2	NA	11.5	5.75	0.6318681318681318	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	NA	4	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	1.8	NA	0.5	0.25	0.2777777777777778	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5	24.0	hr	93.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5	NA	NA	99.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	rapamycin	blood	LC MS/MS	auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5	NA	NA	15.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l/mg	AUC0-inf/dose column of the Fig. 1 table; the individual values equal AUC0-24/6 mg (AUC0-inf/6 mg gives other values).
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5	NA	NA	14.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	24.0	hr	281.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	The table prints 261.60; the text gives the AUC0-24 range 75.0-281.6, the printed mean 145.7 +- 93.7 and the AUC0-24/dose 46.9 (281.6/6 mg) only fit 281.6, and the digitized profile gives 281.
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	359.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	rapamycin	blood	LC MS/MS	auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	46.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l/mg	AUC0-inf/dose column of the Fig. 1 table; the individual values equal AUC0-24/6 mg (AUC0-inf/6 mg gives other values).
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	34.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	24.0	hr	75.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	108.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	rapamycin	blood	LC MS/MS	auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	12.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l/mg	AUC0-inf/dose column of the Fig. 1 table; the individual values equal AUC0-24/6 mg (AUC0-inf/6 mg gives other values).
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	8.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	24.0	hr	132.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	156.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	rapamycin	blood	LC MS/MS	auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	22.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*ug/l/mg	AUC0-inf/dose column of the Fig. 1 table; the individual values equal AUC0-24/6 mg (AUC0-inf/6 mg gives other values).
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	16.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	0.5	hr	6.401	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	1.0	hr	13.971	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	3.0	hr	12.033	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	4.0	hr	9.567	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	6.0	hr	6.036	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	8.0	hr	5.234	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	12.0	hr	3.671	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	12.5	hr	3.337	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	13.0	hr	3.397	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P5	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P5	14.0	hr	0.698	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	0.0	hr	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	0.5	hr	11.668	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	1.0	hr	22.636	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	2.0	hr	34.701	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	3.0	hr	20.668	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	6.0	hr	15.736	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	8.0	hr	14.437	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	12.0	hr	9.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	13.0	hr	8.532	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	14.0	hr	8.136	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	15.0	hr	7.771	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	18.0	hr	6.269	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	20.0	hr	6.371	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P6	24.0	hr	5.031	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	0.0	hr	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	0.5	hr	4.067	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	1.0	hr	7.873	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	2.0	hr	8.004	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	3.0	hr	7.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	6.0	hr	3.905	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	8.0	hr	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	12.0	hr	2.464	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	13.0	hr	2.169	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	14.0	hr	2.038	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	15.0	hr	1.835	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	18.0	hr	1.632	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	20.0	hr	1.733	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P7	24.0	hr	1.439	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	1.0	hr	12.296	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	2.0	hr	16.203	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	3.0	hr	14.569	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	4.0	hr	9.171	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	6.0	hr	10.673	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	8.0	hr	6.137	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	12.0	hr	4.169	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	12.5	hr	4.473	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	13.0	hr	4.301	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	14.0	hr	3.337	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	15.0	hr	3.671	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	16.0	hr	3.499	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	18.0	hr	3.103	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_P8	20.0	hr	2.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ug/l	NA

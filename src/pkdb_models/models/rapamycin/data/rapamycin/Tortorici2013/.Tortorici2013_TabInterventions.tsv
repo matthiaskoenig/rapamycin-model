@@ -1,4 +1,5 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Tortorici2013	RAP15	0	NA	hr	oral	single dose	dosing	NR	rapamycin	15	mg	NA
-Tortorici2013	TAC10	0	NA	hr	oral	single dose	dosing	NR	fujimycin	10	mg	NA
-Tortorici2013	TAC10_4H	-4	NA	hr	oral	single dose	dosing	NR	fujimycin	10	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Tortorici2013	RAP15	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	rapamycin	15.0	mg	Single oral dose of sirolimus 15 mg with 240 mL water under fasting conditions in the morning.
+Tortorici2013	RAP15_4H	4.0	NA	hr	NA	NA	oral	single dose	dosing	NR	rapamycin	15.0	mg	Sirolimus 15 mg given 4 h after tacrolimus (treatment SRL 4 h after TRL); time relative to the tacrolimus dose.
+Tortorici2013	TAC10	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	fujimycin	10.0	mg	Single oral dose of tacrolimus 10 mg with 240 mL water under fasting conditions in the morning.
+Tortorici2013	TAC10_4H	-4.0	NA	hr	NA	NA	oral	single dose	dosing	NR	fujimycin	10.0	mg	Tacrolimus 10 mg given 4 h before sirolimus (treatment SRL 4 h after TRL); time relative to the sirolimus dose.

@@ -1,0 +1,614 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	0.25	hr	1.678	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	0.5	hr	5.096	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	0.75	hr	7.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	1.0	hr	7.437	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	2.0	hr	6.938	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	3.0	hr	5.255	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	4.0	hr	4.334	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	5.0	hr	3.36	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	6.0	hr	2.947	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	8.0	hr	2.035	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	10.0	hr	1.731	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	12.0	hr	1.363	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A1	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A1	24.0	hr	0.8985	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	0.25	hr	1.449	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	0.5	hr	4.012	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	0.75	hr	4.235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	1.0	hr	4.791	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	2.0	hr	3.086	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	3.0	hr	2.285	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	4.0	hr	1.899	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	5.0	hr	1.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	6.0	hr	1.291	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	8.0	hr	0.9483	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	10.0	hr	0.8512	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	12.0	hr	0.7409	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A2	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A2	24.0	hr	0.4091	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	0.25	hr	0.5656	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	0.5	hr	2.749	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	0.75	hr	4.504	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	1.0	hr	5.338	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	2.0	hr	4.075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	3.0	hr	2.771	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	4.0	hr	2.004	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	5.0	hr	1.615	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	6.0	hr	1.438	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	8.0	hr	1.098	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	10.0	hr	0.9124	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	12.0	hr	0.7466	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A3	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A3	24.0	hr	0.4557	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	0.25	hr	2.051	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	0.5	hr	3.439	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	0.75	hr	4.435	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	1.0	hr	4.504	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	2.0	hr	3.063	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	3.0	hr	2.393	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	4.0	hr	1.554	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	5.0	hr	1.461	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	6.0	hr	0.9054	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	8.0	hr	1.048	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	10.0	hr	0.8712	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	12.0	hr	0.6252	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A4	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A4	24.0	hr	0.4091	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	0.25	hr	0.9266	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	0.5	hr	3.772	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	0.75	hr	5.855	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	1.0	hr	7.437	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	2.0	hr	5.018	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	3.0	hr	3.743	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	4.0	hr	2.625	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	5.0	hr	2.232	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	6.0	hr	1.958	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	8.0	hr	1.233	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	10.0	hr	1.098	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	12.0	hr	0.8578	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A5	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A5	24.0	hr	0.5317	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	0.25	hr	1.731	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	0.5	hr	6.227	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	0.75	hr	7.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	1.0	hr	7.267	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	2.0	hr	4.681	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	3.0	hr	3.602	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	4.0	hr	2.686	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	5.0	hr	2.338	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	6.0	hr	1.744	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	8.0	hr	1.301	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	10.0	hr	1.214	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	12.0	hr	1.098	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A6	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A6	24.0	hr	0.6449	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	0.25	hr	0.7184	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	0.5	hr	3.831	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	0.75	hr	5.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	1.0	hr	5.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	2.0	hr	3.951	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	3.0	hr	3.412	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	4.0	hr	2.468	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	5.0	hr	2.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	6.0	hr	1.884	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	8.0	hr	1.495	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	10.0	hr	1.301	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	12.0	hr	1.032	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A7	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A7	24.0	hr	0.6498	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	0.25	hr	2.285	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	0.5	hr	4.235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	0.75	hr	4.791	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	1.0	hr	4.645	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	2.0	hr	3.714	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	3.0	hr	2.792	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	4.0	hr	2.449	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	5.0	hr	2.115	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	6.0	hr	1.785	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	8.0	hr	1.506	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	10.0	hr	1.301	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	12.0	hr	0.9705	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	A8	1	FAM,fasted,RAP05	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_A8	24.0	hr	0.6205	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	0.25	hr	2.992	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	0.5	hr	17.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	0.75	hr	21.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	1.0	hr	20.58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	2.0	hr	13.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	3.0	hr	9.633	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	4.0	hr	7.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	5.0	hr	6.108	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	6.0	hr	4.827	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	8.0	hr	3.701	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	10.0	hr	2.859	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	12.0	hr	2.259	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B1	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B1	24.0	hr	1.433	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	0.25	hr	8.029	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	0.5	hr	13.05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	0.75	hr	13.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	1.0	hr	12.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	2.0	hr	6.202	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	3.0	hr	6.017	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	4.0	hr	4.718	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	5.0	hr	3.993	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	6.0	hr	3.253	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	8.0	hr	2.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	10.0	hr	1.956	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	12.0	hr	1.854	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B2	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B2	24.0	hr	1.082	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	0.25	hr	10.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	0.5	hr	26.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	0.75	hr	27.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	1.0	hr	25.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	2.0	hr	15.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	3.0	hr	11.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	4.0	hr	8.531	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	5.0	hr	7.219	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	6.0	hr	5.925	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	8.0	hr	4.543	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	10.0	hr	3.404	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	12.0	hr	2.732	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B3	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B3	24.0	hr	1.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	0.25	hr	5.328	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	0.5	hr	20.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	0.75	hr	28.97	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	1.0	hr	30.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	2.0	hr	20.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	3.0	hr	14.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	4.0	hr	11.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	5.0	hr	9.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	6.0	hr	7.968	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	8.0	hr	5.534	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	10.0	hr	4.718	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	12.0	hr	3.786	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B4	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B4	24.0	hr	2.311	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	0.25	hr	13.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	0.5	hr	28.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	0.75	hr	31.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	1.0	hr	30.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	2.0	hr	18.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	3.0	hr	14.08	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	4.0	hr	10.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	5.0	hr	8.929	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	6.0	hr	7.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	8.0	hr	5.451	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	10.0	hr	4.275	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	12.0	hr	3.328	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B5	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B5	24.0	hr	2.242	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	0.25	hr	7.056	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	0.5	hr	19.97	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	0.75	hr	31.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	1.0	hr	35.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	2.0	hr	24.89	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	3.0	hr	18.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	4.0	hr	14.08	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	5.0	hr	12.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	6.0	hr	9.416	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	8.0	hr	7.003	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	10.0	hr	5.493	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	12.0	hr	4.612	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B6	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B6	24.0	hr	2.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	0.25	hr	7.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	0.5	hr	20.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	0.75	hr	25.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	1.0	hr	23.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	2.0	hr	15.08	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	3.0	hr	11.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	4.0	hr	9.634	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	5.0	hr	8.029	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	6.0	hr	6.691	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	8.0	hr	5.052	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	10.0	hr	4.407	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	12.0	hr	3.228	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B7	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B7	24.0	hr	2.401	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	0.25	hr	8.729	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	0.5	hr	18.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	0.75	hr	21.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	1.0	hr	22.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	2.0	hr	14.41	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	3.0	hr	9.931	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	4.0	hr	7.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	5.0	hr	5.492	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	6.0	hr	4.407	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	8.0	hr	3.456	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	10.0	hr	2.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	12.0	hr	2.311	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	B8	1	FAM,fasted,RAP2	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_B8	24.0	hr	1.511	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	0.25	hr	36.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	0.5	hr	93.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	0.75	hr	136.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	1.0	hr	154.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	2.0	hr	125.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	3.0	hr	85.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	4.0	hr	71.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	5.0	hr	57.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	6.0	hr	46.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	8.0	hr	34.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	10.0	hr	28.89	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	12.0	hr	27.18	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C1	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C1	24.0	hr	19.61	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	0.25	hr	94.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	0.5	hr	127.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	0.75	hr	120.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	1.0	hr	102.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	2.0	hr	61.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	3.0	hr	43.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	4.0	hr	33.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	5.0	hr	26.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	6.0	hr	22.48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	8.0	hr	16.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	10.0	hr	14.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	12.0	hr	13.31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C2	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C2	24.0	hr	10.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	0.25	hr	31.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	0.5	hr	79.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	0.75	hr	96.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	1.0	hr	94.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	2.0	hr	63.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	3.0	hr	45.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	4.0	hr	36.01	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	5.0	hr	28.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	6.0	hr	24.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	8.0	hr	17.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	10.0	hr	14.58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	12.0	hr	12.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C3	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C3	24.0	hr	7.817	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	0.25	hr	78.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	0.5	hr	134.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	0.75	hr	142.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	1.0	hr	135.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	2.0	hr	85.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	3.0	hr	61.76	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	4.0	hr	52.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	5.0	hr	45.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	6.0	hr	35.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	8.0	hr	26.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	10.0	hr	20.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	12.0	hr	18.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C4	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C4	24.0	hr	13.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	0.25	hr	34.41	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	0.5	hr	110.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	0.75	hr	143.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	1.0	hr	136.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	2.0	hr	95.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	3.0	hr	72.45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	4.0	hr	57.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	5.0	hr	48.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	6.0	hr	38.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	8.0	hr	26.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	10.0	hr	21.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	12.0	hr	19.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C5	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C5	24.0	hr	14.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	0.25	hr	60.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	0.5	hr	110.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	0.75	hr	105.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	1.0	hr	106.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	2.0	hr	70.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	3.0	hr	50.31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	4.0	hr	36.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	5.0	hr	31.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	6.0	hr	23.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	8.0	hr	19.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	10.0	hr	15.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	12.0	hr	11.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C6	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C6	24.0	hr	9.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	0.25	hr	69.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	0.5	hr	114.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	0.75	hr	111.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	1.0	hr	102.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	2.0	hr	66.14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	3.0	hr	48.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	4.0	hr	35.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	5.0	hr	30.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	6.0	hr	23.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	8.0	hr	18.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	10.0	hr	14.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	12.0	hr	12.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C7	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C7	24.0	hr	8.694	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	0.25	hr	75.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	0.5	hr	110.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	0.75	hr	110.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	1.0	hr	101.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	2.0	hr	68.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	3.0	hr	48.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	4.0	hr	37.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	5.0	hr	30.01	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	6.0	hr	24.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	8.0	hr	17.76	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	10.0	hr	14.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	12.0	hr	11.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	C8	1	FAM,fasted,RAP10	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_C8	24.0	hr	8.498	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	0.25	hr	85.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	0.5	hr	270.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	0.75	hr	239.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	1.0	hr	183.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	2.0	hr	121.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	3.0	hr	96.34	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	4.0	hr	79.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	5.0	hr	74.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	6.0	hr	61.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	8.0	hr	53.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	10.0	hr	48.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	12.0	hr	42.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1	24.0	hr	36.76	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	0.25	hr	72.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	0.5	hr	113.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	0.75	hr	117.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	1.0	hr	114.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	2.0	hr	113.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	3.0	hr	104.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	4.0	hr	96.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	5.0	hr	69.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	6.0	hr	57.56	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	8.0	hr	42.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	10.0	hr	36.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	12.0	hr	32.49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_FD	24.0	hr	25.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_late	24.0	hr	37.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_late	48.0	hr	25.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D1	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D1_late	504.0	hr	0.3175	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	0.25	hr	154.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	0.5	hr	186.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	0.75	hr	175.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	1.0	hr	156.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	2.0	hr	105.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	3.0	hr	80.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	4.0	hr	61.58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	5.0	hr	58.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	6.0	hr	53.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	8.0	hr	43.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	10.0	hr	39.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	12.0	hr	33.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2	24.0	hr	29.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	0.5	hr	54.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	0.75	hr	132.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	1.0	hr	154.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	2.0	hr	149.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	3.0	hr	118.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	4.0	hr	91.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	5.0	hr	71.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	6.0	hr	54.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	8.0	hr	48.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	10.0	hr	39.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	12.0	hr	33.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_FD	24.0	hr	28.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_late	24.0	hr	29.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_late	48.0	hr	16.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D2	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D2_late	504.0	hr	0.2273	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	0.25	hr	113.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	0.5	hr	272.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	0.75	hr	260.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	1.0	hr	225.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	2.0	hr	141.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	3.0	hr	113.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	4.0	hr	89.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	5.0	hr	76.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	6.0	hr	72.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	8.0	hr	59.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	10.0	hr	49.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	12.0	hr	43.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3	24.0	hr	31.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	0.25	hr	117.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	0.5	hr	216.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	0.75	hr	223.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	1.0	hr	208.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	2.0	hr	168.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	3.0	hr	149.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	4.0	hr	128.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	5.0	hr	132.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	6.0	hr	99.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	8.0	hr	69.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	10.0	hr	58.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	12.0	hr	52.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_FD	24.0	hr	39.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_late	24.0	hr	32.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_late	48.0	hr	24.14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D3	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D3_late	504.0	hr	0.5408	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	0.25	hr	79.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	0.5	hr	168.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	0.75	hr	175.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	1.0	hr	157.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	2.0	hr	109.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	3.0	hr	87.29	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	4.0	hr	65.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	5.0	hr	52.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	6.0	hr	47.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	8.0	hr	36.48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	10.0	hr	29.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	12.0	hr	24.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4	24.0	hr	16.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	0.25	hr	62.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	0.5	hr	99.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	0.75	hr	104.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	1.0	hr	99.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	2.0	hr	110.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	3.0	hr	98.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	4.0	hr	95.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	5.0	hr	76.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	6.0	hr	63.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	8.0	hr	42.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	10.0	hr	30.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	12.0	hr	25.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_FD	24.0	hr	16.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_late	24.0	hr	16.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_late	48.0	hr	11.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D4	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D4_late	504.0	hr	0.2253	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	0.25	hr	39.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	0.5	hr	127.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	0.75	hr	172.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	1.0	hr	166.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	2.0	hr	120.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	3.0	hr	95.61	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	4.0	hr	73.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	5.0	hr	63.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	6.0	hr	51.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	8.0	hr	40.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	10.0	hr	35.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	12.0	hr	31.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5	24.0	hr	24.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	0.25	hr	89.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	0.5	hr	116.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	0.75	hr	114.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	1.0	hr	104.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	2.0	hr	113.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	3.0	hr	111.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	4.0	hr	91.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	5.0	hr	73.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	6.0	hr	45.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	8.0	hr	43.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	10.0	hr	37.76	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	12.0	hr	30.13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_FD	24.0	hr	23.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_late	24.0	hr	24.45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_late	48.0	hr	18.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D5	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D5_late	504.0	hr	0.2994	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	0.25	hr	121.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	0.5	hr	250.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	0.75	hr	250.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	1.0	hr	246.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	2.0	hr	163.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	3.0	hr	123.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	4.0	hr	103.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	5.0	hr	88.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	6.0	hr	75.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	8.0	hr	62.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	10.0	hr	56.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	12.0	hr	46.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6	24.0	hr	34.86	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	0.25	hr	44.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	0.5	hr	112.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	0.75	hr	138.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	1.0	hr	152.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	2.0	hr	152.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	3.0	hr	134.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	4.0	hr	97.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	5.0	hr	76.61	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	6.0	hr	54.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	8.0	hr	50.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	10.0	hr	41.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	12.0	hr	37.48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_FD	24.0	hr	26.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_late	24.0	hr	35.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_late	48.0	hr	24.75	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D6	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D6_late	504.0	hr	0.5398	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	0.25	hr	54.13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	0.5	hr	225.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	0.75	hr	205.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	1.0	hr	171.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	2.0	hr	101.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	3.0	hr	81.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	4.0	hr	68.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	5.0	hr	63.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	6.0	hr	54.13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	8.0	hr	46.86	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	10.0	hr	45.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	12.0	hr	39.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7	24.0	hr	33.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	0.25	hr	55.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	0.5	hr	147.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	0.75	hr	131.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	1.0	hr	121.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	2.0	hr	105.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	3.0	hr	107.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	4.0	hr	93.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	5.0	hr	89.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	6.0	hr	74.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	8.0	hr	46.62	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	10.0	hr	48.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	12.0	hr	44.56	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_FD	24.0	hr	32.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_late	24.0	hr	34.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_late	48.0	hr	23.34	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D7	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D7_late	336.0	hr	0.7462	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	0.25	hr	70.05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	0.5	hr	212.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	0.75	hr	207.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	1.0	hr	172.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	2.0	hr	115.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	3.0	hr	84.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	4.0	hr	70.05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	5.0	hr	60.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	6.0	hr	50.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	8.0	hr	39.36	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	10.0	hr	32.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	12.0	hr	28.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8	24.0	hr	20.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	0.25	hr	32.49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	0.5	hr	117.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	0.75	hr	129.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	1.0	hr	130.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	2.0	hr	94.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	3.0	hr	98.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	4.0	hr	87.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	5.0	hr	71.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	6.0	hr	57.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	8.0	hr	39.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	10.0	hr	31.29	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	12.0	hr	27.32	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fed,RAP40_FD	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_FD	24.0	hr	16.75	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_late	24.0	hr	20.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_late	48.0	hr	14.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	D8	1	FAM,fasted,RAP40	concentration	NA	NA	rapamycin	blood	LC MS/MS	rapamycin_D8_late	336.0	hr	0.664	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 1b: late concentration before the 40 mg fed dose
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	0.25	hr	NA	7.985	NA	3.214999999999999	1.1366741507573748	0.40262993112085144	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	0.5	hr	NA	20.79	NA	4.84	1.7111984104714448	0.23280423280423282	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	0.75	hr	NA	25.37	NA	6.09	2.153140148713037	0.24004729996058335	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	1.0	hr	NA	24.94	NA	7.199999999999999	2.5455844122715705	0.2886928628708901	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	2.0	hr	NA	16.13	NA	5.490000000000002	1.9410081143570734	0.34035957842529463	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	3.0	hr	NA	12.07	NA	3.879999999999999	1.3717871555019017	0.3214581607290803	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	4.0	hr	NA	9.232	NA	2.958	1.0458109293749038	0.32040727902946275	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	5.0	hr	NA	7.758	NA	2.6019999999999994	0.9199459223236981	0.33539572054653255	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	6.0	hr	NA	6.249	NA	2.0140000000000002	0.7120565286548534	0.32229156665066416	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	8.0	hr	NA	4.673	NA	1.423	0.5031064748142285	0.3045153006633854	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	10.0	hr	NA	3.735	NA	1.1949999999999998	0.4224963017589621	0.31994645247657294	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	12.0	hr	NA	3.023	NA	0.9089999999999998	0.3213800320492858	0.30069467416473694	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	24.0	hr	NA	1.91	NA	0.5549999999999999	0.1962221317792669	0.2905759162303665	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP2	NA	8	FAM,fasted,RAP2	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP2	48.0	hr	NA	1.38	NA	0.41300000000000003	0.14601755031502206	0.2992753623188406	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.25	hr	NA	1.431	NA	0.6339999999999999	0.22415284963613552	0.4430468204053109	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.5	hr	NA	4.188	NA	1.0670000000000002	0.37724146776302314	0.2547755491881567	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.75	hr	NA	5.613	NA	1.3599999999999994	0.48083261120685206	0.24229467308034908	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	1.0	hr	NA	5.933	NA	1.2910000000000004	0.4564374272559165	0.21759649418506666	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	2.0	hr	NA	4.341	NA	1.2589999999999995	0.44512371875693146	0.2900253397834599	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	3.0	hr	NA	3.3	NA	0.9800000000000004	0.3464823227814084	0.2969696969696971	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	4.0	hr	NA	2.516	NA	0.8490000000000002	0.3001668286136895	0.3374403815580287	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	5.0	hr	NA	2.13	NA	0.6110000000000002	0.21602112165249032	0.2868544600938968	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	6.0	hr	NA	1.751	NA	0.5950000000000002	0.21036426740299793	0.3398058252427186	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	8.0	hr	NA	1.339	NA	0.355	0.12551145366061217	0.26512322628827484	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	10.0	hr	NA	1.165	NA	0.29499999999999993	0.10429825022501572	0.25321888412017163	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	12.0	hr	NA	0.9336	NA	0.23940000000000006	0.08464068170802976	0.25642673521850906	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	24.0	hr	NA	0.5798	NA	0.16600000000000004	0.05868986283848345	0.28630562262849263	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP05	NA	8	FAM,fasted,RAP05	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP05	48.0	hr	NA	0.4163	NA	0.10729999999999995	0.03793627881065825	0.2577468171991351	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.25	hr	NA	60.21	NA	23.300000000000004	8.23779400082328	0.38697890715827943	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.5	hr	NA	110.4	NA	17.299999999999997	6.116473657263635	0.1567028985507246	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.75	hr	NA	121.1	NA	17.900000000000006	6.328605691619602	0.14781172584640798	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	1.0	hr	NA	116.7	NA	22.299999999999997	7.8842406102300036	0.19108826049700084	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	2.0	hr	NA	79.52	NA	21.58	7.629682169002846	0.2713782696177062	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	3.0	hr	NA	57.06	NA	14.920000000000002	5.275016587651645	0.26147914475990186	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	4.0	hr	NA	45.18	NA	14.280000000000001	5.048742417671949	0.31606905710491373	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	5.0	hr	NA	37.28	NA	11.5	4.065863991822648	0.3084763948497854	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	6.0	hr	NA	29.87	NA	9.029999999999998	3.192587117057261	0.3023100100435218	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	8.0	hr	NA	22.13	NA	6.57	2.3228457761978087	0.29688206055128785	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	10.0	hr	NA	18.0	NA	5.370000000000001	1.8985817074858804	0.2983333333333334	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	12.0	hr	NA	15.92	NA	5.4	1.9091883092036783	0.3391959798994975	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	24.0	hr	NA	11.47	NA	4.039999999999999	1.4283556979968255	0.35222319093286825	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP10	NA	8	FAM,fasted,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	48.0	hr	NA	8.162	NA	3.1979999999999986	1.130663743117289	0.3918157314383727	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	0.25	hr	NA	90.43	NA	38.16999999999999	13.495132918945254	0.42209443768660826	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	0.5	hr	NA	216.0	NA	52.30000000000001	18.490842328028222	0.2421296296296297	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	0.75	hr	NA	212.5	NA	35.69999999999999	12.621856044179868	0.16799999999999995	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	1.0	hr	NA	186.7	NA	33.400000000000006	11.808683245815345	0.17889662560257102	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	2.0	hr	NA	123.4	NA	21.599999999999994	7.636753236814711	0.1750405186385737	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	3.0	hr	NA	96.09	NA	16.310000000000002	5.766455800576296	0.16973670517223438	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	4.0	hr	NA	77.17	NA	13.739999999999995	4.8578235867515795	0.17804846442918226	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	5.0	hr	NA	67.86	NA	11.620000000000005	4.108290398693843	0.17123489537282646	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	6.0	hr	NA	58.56	NA	10.429999999999993	3.6875618638878427	0.17810792349726762	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	8.0	hr	NA	48.1	NA	10.119999999999997	3.5779603128039295	0.21039501039501032	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	10.0	hr	NA	42.5	NA	9.119999999999997	3.2244069222106555	0.21458823529411758	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	12.0	hr	NA	36.57	NA	7.93	2.8036783874046605	0.2168444079846869	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	24.0	hr	NA	28.68	NA	7.310000000000002	2.584475285236832	0.25488145048814514	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fasted,RAP40	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40	48.0	hr	NA	19.92	NA	5.349999999999998	1.8915106396740138	0.26857429718875486	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	0.25	hr	NA	66.4	NA	27.11999999999999	9.58836795288958	0.4084337349397589	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	0.5	hr	NA	132.7	NA	37.900000000000006	13.399673503485076	0.2856066314996233	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	0.75	hr	NA	140.0	NA	38.0	13.435028842544401	0.2714285714285714	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	1.0	hr	NA	135.9	NA	35.900000000000006	12.69256672229853	0.2641648270787344	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	2.0	hr	NA	122.8	NA	25.299999999999997	8.944900782009825	0.2060260586319218	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	3.0	hr	NA	112.5	NA	19.80000000000001	7.0003571337468244	0.1760000000000001	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	4.0	hr	NA	95.63	NA	15.969999999999999	5.646247647774581	0.16699780403639025	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	5.0	hr	NA	80.89	NA	23.11	8.170618856610556	0.28569662504635923	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	6.0	hr	NA	63.01	NA	17.6	6.222539674441618	0.2793207427392478	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	8.0	hr	NA	46.92	NA	10.079999999999998	3.563818177180199	0.2148337595907928	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	10.0	hr	NA	40.11	NA	9.719999999999999	3.4365389565666202	0.24233358264771876	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	12.0	hr	NA	35.05	NA	9.450000000000003	3.341079541106438	0.2696148359486449	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	24.0	hr	NA	25.51	NA	7.779999999999998	2.7506453788156686	0.3049784398275185	NA	NA	NA	NA	NA	ng/ml	NA
+BasaDenes2019	RAP40	NA	8	FAM,fed,RAP40_FD	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP40_FD	48.0	hr	NA	18.87	NA	6.219999999999999	2.1991020894901623	0.3296237413884472	NA	NA	NA	NA	NA	ng/ml	NA

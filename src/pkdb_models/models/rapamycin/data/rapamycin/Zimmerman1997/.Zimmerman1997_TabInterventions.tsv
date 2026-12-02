@@ -1,12 +1,14 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Zimmerman1997	PLACEBO	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	0.0	mg/m^2	Doses were administered twice daily for 13 days and once on the morning of study day 14.
-Zimmerman1997	RAP05	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	0.5	mg/m^2	NA
-Zimmerman1997	RAP1	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	1.0	mg/m^2	NA
-Zimmerman1997	RAP1_5	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	1.5	mg/m^2	NA
-Zimmerman1997	RAP2_5	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	2.5	mg/m^2	NA
-Zimmerman1997	RAP2_5B	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	2.5	mg/m^2	NA
-Zimmerman1997	RAP3	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	3.0	mg/m^2	NA
-Zimmerman1997	RAP3_5	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	3.5	mg/m^2	NA
-Zimmerman1997	RAP4	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	4.0	mg/m^2	NA
-Zimmerman1997	RAP5	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	5.0	mg/m^2	NA
-Zimmerman1997	RAP6_5	0	NA	hr	oral	multiple dose	dosing	solution	rapamycin	6.5	mg/m^2	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Zimmerman1997	CYCLOSPORINE	NA	NA	NA	NA	NA	oral	multiple dose	qualitative dosing	NA	cyclosporine	NA	NO_UNIT	Individualized steady-state oral cyclosporine for at least 3 months: 225 to 500 mg once daily or 75 to 400 mg twice daily; given 3 hours after the sirolimus dose on days 1 and 14.
+Zimmerman1997	PLACEBO	0.0	NA	hr	12.0	27.0	oral	multiple dose	qualitative dosing	solution	placebo	NA	NO_UNIT	Equal volume of a nonaqueous placebo mixture with identical excipients, diluted with water, on the sirolimus schedule.
+Zimmerman1997	PREDNISONE	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	prednisone	13.6	mg/day	Prednisone 13.6 +- 4 mg/day (mean +- SD). Patients also received azathioprine (characteristica medication).
+Zimmerman1997	RAP1	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	1.0	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP1_5	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	1.5	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP2_5	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	2.5	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP3	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	3.0	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP3_5	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	3.5	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP4	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	4.0	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP05	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	0.5	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP5	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	5.0	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP6_5	0.0	NA	hr	12.0	27.0	oral	multiple dose	dosing	solution	rapamycin	6.5	mg/m^2	Oral sirolimus solution (5 mg/mL concentrate diluted with about 2 ounces of water), twice daily for 13 days and once on the morning of day 14; dose based on body surface area.
+Zimmerman1997	RAP_RANGE	0.0	NA	hr	12.0	27.0	oral	multiple dose	qualitative dosing	solution	rapamycin	NA	mg/m^2	All sirolimus dose groups (0.5 to 6.5 mg/m2/12 hr) together.

@@ -1,5 +1,6 @@
 """Simulation experiment of the study KorthBradley2012."""
 
+import itertools
 from typing import ClassVar, override
 
 from pkpdsim.metadata import (
@@ -30,10 +31,10 @@ class KorthBradley2012(RapamycinSimulationExperiment):
     Healthy subjects (29 men, 1 woman; 14 black, 16 white; 79 kg) took a single
     dose of 5 mg sirolimus as 5 x 1 mg Rapamune tablets (reference) or as
     10 x 0.5 mg tablets of two prototypes (nonshellac, shellac) in a randomized
-    crossover after an overnight fast of at least 10 h (Fig1, 0-144 h, and
-    Fig2, 0-6 h, mean and SE). The formulations are bioequivalent and are
-    simulated alike. Fig1 is mapped, Fig2 (the early phase on a linear axis)
-    is plotted.
+    crossover after an overnight fast of at least 10 h (Fig1, 8-144 h, mean,
+    and Fig2, 0.5-5 h, mean and SE; the early markers of Fig1 overlap). The
+    formulations are bioequivalent and are simulated alike. Both figures are
+    mapped.
     """
 
     interventions: ClassVar[list[str]] = ["RAP_T5", "RAP_NS5", "RAP_S5"]
@@ -59,7 +60,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[label] = dset
 
@@ -78,7 +79,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
                     "BW": Q(79, "kg"),
                     # dose
                     "PODOSE_rap": Q(5, "mg"),
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                 },
             )
 
@@ -88,12 +89,17 @@ class KorthBradley2012(RapamycinSimulationExperiment):
     def fit_mappings(self) -> dict[str, FitMapping]:
 
         mappings = {}
-        for intervention in self.interventions:
-            mappings[f"fm_rap_{intervention}"] = FitMapping(
+        # Fig1 has the data from 8 h, Fig2 the absorption (0.5 to 5 h), whose
+        # markers overlap in Fig1
+        for intervention, (key, dataset) in itertools.product(
+            self.interventions,
+            [("fm_rap", "rapamycin"), ("fm_rap2", "rapamycin2")],
+        ):
+            mappings[f"{key}_{intervention}"] = FitMapping(
                 self,
                 reference=FitData(
                     self,
-                    dataset=f"rapamycin_{intervention}",
+                    dataset=f"{dataset}_{intervention}",
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
@@ -103,7 +109,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -143,7 +149,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
                 plot.add_data(
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                     label=label,
                     color=color,
                 )

@@ -1,0 +1,13 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	0.5	hr	5.928863050811341e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	0.75	hr	0.00014515869498942156	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	1.0	hr	0.00016867724768175436	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	2.0	hr	0.00016375475990894052	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	3.0	hr	0.00012962551135076457	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	4.0	hr	0.0001003968728419677	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	5.0	hr	7.831131103460957e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	6.0	hr	5.972618497680797e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	8.0	hr	5.335976745730207e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	10.0	hr	4.289127679378463e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	12.0	hr	3.68967805726691e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP40	D2	1	dimensionless	FAM,fed,RAP40_FD	concentration			rapamycin	blood	LC MS/MS	rapamycin_D2_FD	24.0	hr	3.15039217460086e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		

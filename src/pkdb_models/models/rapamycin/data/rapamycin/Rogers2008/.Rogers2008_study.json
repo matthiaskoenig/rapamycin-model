@@ -1,0 +1,22 @@
+{
+  "study": "Rogers2008",
+  "collected": "2025-09-09",
+  "dating": "git",
+  "dating_commit": "a364440bcc4f67cb00b406ed69dbf7dc6a431140",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01081",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Rogers2008_Fig1.tsv": "b53777e81a882fc94daea289330fb60a579671904f67d53abb41ab7955394112",
+    ".Rogers2008_Fig2.tsv": "f395b98e126694345f1cf139f9d898cd5d089aa3712a2f188315ddb9301b3d21",
+    ".Rogers2008_Fig3.tsv": "7b7caeb3349ba2ad9b6eec26143bbd74c24378c17a671024de70930969314225",
+    ".Rogers2008_Fig4.tsv": "ba82f9e32edd67a004d3e24117534338b4f77988aa232e7358ed01f9fd0df11a",
+    ".Rogers2008_TabGroups.tsv": "e07c107cd91750dee9e12b6195f05e2f93d6a11f9b86d279b4542bba1f490665",
+    ".Rogers2008_TabIndividuals.tsv": "4b7e3655d4b4ee902453e053736271b3c42b30ae1a866ebe847c020c5422098b",
+    ".Rogers2008_TabInterventions.tsv": "51b397caf15d47e6208b058b969df2bc5bd15962d0cff946a7526582777bb04f"
+  },
+  "versions": {}
+}

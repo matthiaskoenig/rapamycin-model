@@ -23,6 +23,7 @@ from pkpdsim.metadata import Coadministration
 from sbmlsim.console import console
 from sbmlsim.experiment import SimulationExperiment
 from sbmlsim.fit import FitMapping, FitMappingCollection, MappingKind
+from sbmlsim.fit.filters import NamedMappings, named
 from sbmlsim.fit.helpers import FitMappings, MappingFilter
 
 from pkdb_models.models.rapamycin import DATA_PATHS, RAPAMYCIN_PATH
@@ -46,11 +47,6 @@ from pkdb_models.models.rapamycin.experiments.studies import (
     Zimmerman2003,
     Zimmerman2008,
 )
-
-#: the keys of fit mappings by study: the keys of the mappings are SIds of their
-#: experiment, which two studies can share, so a named mapping is named with
-#: its study
-type NamedMappings = dict[str, set[str]]
 
 EXPERIMENT_CLASSES: list[type[SimulationExperiment]] = [
     BasaDenes2019,
@@ -98,10 +94,10 @@ INTERACTION_VALIDATION: NamedMappings = {
     # cyclosporine, gut CYP3A and P-glycoprotein, steady state of renal
     # transplant patients
     "Kelly1999": {
-        "fm_rap_RAP_L__CSA",
-        "fm_rap_RAP_T2__CSA",
-        "fm_rap_RAP_T4__CSA",
-        "fm_rap_RAP_T8__CSA",
+        "fm_rap_RAP_L_CSA",
+        "fm_rap_RAP_T2_CSA",
+        "fm_rap_RAP_T4_CSA",
+        "fm_rap_RAP_T8_CSA",
     },
     # tacrolimus, no interaction in the data (AUC ratios 0.97 and 1.07)
     "Tortorici2013": {"fm_rap_TAC10", "fm_rap_TAC10_4H"},
@@ -179,18 +175,6 @@ VALIDATION_MAPPINGS: NamedMappings = {
     )
     for study in INTERACTION_VALIDATION | DOSE_VALIDATION | LIMITATION_VALIDATION
 }
-
-
-def study(fit_mapping: FitMapping) -> str:
-    """Get the study of a fit mapping, the id of its experiment."""
-    return fit_mapping.reference.experiment.sid
-
-
-def named(
-    mappings: NamedMappings, fit_mapping_key: str, fit_mapping: FitMapping
-) -> bool:
-    """Check whether a fit mapping is one of the named mappings of its study."""
-    return fit_mapping_key in mappings.get(study(fit_mapping), set())
 
 
 def check_named(mappings: NamedMappings, fit_mappings: FitMappings) -> None:

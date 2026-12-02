@@ -1,31 +1,31 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.67	hr	NA	68.908911848536	NA	18.7435136175064	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	1.0	hr	NA	63.7077444098159	NA	30.145855267899	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	2.0	hr	NA	37.1424445766129	NA	19.0867965390752	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	3.0	hr	NA	28.4996685449981	NA	8.9059721180012	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	4.0	hr	NA	22.0835825832901	NA	7.9548502929357	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	6.0	hr	NA	14.4834668272795	NA	5.65349634685326	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	8.0	hr	NA	10.3757401459027	NA	4.81959074593104	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	12.0	hr	NA	6.93973483655462	NA	2.53234722409549	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	15.0	hr	NA	5.64773842239215	NA	1.8017401143612	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	24.0	hr	NA	4.6873465348083	NA	1.67781287695485	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	48.0	hr	NA	3.29270504363653	NA	1.30649980366002	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	72.0	hr	NA	2.73278406720158	NA	1.2809126338395	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	96.0	hr	NA	2.1808019337465	NA	1.25469733797054	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	120.0	hr	NA	1.62481665701522	NA	0.974967695889944	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	144.0	hr	NA	1.29662762240517	NA	0.689574985305086	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	0.67	hr	NA	80.2690658384878	NA	46.4304448108952	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	1.0	hr	NA	82.4864551653833	NA	31.9055885534277	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	2.0	hr	NA	53.3373869305918	NA	22.1580560437795	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	3.0	hr	NA	51.5511900981079	NA	15.6882987893044	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	4.0	hr	NA	37.1728207007324	NA	13.3354933398906	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	6.0	hr	NA	22.7617552234964	NA	6.3263634120735	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	8.0	hr	NA	18.1790711016986	NA	5.5323397697065	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	12.0	hr	NA	13.0196677488451	NA	3.9622060595038	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	15.0	hr	NA	10.9808182726042	NA	3.2444938485244	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	24.0	hr	NA	8.13684338585315	NA	2.40418679705065	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	48.0	hr	NA	5.86736057260027	NA	1.83789580913522	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	72.0	hr	NA	4.25979017197806	NA	2.15089841720244	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	96.0	hr	NA	3.40215539857699	NA	1.47942408533685	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	120.0	hr	NA	2.73576440238575	NA	1.76262523824229	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	RAP10, DIL120	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	144.0	hr	NA	2.04107308045954	NA	1.18062830341103	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.67	hr	NA	68.7	NA	18.82	4.435916540643609	0.2739446870451237	NA	NA	NA	NA	NA	ng/ml	0.67 h = 40 min after the sirolimus dose
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	1.0	hr	NA	64.31	NA	30.22	7.122922309152489	0.4699113668169802	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	2.0	hr	NA	37.34	NA	19.240000000000002	4.534911490009725	0.5152651312265667	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	3.0	hr	NA	28.52	NA	8.84	2.08360798189636	0.30995792426367463	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	4.0	hr	NA	22.23	NA	8.08	1.9044742639957681	0.3634727845254161	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	6.0	hr	NA	14.44	NA	5.622	1.32511810794359	0.3893351800554017	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	8.0	hr	NA	10.27	NA	4.744999999999999	1.1184072255767226	0.46202531645569617	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	12.0	hr	NA	6.91	NA	2.537	0.5979766346234238	0.3671490593342981	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	15.0	hr	NA	5.639	NA	1.8070000000000004	0.42591398453469725	0.32044688774605434	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	24.0	hr	NA	4.696	NA	1.7159999999999997	0.40446507883870514	0.3654173764906303	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	48.0	hr	NA	3.274	NA	1.289	0.3038202136498199	0.3937080024434942	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	72.0	hr	NA	2.726	NA	1.274	0.30028467974388723	0.4673514306676449	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	96.0	hr	NA	2.18	NA	1.2563000000000002	0.2961127497348866	0.5762844036697248	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	120.0	hr	NA	1.624	NA	0.9735000000000001	0.22945615049503473	0.5994458128078818	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10	144.0	hr	NA	1.298	NA	0.6922	0.1631531046457761	0.5332819722650232	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	0.67	hr	NA	80.83	NA	44.67	10.528819971867694	0.552641346034888	NA	NA	NA	NA	NA	ng/ml	0.67 h = 40 min after the sirolimus dose
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	1.0	hr	NA	82.28	NA	32.31999999999999	7.617897055983071	0.3928050559066601	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	2.0	hr	NA	52.75	NA	22.53	5.310371926710973	0.4271090047393365	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	3.0	hr	NA	51.16	NA	15.719999999999999	3.705239533417509	0.30727130570758404	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	4.0	hr	NA	37.34	NA	12.54	2.9557063453597685	0.335832886984467	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	6.0	hr	NA	22.69	NA	6.059999999999999	1.428355697996826	0.26707800793301006	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	8.0	hr	NA	18.05	NA	5.640000000000001	1.3293607486307095	0.3124653739612189	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	12.0	hr	NA	12.84	NA	4.059999999999999	0.9569511772057941	0.3161993769470404	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	15.0	hr	NA	10.97	NA	3.1799999999999997	0.7495331880577404	0.2898814949863263	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	24.0	hr	NA	8.254	NA	2.276	0.536458344660194	0.2757450932881027	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	48.0	hr	NA	5.902	NA	1.8250000000000002	0.43015662522181647	0.30921721450355816	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	72.0	hr	NA	4.285	NA	2.1499999999999995	0.506759859850359	0.5017502917152857	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	96.0	hr	NA	3.427	NA	1.4890000000000003	0.3509606657289232	0.4344908082871317	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	120.0	hr	NA	2.726	NA	1.7599999999999998	0.41483597829610785	0.6456346294937637	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP10_DIL120	144.0	hr	NA	2.041	NA	1.1670000000000003	0.2750645378815671	0.5717785399314064	NA	NA	NA	NA	NA	ng/ml	NA

@@ -1,11 +1,25 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	sd	se	unit	comments
-Wang2014	all	15.0	RAP	cmax	rapamycin	blood	LC MS/MS	NA	NA	14.0	NA	NA	12.2	NA	ng/ml	NA
-Wang2014	all	15.0	RAP	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.5	1.5	6.0	NA	NA	hr	NA
-Wang2014	all	15.0	RAP	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	189.0	NA	NA	158.0	NA	ng*hr/ml	NA
-Wang2014	all	15.0	RAP	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	9.6	NA	NA	3.3	NA	l/h	NA
-Wang2014	all	15.0	RAP	cthrough	rapamycin	blood	LC MS/MS	NA	NA	5.6	NA	NA	4.8	NA	ng/ml	NA
-Wang2014	all	9.0	RAP, CSA	cmax	rapamycin	blood	LC MS/MS	NA	NA	14.3	NA	NA	16.0	NA	ng/ml	NA
-Wang2014	all	9.0	RAP, CSA	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.5	1.0	2.0	NA	NA	hr	NA
-Wang2014	all	9.0	RAP, CSA	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	217.0	NA	NA	287.0	NA	ng*hr/ml	NA
-Wang2014	all	9.0	RAP, CSA	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	11.1	NA	NA	5.8	NA	l/h	NA
-Wang2014	all	9.0	RAP, CSA	cthrough	rapamycin	blood	LC MS/MS	NA	NA	6.5	NA	NA	8.5	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Wang2014	all	NA	24	RAP	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	auc_end_rapamycin_blood_RAP_all	24.0	hr	NA	199.0	NA	210.0	42.86607049870562	1.0552763819095476	NA	NA	NA	NA	NA	ng*hr/ml	AUCtau, tau = 24 h, steady state; all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	auc_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	auc_per_dose_rapamycin_blood_RAP_all	24.0	hr	NA	240.0	NA	126.0	25.719642299223374	0.525	NA	NA	NA	NA	NA	ng*hr/ml/(2*mg)	DN-AUCtau, normalized to a 2-mg dose; all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cmax_rapamycin_blood_RAP_all	NA	NA	NA	14.1	NA	13.4	2.7352635461078827	0.950354609929078	NA	NA	NA	NA	NA	ng/ml	all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	cmax_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cmax_per_dose_rapamycin_blood_RAP_all	NA	NA	NA	17.4	NA	9.6	1.9595917942265426	0.5517241379310345	NA	NA	NA	NA	NA	ng/ml/(2*mg)	DN-Cmax, normalized to a 2-mg dose; all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	cthrough	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cthrough_rapamycin_blood_RAP_all_Tab1	NA	NA	NA	5.9	NA	6.3	1.2859821149611685	1.0677966101694913	NA	NA	NA	NA	NA	ng/ml	steady-state trough concentration; all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	cthrough_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cthrough_per_dose_rapamycin_blood_RAP_all	NA	NA	NA	7.1	NA	3.7	0.7552593373581467	0.5211267605633804	NA	NA	NA	NA	NA	ng/ml/(2*mg)	DN-Ctrough, normalized to a 2-mg dose, steady-state trough concentration; all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_all	NA	NA	NA	10.1	NA	4.4	0.8981462390204988	0.4356435643564357	NA	NA	NA	NA	NA	l/hr	CL/F = dose/AUCtau; all patients; 9 of 24 also took cyclosporine
+Wang2014	all	NA	24	RAP	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	tmax_rapamycin_blood_RAP_all	NA	NA	NA	NA	2.5	NA	NA	NA	1.0	12.0	NA	NA	NA	hr	all patients; 9 of 24 also took cyclosporine
+Wang2014	with_csa	NA	9	CSA,RAP	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	auc_end_rapamycin_blood_CSA_RAP_with_csa	24.0	hr	NA	217.0	NA	287.0	95.66666666666667	1.3225806451612903	NA	NA	NA	NA	NA	ng*hr/ml	AUCtau, tau = 24 h, steady state
+Wang2014	with_csa	NA	9	CSA,RAP	auc_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	auc_per_dose_rapamycin_blood_CSA_RAP_with_csa	24.0	hr	NA	231.0	NA	125.0	41.666666666666664	0.5411255411255411	NA	NA	NA	NA	NA	ng*hr/ml/(2*mg)	DN-AUCtau, normalized to a 2-mg dose
+Wang2014	with_csa	NA	9	CSA,RAP	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cmax_rapamycin_blood_CSA_RAP_with_csa	NA	NA	NA	14.3	NA	16.0	5.333333333333333	1.1188811188811187	NA	NA	NA	NA	NA	ng/ml	NA
+Wang2014	with_csa	NA	9	CSA,RAP	cmax_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cmax_per_dose_rapamycin_blood_CSA_RAP_with_csa	NA	NA	NA	15.9	NA	8.5	2.8333333333333335	0.5345911949685535	NA	NA	NA	NA	NA	ng/ml/(2*mg)	DN-Cmax, normalized to a 2-mg dose
+Wang2014	with_csa	NA	9	CSA,RAP	cthrough	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cthrough_rapamycin_blood_CSA_RAP_with_csa	NA	NA	NA	6.5	NA	8.5	2.8333333333333335	1.3076923076923077	NA	NA	NA	NA	NA	ng/ml	steady-state trough concentration
+Wang2014	with_csa	NA	9	CSA,RAP	cthrough_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cthrough_per_dose_rapamycin_blood_CSA_RAP_with_csa	NA	NA	NA	7.0	NA	3.6	1.2	0.5142857142857143	NA	NA	NA	NA	NA	ng/ml/(2*mg)	DN-Ctrough, normalized to a 2-mg dose, steady-state trough concentration
+Wang2014	with_csa	NA	9	CSA,RAP	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_with_csa	NA	NA	NA	11.1	NA	5.8	1.9333333333333333	0.5225225225225225	NA	NA	NA	NA	NA	l/hr	CL/F = dose/AUCtau
+Wang2014	with_csa	NA	9	CSA,RAP	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	tmax_rapamycin_blood_CSA_RAP_with_csa	NA	NA	NA	NA	2.5	NA	NA	NA	1.0	2.0	NA	NA	NA	hr	NA
+Wang2014	without_csa	NA	15	RAP	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	auc_end_rapamycin_blood_RAP_without_csa	24.0	hr	NA	189.0	NA	158.0	40.79542458005146	0.8359788359788359	NA	NA	NA	NA	NA	ng*hr/ml	AUCtau, tau = 24 h, steady state
+Wang2014	without_csa	NA	15	RAP	auc_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	auc_per_dose_rapamycin_blood_RAP_without_csa	24.0	hr	NA	246.0	NA	130.0	33.56585566713095	0.5284552845528455	NA	NA	NA	NA	NA	ng*hr/ml/(2*mg)	DN-AUCtau, normalized to a 2-mg dose
+Wang2014	without_csa	NA	15	RAP	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cmax_rapamycin_blood_RAP_without_csa	NA	NA	NA	14.0	NA	12.2	3.1500264549153654	0.8714285714285713	NA	NA	NA	NA	NA	ng/ml	NA
+Wang2014	without_csa	NA	15	RAP	cmax_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cmax_per_dose_rapamycin_blood_RAP_without_csa	NA	NA	NA	18.3	NA	10.4	2.6852684533704756	0.5683060109289617	NA	NA	NA	NA	NA	ng/ml/(2*mg)	DN-Cmax, normalized to a 2-mg dose
+Wang2014	without_csa	NA	15	RAP	cthrough	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cthrough_rapamycin_blood_RAP_without_csa	NA	NA	NA	5.6	NA	4.8	1.2393546707863734	0.8571428571428572	NA	NA	NA	NA	NA	ng/ml	steady-state trough concentration
+Wang2014	without_csa	NA	15	RAP	cthrough_per_dose	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	cthrough_per_dose_rapamycin_blood_RAP_without_csa	NA	NA	NA	7.3	NA	3.9	1.0069756700139283	0.5342465753424658	NA	NA	NA	NA	NA	ng/ml/(2*mg)	DN-Ctrough, normalized to a 2-mg dose, steady-state trough concentration
+Wang2014	without_csa	NA	15	RAP	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_without_csa	NA	NA	NA	9.6	NA	3.3	0.8520563361656316	0.34375	NA	NA	NA	NA	NA	l/hr	CL/F = dose/AUCtau
+Wang2014	without_csa	NA	15	RAP	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	tmax_rapamycin_blood_RAP_without_csa	NA	NA	NA	NA	2.5	NA	NA	NA	1.5	6.0	NA	NA	NA	hr	NA

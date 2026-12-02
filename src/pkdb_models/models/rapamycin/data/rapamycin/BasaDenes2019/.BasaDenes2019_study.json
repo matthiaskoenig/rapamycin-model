@@ -1,0 +1,22 @@
+{
+  "study": "BasaDenes2019",
+  "collected": "2025-09-02",
+  "dating": "git",
+  "dating_commit": "076441c32e6d9d97e4c293a3650bffab8955e259",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01078",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".BasaDenes2019_Fig1.tsv": "d480d88bced466a4d550999868705ec4fe91f0bfcdceb5a9814d3269d2874cf2",
+    ".BasaDenes2019_Tab2.tsv": "3216236bc839a88c51373507075b57da111d518ea5ffedbe937dfc6b55755f35",
+    ".BasaDenes2019_Tab4.tsv": "806399b83b59dca22b531c7e2731af94010b9adb4428abc4656812486e76b61a",
+    ".BasaDenes2019_TabGroups.tsv": "1cfd97e7c075cb7230ea67a846291e37766adc42daa673c426abf9ddad8dfff2",
+    ".BasaDenes2019_TabIndividuals.tsv": "600ceeb7bcf47f63318ab49703d0f96805f73ed11a9c7fc956fcea1263754caa",
+    ".BasaDenes2019_TabInterventions.tsv": "53f51e9bff136befe1db347898355cd5cf0cc47ff934c57f234668991b11efd8",
+    ".BasaDenes2019_Text.tsv": "77473ec5171caa35cd6fcbb6b5c8f4662b2d5b96a66e8d2ea00840ea70e882eb"
+  },
+  "versions": {}
+}

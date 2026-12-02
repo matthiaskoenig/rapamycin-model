@@ -1,0 +1,22 @@
+{
+  "study": "KorthBradley2012",
+  "collected": "2025-08-08",
+  "dating": "git",
+  "dating_commit": "bb41aa0e4a2cf5d14b6f35aa9dbbc579089ea2b9",
+  "updated": "2026-10-25",
+  "released": "2025-07-22",
+  "pkdb_id": "PKDB01004",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".KorthBradley2012_Fig1.tsv": "27f1506e2af044caf964120c51e4cb4fd9bebb4fc21b295d73da9b620eb580ec",
+    ".KorthBradley2012_Fig2.tsv": "5756e521284e8bc339237fc76235c3cebb63a23d223ea24a5044c0e608d621ed",
+    ".KorthBradley2012_Tab1.tsv": "3469f246d0ea310025c5be9c9edc265b5d70cf383df8db4ee1cce9f97b5d482c",
+    ".KorthBradley2012_Tab2.tsv": "b129cf19d548234e936b4aefc3f42e3095e3a9f0a6f35eabc6d1859b19205462",
+    ".KorthBradley2012_TabGroups.tsv": "7e279a189310ded01c7017ddf9ed3b566e8aea4a497a07f98a4d943fb9c3e87f",
+    ".KorthBradley2012_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".KorthBradley2012_TabInterventions.tsv": "c205ca5f5f3fa3efbd766e63237bb1d9a2739d02d20799abe2d781ebef73e3a9"
+  },
+  "versions": {}
+}

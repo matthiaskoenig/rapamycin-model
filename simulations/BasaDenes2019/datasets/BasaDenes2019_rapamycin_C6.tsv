@@ -1,0 +1,14 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	0.25	hr	6.603790818772705e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	0.5	hr	0.00012131197644556784	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	0.75	hr	0.00011496743664949666	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	1.0	hr	0.00011682704314144856	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	2.0	hr	7.687832014963488e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	3.0	hr	5.5033413300058775e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	4.0	hr	3.9686190310596945e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	5.0	hr	3.409643197302389e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	6.0	hr	2.5936041131870276e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	8.0	hr	2.0958859050469613e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	10.0	hr	1.6692702980697612e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	12.0	hr	1.308287861396746e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP10	C6	1	dimensionless	FAM,fasted,RAP10	concentration			rapamycin	blood	LC MS/MS	rapamycin_C6	24.0	hr	1.0030936194822878e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		

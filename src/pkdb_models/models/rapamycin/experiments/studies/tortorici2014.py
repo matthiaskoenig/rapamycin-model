@@ -52,25 +52,11 @@ class Tortorici2014(RapamycinSimulationExperiment):
         "RAP20": "black",
         "RAP20_RIF600": "#e3256b",
     }
-    #: induction by rifampin (not fitted): the intestinal CYP3A4 (several
-    #: fold in duodenal biopsies, Kolars1992) and P-glycoprotein (3.5 fold,
-    #: Greiner1999) are strongly induced, the hepatic CYP3A4 only a little as
-    #: the half-life of rapamycin is unchanged (92 %). The intestinal CYP3A4
-    #: factor of 8 reproduces the AUC ratio of 0.18 with the hepatic factor
-    #: 1.1 and the P-glycoprotein factor 3.5 (AUC ratio 0.18, Cmax ratio 0.18,
-    #: half-life ratio 0.94 with the parameters of the model before the
-    #: refit); CYP3A5 is not induced as the subjects are taken as *3/*3.
-    induction: ClassVar[dict[str, dict[str, float]]] = {
-        "RAP20": {
-            "GU__f_cyp3a4": 1.0,
-            "LI__f_cyp3a4": 1.0,
-            "GU__f_pg": 1.0,
-        },
-        "RAP20_RIF600": {
-            "GU__f_cyp3a4": 8.0,
-            "LI__f_cyp3a4": 1.1,
-            "GU__f_pg": 3.5,
-        },
+    #: the perpetrator of an arm (`INTERACTIONS`): rifampin induces the
+    #: intestinal CYP3A4 and P-glycoprotein and the hepatic CYP3A4 a little
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        "RAP20": None,
+        "RAP20_RIF600": "rifampin",
     }
 
     @override
@@ -84,7 +70,7 @@ class Tortorici2014(RapamycinSimulationExperiment):
                     continue
                 dset = DataSet.from_df(df_label, self.ureg)
 
-                dset.unit_conversion("mean", 1 / self.Mr.rap)
+                dset.unit_conversion("mean", 1 / self.Mr["rap"])
                 dsets[label] = dset
 
         return dsets
@@ -93,18 +79,21 @@ class Tortorici2014(RapamycinSimulationExperiment):
     def simulations(self) -> dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
+            perpetrator = self.perpetrators[intervention]
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f"rap_{intervention}"] = Simulation(
                 time_unit="hr",
                 end=150,
                 preinit_changes={
-                    **self.default_changes(),
+                    # the subjects are taken as CYP3A5 *3/*3, the reference of
+                    # the model, so CYP3A5 is not induced
+                    **changes,
                     "BW": Q(77.1, "kg"),
                     "PODOSE_rap": Q(self.dose, "mg"),
-                    # CYP3A4 and P-glycoprotein activity (induction by rifampin)
-                    **{
-                        pid: Q(value, "dimensionless")
-                        for pid, value in self.induction[intervention].items()
-                    },
                 },
             )
 
@@ -130,7 +119,7 @@ class Tortorici2014(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -164,7 +153,7 @@ class Tortorici2014(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.names[intervention],
                 color=self.colors[intervention],
             )

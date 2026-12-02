@@ -1,6 +1,17 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Leelahavanichkul2005	all	12	RAP6	cmax	rapamycin	blood	HPLC/UV	NA	NA	25.34	18.0	40.0	NA	6.19	NA	ng/ml	NA
-Leelahavanichkul2005	all	12	RAP6	tmax	rapamycin	blood	HPLC/UV	NA	NA	1.45	1.0	3.0	NA	0.5	NA	hr	average for CV
-Leelahavanichkul2005	all	12	RAP6	thalf	rapamycin	blood	HPLC/UV	NA	NA	46.05	18.63	142.71	NA	39.28	NA	hr	NA
-Leelahavanichkul2005	all	12	RAP6	auc_end	rapamycin	blood	HPLC/UV	24.0	hr	187.94	151.3	294.85	NA	48.26	NA	ng*hr/ml	NA
-Leelahavanichkul2005	all	12	RAP6	vd	rapamycin	blood	HPLC/UV	NA	NA	35.5	21.67	49.36	NA	0.75	NA	l/kg	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leelahavanichkul2005	all	NA	12	RAP6	auc_end	sample mean	NA	rapamycin	blood	HPLC/UV	auc_end_rapamycin_blood_RAP6_all	24.0	hr	NA	187.94	NA	48.26	13.93146199554567	0.25678408002554004	151.3	294.85	NA	NA	NA	ng*hr/ml	AUC0-24 hr calculated by the trapezoidal rule.
+Leelahavanichkul2005	all	NA	12	RAP6	cmax	sample mean	NA	rapamycin	blood	HPLC/UV	cmax_rapamycin_blood_RAP6_all	NA	NA	NA	25.34	NA	6.19	1.786899083141892	0.24427782162588793	18.0	40.0	NA	NA	NA	ng/ml	The text reports 25.3 ± 6.1 ng/ml (range 18.10-40).
+Leelahavanichkul2005	all	NA	12	RAP6	thalf	sample mean	NA	rapamycin	blood	HPLC/UV	thalf_rapamycin_blood_RAP6_all	NA	NA	NA	46.05	NA	39.28	11.33915928688425	0.8529858849077091	18.63	142.71	NA	NA	NA	hr	Calculated by the authors as 0.693/Ke with Ke = ln(C12/C24)/12.
+Leelahavanichkul2005	all	NA	12	RAP6	tmax	sample mean	NA	rapamycin	blood	HPLC/UV	tmax_rapamycin_blood_RAP6_all	NA	NA	NA	1.45	NA	0.5	0.14433756729740646	0.3448275862068966	1.0	3.0	NA	NA	NA	hr	NA
+Leelahavanichkul2005	all	NA	12	RAP6	vd	sample mean	NA	rapamycin	blood	HPLC/UV	vd_rapamycin_blood_RAP6_all	NA	NA	NA	35.5	NA	0.75	0.21650635094610968	0.02112676056338028	21.67	49.36	NA	NA	NA	l/kg	Vd in L/kg as printed in Table 3 and Table 5; the text reports 35.50 ± 0.75 liters. SD 0.75 as printed, implausibly small for the range 21.67-49.36.
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	0.5	hr	NA	10.82	NA	4.694	1.3550410817880518	0.43382624768946393	6.0	24.2	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	1.0	hr	NA	21.65	NA	5.813	1.6780685573996472	0.2684988452655889	11.8	30.9	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	1.5	hr	NA	22.22	NA	6.733	1.943649681226875	0.303015301530153	15.7	40.0	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	2.0	hr	NA	19.62	NA	6.968	2.0114883378566564	0.35514780835881754	13.3	38.5	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	2.5	hr	NA	18.2	NA	7.746	2.2360775925714207	0.42560439560439567	12.0	36.0	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	3.0	hr	NA	17.42	NA	7.28	2.101554979850238	0.417910447761194	10.0	36.0	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	4.0	hr	NA	12.72	NA	7.73	2.231458790417904	0.6077044025157232	7.3	23.4	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	6.0	hr	NA	8.54	NA	5.508	1.5900226413482295	0.6449648711943795	5.4	15.9	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	8.0	hr	NA	6.84	NA	3.132	0.9041305215509541	0.4578947368421053	4.8	12.7	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	12.0	hr	NA	5.76	NA	2.283	0.6590453322799579	0.3963541666666667	4.3	10.1	NA	NA	NA	ng/ml	NA
+Leelahavanichkul2005	all	NA	12	RAP6	concentration	sample mean	NA	rapamycin	blood	HPLC/UV	rapamycin_RAP6	24.0	hr	NA	4.47	NA	0.57	0.16454482671904333	0.12751677852348992	2.9	7.2	NA	NA	NA	ng/ml	C24 is the trough concentration (Ctrough) of the text: 4.47 ± 0.57 ng/ml (range 2.90-7.20).

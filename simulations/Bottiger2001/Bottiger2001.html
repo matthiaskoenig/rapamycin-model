@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -249,11 +249,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1</span>
       <span class="exp">
-<a href="Bottiger2001_Fig1.svg">svg</a>      </span>
+<a href="Bottiger2001_Fig1.svg">svg</a><a href="Bottiger2001_Fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Bottiger2001_Fig1.svg" alt="Fig1">
-    </figure>
+    <figure data-figure="Fig1">
+  <img loading="lazy" src="Bottiger2001_Fig1.svg" alt="Fig1" width="1008" height="360">  <script type="application/json" data-figure-spec="Fig1">{"contract":"figure/1","width":1008.0,"height":360.0,"title":"Bottiger2001","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":2,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":24.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"10 mg","legend":"10 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0562804,0.0738109,0.0885613,0.104365,0.118592,0.145519,0.174029,0.200955,0.229466,0.258055,0.305704,0.3605,0.580992,0.68911,0.748635,0.80816,0.867685,0.92721,0.986735,1.05167,1.11661,1.14908,1.18695,1.22483,1.26271,1.30059,1.33847,1.37635,1.41964,1.46293,1.50622,1.54952,1.59281,1.6361,1.6848,1.7335010401410433,1.78761,1.84714,1.90666,1.99327,2.09882,2.63471,2.78899,2.94326,3.11377,3.2924,3.47103,3.65778,3.82017,3.99068,4.16119,4.34389,4.52661,4.70933,4.90424,5.09914,5.33058,5.56203,5.80566,6.04934,6.28706,6.54306,6.79906,7.06469,7.31302,7.58893,7.86485,8.15543,8.44716,8.73888,9.03061,9.32234,9.61406,9.94746,10.2392,10.5726,10.906,11.2394,11.5943,11.9075,12.2833,12.6592,13.0351,13.4109,13.7868,14.2253,14.6011,15.0411,15.4185,15.8902,16.3619,16.8336,17.3053,17.8714,18.3431,18.9092,19.4752,20.0413,21.2677,22.4942,23.909300893347105,24.003643288270098,25.2301,26.5509,27.966,29.5698,31.268,33.1549,35.2789,37.5451,43.2107,50.1509,58.2243,67.0795,76.2329,85.606,95.2105,105.4571,116.0242,127.0722,138.6049,150.0],"y":[0.0,0.00819094,0.0270862,0.0579052,0.111435,0.18181,0.383591,0.708835,1.12982,1.69743,2.38733,3.77656,5.66767,14.3523,18.197,20.0439,21.6815,23.11,24.3369,25.3745,26.3081,27.0553,27.3657,27.6791,27.9439,28.164,28.3429,28.4843,28.5915,28.6759,28.7239,28.739433387490816,28.7261,28.6872,28.6258,28.5333,28.4192,28.2711,28.0865,27.8835,27.5628,27.1436,24.8887,24.2616,23.6559,23.0129,22.3687,21.7534,21.1388,20.6265,20.1092,19.6115,19.0984,18.6049,18.1297,17.6419,17.1727,16.6383,16.1273,15.6132,15.1221,14.6642,14.1933,13.7443,13.3003,12.9044,12.4852,12.0867,11.6882,11.3087,10.9488,10.6075,10.2837,9.97643,9.64445,9.36977,9.07288,8.79306,8.52928,8.26503,8.04509,7.79657,7.56376,7.34559,7.14105,6.94922,6.74033,6.57313,6.39026,6.24367,6.07273,5.91437,5.76753,5.63124,5.48038,5.36429,5.23546,5.11698,5.00783,4.79913,4.62213,4.449182559273513,4.438662456157874,4.31168,4.19238,4.08057,3.96955,3.86604,3.76387,3.66094,3.56152,3.34346,3.11114,2.86876,2.62719,2.39956,2.18706,1.98889,1.79725,1.61895,1.45144,1.29505,1.15709]},{"id":"e1","kind":"curve","label":"10 mg \u00b1 SD (n=18)","legend":"10 mg \u00b1 SD (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.67,1.0,2.0,3.0,4.0,6.0,8.0,12.0,15.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[75.14997999829136,70.34781970436853,40.845709652637545,31.19763361792241,24.317089597700395,15.795716319873756,11.234210983732929,7.558753446698592,6.168424122421615,5.13688946247418,3.5813833262650063,2.981933704153453,2.3846718543853735,1.7764711428999298,1.4198642509138601],"yerr":[20.586937752079233,33.0572401098743,21.046369944208525,9.66995375814986,8.838600267630191,6.149828057502095,5.1904898848892635,2.7751892176952717,1.9766523123276931,1.877108670699679,1.4100192753682321,1.393610982792186,1.374249197552452,1.064898188185395,0.7571880080759429],"error_cap":3.0},{"id":"e2","kind":"curve","label":"10 mg 1 h after diltiazem 120 mg","legend":"10 mg 1 h after diltiazem 120 mg","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0408191,0.0627596,0.0821555,0.0997239,0.117292,0.133267,0.164704,0.197796,0.229234,0.262431,0.294811,0.349606,0.409426,0.652656,0.770867,0.838416,0.900336,0.962256,1.02981,1.09735,1.1649,1.23245,1.26623,1.30563,1.34504,1.38444,1.42384,1.46325,1.50265,1.54768,1.5702,1.59272,1.61523,1.63775,1.66026,1.68278,1.72781,1.77848,1.82914,1.88543,1.94172,2.00364,2.06564,2.15866,2.26859,2.83518,2.99586,3.15653,3.33412,3.51171,3.69775,3.8838,4.05293,4.22206,4.39119,4.56878,4.74637,4.92395,5.11423,5.304502834889189,5.53283,5.76116,5.98949,6.23062,6.47818,6.72573,6.97328,7.23075,7.48854,7.74632,8.00411,8.2917,8.55123,8.85402,9.15681,9.45959,9.76238,10.0652,10.368,10.6709,10.9954,11.32,11.6446,12.034,12.3586,12.7481,13.1375,13.527,13.9165,14.3397,14.7309,15.122,15.5132,16.0022,16.3934,16.8823,17.3713,17.8602,18.3492,18.936,19.5227,20.1095,20.6962,21.283,21.8698,22.5543,23.2389,23.92341125659568,24.02120418331382,25.2925,26.5638,27.9329,29.4976,31.2579,33.1159,35.1696,37.4701,40.1138,43.1982,46.5762,50.3949,54.5074,58.7667,67.7269,76.7795,86.1657,96.1117,106.0971,116.5863,127.5905,138.858,150.0],"y":[0.0,0.00182697,0.0137784,0.0442802,0.098022,0.185189,0.299793,0.642032,1.19247,1.90987,2.87459,4.01135,6.3262,9.29979,23.0816,29.191,32.2498,34.7453,36.9417,39.0042,40.7366,42.163,43.3113,43.7901,44.2749,44.6855,45.0274,45.3061,45.5265,45.6937,45.8253,45.8693,45.8998,45.9175,45.923175161319286,45.9174,45.9009,45.8381,45.7249,45.5723,45.3633,45.119,44.8165,44.4848,43.9453,43.2624,39.5351,38.5116,37.5213,36.4682,35.4586,34.4459,33.4767,32.6311,31.8171,31.0328,30.2393,29.4748,28.7377,27.9767,27.2439,26.3999,25.5924,24.8194,24.0387,23.2734,22.5429,21.8454,21.1533,20.4927,19.863,19.2625,18.6254,18.0787,17.4729,16.8998,16.3574,15.8441,15.3583,14.8984,14.4628,14.0216,13.6054,13.2126,12.7702,12.4241,12.0342,11.6699,11.3296,11.0115,10.6892,10.4113,10.1513,9.90777,9.62491,9.41451,9.16974,8.94355,8.73431,8.54054,8.32655,8.13078,7.95136,7.78659,7.63496,7.49514,7.34532,7.20822,7.082359283999172,7.065217115472742,6.85925,6.68012,6.51106,6.34157,6.17409,6.01731,5.86171,5.703497070950456,5.53678,5.35679,5.17248,4.97604,4.775500194220747,4.57778,4.19002,3.83241,3.49402,3.16808,2.87148,2.58979,2.32395,2.08001,1.86399]},{"id":"e3","kind":"curve","label":"10 mg 1 h after diltiazem 120 mg \u00b1 SD (n=18)","legend":"10 mg 1 h after diltiazem 120 mg \u00b1 SD (n=18)","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.67,1.0,2.0,3.0,4.0,6.0,8.0,12.0,15.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[88.418819261454,90.0049542104718,57.70249555909562,55.96321654603472,40.845709652637545,24.82027723669914,19.744645399842195,14.045498445095502,11.999931303948417,9.028936461512325,6.456116185588291,4.687302245890517,3.7487479105406765,2.981933704153453,2.2326216765140123],"yerr":[48.863895291465425,35.35440107052076,24.645255449221313,17.19589061969636,13.717332593574579,6.628950200722642,6.169518008593353,4.441177857249822,3.478558026121783,2.4896849268720684,1.9963422634189483,2.3518552692332806,1.6287965097155146,1.925239662256081,1.2765651624163905],"error_cap":3.0}]},{"id":"p1","row":0,"column":1,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.5,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e4","kind":"curve","label":"10 mg","legend":"10 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,1.52905e-14,0.00101913,0.0317994,0.0664357,0.123344,0.208875,0.331911,0.40841,0.501892,0.609756,0.732401,0.878508,1.04626,1.14366,1.25189,1.37094,1.43588,1.50622,1.55493,1.60904,1.71727,1.97703,2.2531,3.47103,4.57534,6.01277,6.7442,7.47857,8.78056,9.44736,10.1142,10.7393,11.4064,12.0328,12.7218,13.4109,14.1,14.7581,15.5128,16.1732,16.928,17.6827,18.4374,19.1922,20.0413,20.8903,21.7394,22.6828,23.6263,24.664,25.7018,27.3056,29.0038,30.8906,33.0605,35.4206,38.1117,41.2277,44.9103,52.1338,63.4649,150.0],"y":[0.0,3.70967717611787e-105,4.04062e-14,0.000509326,0.0171842,0.210586,1.27502,4.6481,7.49373,11.2429,15.4301,19.5607,23.3477,26.2377,27.3167,28.1054,28.5782,28.698,28.739433387490816,28.7226,28.6667,28.4594,27.6248,26.4997,21.7534,18.4764,15.1944,13.8387,12.6504,10.899,10.15,9.48574,8.9309,8.4029,7.96043,7.52641,7.14105,6.79844,6.50635,6.20843,5.97628,5.73946,5.5292,5.34205,5.17499,5.00783,4.85963,4.72767,4.5973,4.48145,4.36813,4.26719,4.13092,4.00708,3.88798,3.76871,3.65444,3.53799,3.41594,3.28384,3.0493,2.72308,1.15709]},{"id":"e5","kind":"curve","label":"10 mg \u00b1 SD (n=18)","legend":"10 mg \u00b1 SD (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.67,1.0,2.0,3.0,4.0,6.0,8.0,12.0,15.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[75.14997999829136,70.34781970436853,40.845709652637545,31.19763361792241,24.317089597700395,15.795716319873756,11.234210983732929,7.558753446698592,6.168424122421615,5.13688946247418,3.5813833262650063,2.981933704153453,2.3846718543853735,1.7764711428999298,1.4198642509138601],"yerr":[20.586937752079233,33.0572401098743,21.046369944208525,9.66995375814986,8.838600267630191,6.149828057502095,5.1904898848892635,2.7751892176952717,1.9766523123276931,1.877108670699679,1.4100192753682321,1.393610982792186,1.374249197552452,1.064898188185395,0.7571880080759429],"error_cap":3.0},{"id":"e6","kind":"curve","label":"10 mg 1 h after diltiazem 120 mg","legend":"10 mg 1 h after diltiazem 120 mg","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.0,1.52905e-14,0.00102102,0.0342369,0.0722732,0.133267,0.227579,0.3645502385786163,0.450583,0.551602,0.669543,0.804642,0.962256,1.14802,1.25497,1.36755,1.49702,1.56457,1.63775,1.68841,1.7447,1.86854,2.00364,2.15866,2.4631,3.7654,4.8859,6.30679,7.71768,8.98378,9.63262,10.2814,10.8656,11.5147,12.1639,12.813,13.4621,14.1441,14.8287,15.5132,16.1978,16.9801,17.6647,18.447,19.2294,20.0117,20.794,21.6742,22.5543,23.5322,24.5102,25.4881,27.0528,28.7153,30.5733,32.627,34.8762,37.4701,40.5544,44.0794,51.1293,62.4385,150.0],"y":[0.0,3.709677176118032e-105,4.09176e-14,0.000755776,0.0256403,0.299793,1.86732,7.03114,11.5353,17.3312,24.00500993795235,30.7634,36.9417,41.8336,43.6372,44.8889,45.6729,45.8596,45.923175161319286,45.8952,45.8051,45.43,44.8165,43.9453,41.9907,34.0886,28.8934,23.7994,19.9315,17.2234,16.0607,15.0273,14.194995604404586,13.367,12.6294,11.9717,11.3848,10.8353,10.3447,9.90777,9.51802,9.12307,8.81607,8.50352,8.22651,7.9802,7.76044,7.54051,7.34532,7.15299,6.98242,6.83009,6.61719,6.42353,6.23672,6.0569,5.883,5.703497070950456,5.51023,5.30758,4.93946,4.41451,1.86399]},{"id":"e7","kind":"curve","label":"10 mg 1 h after diltiazem 120 mg \u00b1 SD (n=18)","legend":"10 mg 1 h after diltiazem 120 mg \u00b1 SD (n=18)","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.67,1.0,2.0,3.0,4.0,6.0,8.0,12.0,15.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[88.418819261454,90.0049542104718,57.70249555909562,55.96321654603472,40.845709652637545,24.82027723669914,19.744645399842195,14.045498445095502,11.999931303948417,9.028936461512325,6.456116185588291,4.687302245890517,3.7487479105406765,2.981933704153453,2.2326216765140123],"yerr":[48.863895291465425,35.35440107052076,24.645255449221313,17.19589061969636,13.717332593574579,6.628950200722642,6.169518008593353,4.441177857249822,3.478558026121783,2.4896849268720684,1.9963422634189483,2.3518552692332806,1.6287965097155146,1.925239662256081,1.2765651624163905],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -261,7 +260,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py">bottiger2001.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py">bottiger2001.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Bottiger2001.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -310,19 +309,10 @@ class Bottiger2001(RapamycinSimulationExperiment):
         &#34;RAP10&#34;: &#34;10 mg&#34;,
         &#34;RAP10_DIL120&#34;: &#34;10 mg 1 h after diltiazem 120 mg&#34;,
     }
-    #: the residual activity of CYP3A4, CYP3A5 and P-glycoprotein of the gut wall
-    #: under diltiazem; the liver is not inhibited (half-life not prolonged,
-    #: 79 h alone and 67 h with diltiazem). Diltiazem (and N-desmethyldiltiazem)
-    #: is a mechanism based inhibitor of CYP3A4 and an inhibitor of
-    #: P-glycoprotein; the AUC ratio of sirolimus was 1.60 (90 % CI 1.35-1.90).
-    #: Relative to the near complete inhibition of the first pass by
-    #: cyclosporine taken together with sirolimus (AUC ratio 3.30, residual
-    #: activity 10 %, Zimmerman2003) the effect is 0.39 on a log scale
-    #: (ln 1.60 / ln 3.30), a residual activity of 0.1^0.39 = 40 %. The value is
-    #: not fitted.
-    f_gut_diltiazem: ClassVar[dict[str, float]] = {
-        &#34;RAP10&#34;: 1.0,
-        &#34;RAP10_DIL120&#34;: 0.4,
+    #: the perpetrator of an arm, the activities of `INTERACTIONS`
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        &#34;RAP10&#34;: None,
+        &#34;RAP10_DIL120&#34;: &#34;diltiazem&#34;,
     }
 
     @override
@@ -335,7 +325,7 @@ class Bottiger2001(RapamycinSimulationExperiment):
                 dset = DataSet.from_df(df_label, self.ureg)
 
                 if label.startswith(&#34;rapamycin_&#34;):
-                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
+                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
 
                 dsets[label] = dset
 
@@ -345,25 +335,22 @@ class Bottiger2001(RapamycinSimulationExperiment):
     def simulations(self) -&gt; dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
-            f_gut = self.f_gut_diltiazem[intervention]
+            perpetrator = self.perpetrators[intervention]
+            # the genotypes are not reported, the reference *3/*3 of the model
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f&#34;rap_{intervention}&#34;] = Simulation(
                 time_unit=&#34;hr&#34;,
                 end=150,
                 preinit_changes={
-                    **self.default_changes(),
+                    **changes,
                     # mean of 12 men (82 kg) and 6 women (64 kg)
                     &#34;BW&#34;: Q((82 * 12 + 64 * 6) / 18, &#34;kg&#34;),
                     &#34;PODOSE_rap&#34;: Q(10, &#34;mg&#34;),
-                    &#34;GU__fed&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
-                    # gut CYP3A4, CYP3A5 (genotype not reported, reference *3/*3)
-                    # and P-glycoprotein (inhibition by diltiazem)
-                    &#34;GU__f_cyp3a4&#34;: Q(
-                        self.cyp3a4_activity[&#34;*1/*1&#34;] * f_gut, &#34;dimensionless&#34;
-                    ),
-                    &#34;GU__f_cyp3a5&#34;: Q(
-                        self.cyp3a5_activity[&#34;*3/*3&#34;] * f_gut, &#34;dimensionless&#34;
-                    ),
-                    &#34;GU__f_pg&#34;: Q(f_gut, &#34;dimensionless&#34;),
+                    &#34;FED&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
                 },
             )
         return simulations
@@ -388,7 +375,7 @@ class Bottiger2001(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -427,7 +414,7 @@ class Bottiger2001(RapamycinSimulationExperiment):
                 plot.add_data(
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                     label=self.labels_intervention[intervention],
                     color=self.colors[intervention],
                 )
@@ -452,11 +439,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py">bottiger2001.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/bottiger2001.py">bottiger2001.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -570,14 +556,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

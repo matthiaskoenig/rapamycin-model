@@ -1,18 +1,15 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	mean_sd	mean_se	comments	mean_unit	value_unit	count_unit
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	0.0	hr							mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	0.5	hr		4.539699038241275e-06				rest unclear	mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	1.0	hr		8.911242489356008e-06		2.7927569751596925e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	1.5	hr							mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	2.0	hr		1.3064462603879205e-05		4.201351318520946e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	2.5	hr							mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	3.0	hr		1.2555057756701995e-05		3.1327019088708577e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	4.0	hr		1.1341233701322912e-05		2.4041438767573126e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	6.0	hr		1.0297943480797396e-05		2.549953112397056e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	8.0	hr		9.618932276328522e-06		2.5741407509171197e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	12.0	hr		7.410876681983224e-06		2.234244631814564e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	24.0	hr		5.012492929030875e-06		1.2172649202956357e-06			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	48.0	hr		2.959911862811633e-06		6.9560986631628e-07			mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	72.0	hr		2.1944499866594782e-06					mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	96.0	hr		1.6961260556155904e-06					mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	120.0	hr		1.5377470582827912e-06					mole/meter^3	ng/ml	dimensionless
-Zhang2017		CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	144.0	hr		1.2337052691358155e-06					mole/meter^3	ng/ml	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	0.5	hr		ng/ml	4.540721498877837e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	1.0	hr		ng/ml	8.909702868793057e-06	2.8441040465146645e-06	8.993846689487813e-07	mole/meter^3		ng/ml	0.31921424186617553				ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	2.0	hr		ng/ml	1.3066470321391414e-05	4.26506218360026e-06	1.3487310862428069e-06	mole/meter^3		ng/ml	0.3264127249895353				ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	3.0	hr		ng/ml	1.25523438206753e-05			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	4.0	hr		ng/ml	1.1343599600906567e-05	2.460150000235186e-06	7.779677386406962e-07	mole/meter^3		ng/ml	0.2168756027000965				ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	6.0	hr		ng/ml	1.0295656648383089e-05	2.6253268121673817e-06	8.302012328757978e-07	mole/meter^3		ng/ml	0.25499362515937085				ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	8.0	hr		ng/ml	9.620728880421723e-06	2.6515800802890562e-06	8.385032452045561e-07	mole/meter^3		ng/ml	0.2756111426947129				ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	12.0	hr		ng/ml	7.40998492734244e-06	2.267626034009577e-06	7.170863148964705e-07	mole/meter^3		ng/ml	0.3060230292294065				ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	24.0	hr		ng/ml	5.0132803250679655e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	48.0	hr		ng/ml	2.957868208375252e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	72.0	hr		ng/ml	2.1954295466749743e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	96.0	hr		ng/ml	1.6966174523631713e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	120.0	hr		ng/ml	1.535816185117919e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Zhang2017	CYP3A4_1_1G		10	dimensionless	RAP5	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	144.0	hr		ng/ml	1.2349974878904065e-06			mole/meter^3		ng/ml					ng/ml		dimensionless		

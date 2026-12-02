@@ -1,13 +1,15 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	sd	se	unit	comments
-Brattstrom2000	RAP_D1	6.0	RAP1	cmax	rapamycin	plasma	HPLC MS/MS	NA	NA	0.4	NA	NA	0.11	NA	ng/ml	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	tmax	rapamycin	plasma	HPLC MS/MS	NA	NA	0.67	NA	NA	0.21	NA	hr	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	bp_ratio	rapamycin	NA	HPLC MS/MS	NA	NA	29.3	NA	NA	4.5	NA	dimensionless	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	cmax	rapamycin	plasma	HPLC MS/MS	NA	NA	1.15	NA	NA	0.53	NA	ng/ml	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	tmax	rapamycin	plasma	HPLC MS/MS	NA	NA	1.0	NA	NA	0.0	NA	hr	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	bp_ratio	rapamycin	NA	HPLC MS/MS	NA	NA	28.0	NA	NA	8.0	NA	dimensionless	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	cmax	rapamycin	plasma	HPLC MS/MS	NA	NA	1.5	NA	NA	0.96	NA	ng/ml	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	tmax	rapamycin	plasma	HPLC MS/MS	NA	NA	0.89	NA	NA	0.58	NA	hr	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	bp_ratio	rapamycin	NA	HPLC MS/MS	NA	NA	46.9	NA	NA	14.4	NA	dimensionless	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	cmax	rapamycin	plasma	HPLC MS/MS	NA	NA	3.0	NA	NA	1.42	NA	ng/ml	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	tmax	rapamycin	plasma	HPLC MS/MS	NA	NA	1.0	NA	NA	0.52	NA	hr	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	bp_ratio	rapamycin	NA	HPLC MS/MS	NA	NA	38.4	NA	NA	7.5	NA	dimensionless	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Brattstrom2000	RAP_ALL	NA	25	NA	bp_ratio	sample mean	NA	rapamycin	blood	NA	bp_ratio_rapamycin_blood_RAP_ALL	NA	NA	NA	36.1	NA	11.6	2.32	0.32132963988919666	15.0	67.1	NA	NA	NA	dimensionless	"Pooled over the sirolimus dose groups (""All subjects""). Overall B/P per subject: average of the blood/plasma ratios at the individual time points over the first 24 hours; averaged per group."
+Brattstrom2000	RAP_ALL	NA	25	NA	tmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	tmax_rapamycin_plasma_RAP_ALL	NA	NA	NA	0.88	NA	0.39	0.078	0.4431818181818182	0.33	2.0	NA	NA	NA	hr	"Pooled over the sirolimus dose groups (""All subjects"")."
+Brattstrom2000	RAP_D1	NA	6	RAP1	bp_ratio	sample mean	NA	rapamycin	blood	NA	bp_ratio_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	29.3	NA	4.5	1.8371173070873836	0.15358361774744028	NA	NA	NA	NA	NA	dimensionless	Overall B/P per subject: average of the blood/plasma ratios at the individual time points over the first 24 hours; averaged per group.
+Brattstrom2000	RAP_D1	NA	6	RAP1	cmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	cmax_rapamycin_plasma_RAP1_RAP_D1	NA	NA	NA	0.4	NA	0.11	0.04490731195102494	0.27499999999999997	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D1	NA	6	RAP1	tmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	tmax_rapamycin_plasma_RAP1_RAP_D1	NA	NA	NA	0.67	NA	0.21	0.08573214099741124	0.3134328358208955	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	bp_ratio	sample mean	NA	rapamycin	blood	NA	bp_ratio_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	28.0	NA	8.0	3.2659863237109046	0.2857142857142857	NA	NA	NA	NA	NA	dimensionless	Overall B/P per subject: average of the blood/plasma ratios at the individual time points over the first 24 hours; averaged per group.
+Brattstrom2000	RAP_D3	NA	6	RAP3	cmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	cmax_rapamycin_plasma_RAP3_RAP_D3	NA	NA	NA	1.15	NA	0.53	0.21637159394584743	0.46086956521739136	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	tmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	tmax_rapamycin_plasma_RAP3_RAP_D3	NA	NA	NA	1.0	NA	0.0	0.0	0.0	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	bp_ratio	sample mean	NA	rapamycin	blood	NA	bp_ratio_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	46.9	NA	14.4	5.8787753826796285	0.3070362473347548	NA	NA	NA	NA	NA	dimensionless	Overall B/P per subject: average of the blood/plasma ratios at the individual time points over the first 24 hours; averaged per group. Significantly greater than in the 1 or 3 mg/m2 group.
+Brattstrom2000	RAP_D5	NA	6	RAP5	cmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	cmax_rapamycin_plasma_RAP5_RAP_D5	NA	NA	NA	1.5	NA	0.96	0.3919183588453085	0.64	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	tmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	tmax_rapamycin_plasma_RAP5_RAP_D5	NA	NA	NA	0.89	NA	0.58	0.23678400846904055	0.6516853932584269	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	bp_ratio	sample mean	NA	rapamycin	blood	NA	bp_ratio_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	38.4	NA	7.5	3.061862178478973	0.1953125	NA	NA	NA	NA	NA	dimensionless	Overall B/P per subject: average of the blood/plasma ratios at the individual time points over the first 24 hours; averaged per group.
+Brattstrom2000	RAP_D8	NA	6	RAP8	cmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	cmax_rapamycin_plasma_RAP8_RAP_D8	NA	NA	NA	3.0	NA	1.42	0.5797125724586855	0.47333333333333333	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	tmax	sample mean	NA	rapamycin	plasma	HPLC MS/MS	tmax_rapamycin_plasma_RAP8_RAP_D8	NA	NA	NA	1.0	NA	0.52	0.2122891110412088	0.52	NA	NA	NA	NA	NA	hr	NA

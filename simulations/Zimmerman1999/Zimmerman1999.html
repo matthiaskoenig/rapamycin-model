@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -249,11 +249,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1</span>
       <span class="exp">
-<a href="Zimmerman1999_Fig1.svg">svg</a>      </span>
+<a href="Zimmerman1999_Fig1.svg">svg</a><a href="Zimmerman1999_Fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Zimmerman1999_Fig1.svg" alt="Fig1">
-    </figure>
+    <figure data-figure="Fig1">
+  <img loading="lazy" src="Zimmerman1999_Fig1.svg" alt="Fig1" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Zimmerman1999","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"15 mg fasted","legend":"15 mg fasted","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0361699,0.0556939,0.0883031,0.146051,0.259225,0.689974,0.809628,0.929283,1.05392,1.19352,1.34309,1.42784,1.47271,1.51758,1.56246,1.60733,1.70205,1.92649,2.95564,3.62928,4.22433,4.85305,5.25723,5.67264,6.09455,6.53418,6.99085,7.44794,7.94349,8.44337,8.98171,9.52005,10.0968,10.6743,11.2519,11.8873,12.5227,13.2159,13.9668,14.7232,15.5091,16.294979487974917,17.1682,18.0414,19.002,20.0499,21.0978,22.233,23.3682,24.678,26.0752,27.5598,29.2628,31.0969,33.0619,35.289,37.778,40.6601,43.9351,47.4722,51.4023,55.5944,60.5725,65.7475,71.0535,76.3596,81.6656,87.2978,92.93,98.8755,104.683,110.491,116.746,123.006,129.722,136.439,150.0],"y":[0.0,0.00158284,0.0125658,0.0920541,0.624975,3.88814,29.3172,34.9541,39.2532,42.4413,44.723,46.0124,46.3437,46.4266,46.45449226345171,46.4338,46.3702,46.1181,45.0767,38.4253,34.5891,31.6637,28.9472,27.3716,25.874950777607932,24.4706,23.1205,21.8301,20.643,19.4638,18.3779,17.3138,16.3487,15.4134,14.5691,13.8071,13.054,12.3802,11.7253,11.0983,10.5425,10.0347,9.58827,9.15405,8.77544,8.4133,8.07262,7.77901,7.50458,7.26733,7.03091,6.81392,6.61459,6.416502183282268,6.23086,6.05569,5.87894,5.7012,5.51393,5.31817,5.12128,4.9156,4.70811,4.47488,4.24562,4.02319,3.81259,3.6131,3.4128,3.22362,3.03531,2.86199,2.69857,2.53301,2.37747,2.22122,2.07524,1.80908]},{"id":"e1","kind":"curve","label":"15 mg fasted \u00b1 SE (n=22)","legend":"15 mg fasted \u00b1 SE (n=22)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.33,0.67,1.0,2.0,3.0,4.0,5.0,8.0,12.0,18.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[30.98979524529249,69.12266719202374,65.86288640024924,44.772761009171255,31.657065810051698,25.017176747611696,20.061872389645757,12.459363496077708,8.452458449007237,6.200146821401971,5.5733500449970075,3.7804706095210325,2.8484795912016114,2.281846554242151,1.8005366386781305,1.4745585595006805],"yerr":[4.123950867446268,5.469430858682049,4.3317892400761835,3.1285144511661316,2.100261449733905,1.7502178747782535,1.465807470126789,1.170458203757959,0.7875980436502138,0.5655391507877233,0.5414736550095229,0.3861418186229529,0.2680021120754205,0.21440168966033651,0.16736458427567075,0.13017245443663275],"error_cap":3.0},{"id":"e2","kind":"curve","label":"15 mg high-fat breakfast","legend":"15 mg high-fat breakfast","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0665847,0.105238,0.171295,0.233636,0.294426,0.423395,0.558789,0.80819,1.35892,1.62758,1.92625,2.21247,2.52359,2.67925,2.84744,3.01563,3.20251,3.29595,3.38939,3.48282,3.53889,3.59495,3.68839,3.78183,3.96871,4.17427,4.41721,4.90309,6.32336,7.12693,7.65019,8.17345,8.73408,9.31363,9.95881,10.604,11.2772,11.9785,12.7078,13.4652,14.2507,15.0506,15.9348,16.8189,17.7257,18.6778,19.6299,20.616,21.6715,22.727,23.7825,24.934,26.0855,27.3329,28.5803,29.8277,31.1711,32.5144,33.8578,35.2971,36.8324,38.3677,39.9989,41.8221,43.7412,45.7562,47.9153,50.3627,52.9541,55.6895,58.8568,62.168,65.7672,69.5103,73.8293,78.2923,82.8992,87.508,92.2618,97.0156,101.999,106.881,112.096,117.011,121.926,127.345,132.548,138.494,144.441,150.0],"y":[0.0,0.00223655,0.0156771,0.101067,0.296215,0.622362,1.79644,3.6849,8.43585,20.8733,26.4391,31.6553,35.5706,38.6593,39.7913,40.7404,41.4363,41.9513,42.1196,42.2353,42.3029,42.3224,42.3271309057661,42.3048,42.248,42.0457,41.7119,41.2059,39.9716,36.0007,33.9505,32.7279,31.5877,30.4479,29.3481,28.2058,27.1393,26.0978,25.0821,24.0932,23.1324,22.2011,21.3151,20.4032,19.5564,18.75,17.9655,17.2396,16.5444,15.859,15.2291,14.6499,14.0709,13.5422,13.0209,12.5479,12.1184,11.6995,11.321,10.9782,10.6461,10.3267,10.0386,9.76163,9.48229,9.21682,8.96385,8.71642,8.45932,8.20821,7.96132,7.69339,7.42927,7.15689,6.88702,6.59017,6.29794,6.01043,5.7362,5.46657,5.20968,4.95337,4.71451,4.47213,4.25508,4.04857,3.83251,3.63592,3.42356,3.22361,3.04726]},{"id":"e3","kind":"curve","label":"15 mg high-fat breakfast \u00b1 SE (n=22)","legend":"15 mg high-fat breakfast \u00b1 SE (n=22)","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.33,0.67,1.0,2.0,3.0,4.0,5.0,8.0,12.0,18.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[6.421111828092726,14.876851935615173,21.71364050896774,40.07998933242205,45.0024771052359,44.871210764627534,39.83933437464005,21.98711205190184,14.607755937368015,9.746525790171411,8.24462007637732,5.396140485175709,4.045191063081243,3.15039217460086,2.5039054471046422,2.0433793688036133],"yerr":[1.5751960873004296,2.0455671411470875,2.1112003114512707,2.636265673884744,3.2488419300571363,3.6754575370343363,3.0410035574272207,1.706462427908798,0.9943425301083973,0.7197771010025571,0.6246090040614906,0.39379902182510784,0.3030064695709857,0.245030502468956,0.18924230771039893,0.16408292576046113],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -261,7 +260,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py">zimmerman1999.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py">zimmerman1999.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Zimmerman1999.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -296,6 +295,9 @@ class Zimmerman1999(RapamycinSimulationExperiment):
     breakfast (randomized crossover). The error bars of Fig1 are standard
     errors (n=22): the bars of the fasted Cmax would give an SD of 24 ng/mL
     (Table I: 22.8) as standard errors and are much too small as SD.
+
+    2 of the 23 subjects were women, so the study runs on the male build of
+    the model (D18).
     &#34;&#34;&#34;
 
     interventions: ClassVar[list[str]] = [&#34;FASTED&#34;, &#34;FED&#34;]
@@ -325,7 +327,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith(&#34;rapamycin_&#34;):
-                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
+                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
 
                 dsets[self.to_sid(label)] = dset
 
@@ -345,7 +347,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
                     # dose
                     &#34;PODOSE_rap&#34;: Q(15, &#34;mg&#34;),
                     # fasting/fed
-                    &#34;GU__fed&#34;: Q(self.fed[intervention], &#34;dimensionless&#34;),
+                    &#34;FED&#34;: Q(self.fed[intervention], &#34;dimensionless&#34;),
                 },
             )
 
@@ -370,7 +372,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -403,7 +405,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f&#34;task_rap_{intervention}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
@@ -429,11 +431,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py">zimmerman1999.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman1999.py">zimmerman1999.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -547,14 +548,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

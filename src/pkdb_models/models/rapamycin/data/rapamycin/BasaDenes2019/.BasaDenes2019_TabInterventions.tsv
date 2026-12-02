@@ -1,6 +1,9 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-BasaDenes2019	RAP05	0	NA	hr	oral	single dose	dosing	solution	rapamycin	0.5	mg	"""novel"" formulation "
-BasaDenes2019	RAP2	0	NA	hr	oral	single dose	dosing	solution	rapamycin	2.0	mg	NA
-BasaDenes2019	RAP10	0	NA	hr	oral	single dose	dosing	solution	rapamycin	10.0	mg	NA
-BasaDenes2019	RAP40	0	NA	hr	oral	single dose	dosing	solution	rapamycin	40.0	mg	NA
-BasaDenes2019	RAP40_FD	0	NA	hr	oral	single dose	dosing	solution	rapamycin	40.0	mg	fed
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+BasaDenes2019	FAM	-3.0	NA	hr	NA	NA	oral	single dose	dosing	NR	famotidine	40.0	mg	40 mg famotidine 3 h before each sirolimus dose in all regimens to increase gastric pH
+BasaDenes2019	fasted	NA	NA	NA	NA	NA	NA	NA	fasting	NA	NA	NA	NA	Sirolimus given in the fasted state; fasting duration not reported
+BasaDenes2019	fed	NA	NA	NA	NA	NA	oral	single dose	fasting	food	NA	NA	NA	Sirolimus given in the fed state; meal not described
+BasaDenes2019	RAP2	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	2.0	mg	Nano-amorphous sirolimus powder in a bottle (10 mg PiB) reconstituted with sterile water, 240 ml total volume administered in the fasted state
+BasaDenes2019	RAP05	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	0.5	mg	Nano-amorphous sirolimus powder in a bottle (10 mg PiB) reconstituted with sterile water, 240 ml total volume administered in the fasted state
+BasaDenes2019	RAP10	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	10.0	mg	Nano-amorphous sirolimus powder in a bottle (10 mg PiB) reconstituted with sterile water, 240 ml total volume administered in the fasted state
+BasaDenes2019	RAP40	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	40.0	mg	Nano-amorphous sirolimus powder in a bottle (10 mg PiB) reconstituted with sterile water, 240 ml total volume administered in the fasted state (period 1 of cohort D)
+BasaDenes2019	RAP40_FD	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	40.0	mg	Nano-amorphous sirolimus powder in a bottle (10 mg PiB) reconstituted with sterile water, 240 ml total volume administered in the fed state, 2-3 weeks after RAP40 (period 2 of cohort D)

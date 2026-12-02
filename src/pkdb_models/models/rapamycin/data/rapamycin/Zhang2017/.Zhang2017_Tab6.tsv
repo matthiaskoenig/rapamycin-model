@@ -1,19 +1,19 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Zhang2017	CYP3A5_1_1	2.0	RAP5	cmax	rapamycin	blood	LC MS/MS	NA	NA	10.3	NA	NA	NA	2.2	NA	ng/ml	NA
-Zhang2017	CYP3A5_1_1	2.0	RAP5	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.0	NA	NA	NA	0.7	NA	hr	NA
-Zhang2017	CYP3A5_1_1	2.0	RAP5	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	314.2	NA	NA	NA	129.3	NA	ng*hr/ml	NA
-Zhang2017	CYP3A5_1_1	2.0	RAP5	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	362.6	NA	NA	NA	151.2	NA	ng*hr/ml	NA
-Zhang2017	CYP3A5_1_1	2.0	RAP5	thalf	rapamycin	blood	LC MS/MS	NA	NA	44.5	NA	NA	NA	3.2	NA	hr	NA
-Zhang2017	CYP3A5_1_1	2.0	RAP5	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	15.1	NA	NA	NA	6.3	NA	l/hr	NA
-Zhang2017	CYP3A5_1_3	14.0	RAP5	cmax	rapamycin	blood	LC MS/MS	NA	NA	14.6	NA	NA	NA	5.1	NA	ng/ml	NA
-Zhang2017	CYP3A5_1_3	14.0	RAP5	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.2	NA	NA	NA	0.8	NA	hr	NA
-Zhang2017	CYP3A5_1_3	14.0	RAP5	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	440.2	NA	NA	NA	146.3	NA	ng*hr/ml	NA
-Zhang2017	CYP3A5_1_3	14.0	RAP5	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	538.2	NA	NA	NA	168.7	NA	ng*hr/ml	NA
-Zhang2017	CYP3A5_1_3	14.0	RAP5	thalf	rapamycin	blood	LC MS/MS	NA	NA	61.3	NA	NA	NA	19.1	NA	hr	NA
-Zhang2017	CYP3A5_1_3	14.0	RAP5	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	10.2	NA	NA	NA	3.3	NA	l/hr	NA
-Zhang2017	CYP3A5_3_3	15.0	RAP5	cmax	rapamycin	blood	LC MS/MS	NA	NA	19.9	NA	NA	NA	7.9	NA	ng/ml	NA
-Zhang2017	CYP3A5_3_3	15.0	RAP5	tmax	rapamycin	blood	LC MS/MS	NA	NA	4.1	NA	NA	NA	3.1	NA	hr	NA
-Zhang2017	CYP3A5_3_3	15.0	RAP5	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	549.6	NA	NA	NA	137.9	NA	ng*hr/ml	NA
-Zhang2017	CYP3A5_3_3	15.0	RAP5	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	644.9	NA	NA	NA	164.9	NA	ng*hr/ml	NA
-Zhang2017	CYP3A5_3_3	15.0	RAP5	thalf	rapamycin	blood	LC MS/MS	NA	NA	52.1	NA	NA	NA	12.9	NA	hr	NA
-Zhang2017	CYP3A5_3_3	15.0	RAP5	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	8.5	NA	NA	NA	2.5	NA	l/hr	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zhang2017	CYP3A5_1_1	NA	2	RAP5	auc_end	sample mean	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP5_CYP3A5_1_1	144.0	hr	NA	314.2	NA	129.3	91.4289068074206	0.4115213239974539	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zhang2017	CYP3A5_1_1	NA	2	RAP5	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP5_CYP3A5_1_1	NA	NA	NA	362.6	NA	151.2	106.91454531540597	0.41698841698841693	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zhang2017	CYP3A5_1_1	NA	2	RAP5	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP5_CYP3A5_1_1	NA	NA	NA	10.3	NA	2.2	1.5556349186104046	0.21359223300970875	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A5_1_1	NA	2	RAP5	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP5_CYP3A5_1_1	NA	NA	NA	15.1	NA	6.3	4.454772721475249	0.41721854304635764	NA	NA	NA	NA	NA	l/hr	NA
+Zhang2017	CYP3A5_1_1	NA	2	RAP5	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP5_CYP3A5_1_1	NA	NA	NA	44.5	NA	3.2	2.262741699796952	0.07191011235955057	NA	NA	NA	NA	NA	hr	NA
+Zhang2017	CYP3A5_1_1	NA	2	RAP5	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP5_CYP3A5_1_1	NA	NA	NA	2.0	NA	0.7	0.4949747468305832	0.35	NA	NA	NA	NA	NA	hr	NA
+Zhang2017	CYP3A5_1_3	NA	14	RAP5	auc_end	sample mean	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP5_CYP3A5_1_3	144.0	hr	NA	440.2	NA	146.3	39.10031969178769	0.33234893230349843	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zhang2017	CYP3A5_1_3	NA	14	RAP5	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP5_CYP3A5_1_3	NA	NA	NA	538.2	NA	168.7	45.08697151062599	0.3134522482348569	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zhang2017	CYP3A5_1_3	NA	14	RAP5	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP5_CYP3A5_1_3	NA	NA	NA	14.6	NA	5.1	1.3630323337533643	0.3493150684931507	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A5_1_3	NA	14	RAP5	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP5_CYP3A5_1_3	NA	NA	NA	10.2	NA	3.3	0.8819620983110005	0.3235294117647059	NA	NA	NA	NA	NA	l/hr	NA
+Zhang2017	CYP3A5_1_3	NA	14	RAP5	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP5_CYP3A5_1_3	NA	NA	NA	61.3	NA	19.1	5.104689720527306	0.31158238172920066	NA	NA	NA	NA	NA	hr	NA
+Zhang2017	CYP3A5_1_3	NA	14	RAP5	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP5_CYP3A5_1_3	NA	NA	NA	2.2	NA	0.8	0.2138089935299395	0.36363636363636365	NA	NA	NA	NA	NA	hr	NA
+Zhang2017	CYP3A5_3_3	NA	15	RAP5	auc_end	sample mean	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP5_CYP3A5_3_3	144.0	hr	NA	549.6	NA	137.9	35.60562689613352	0.25090975254730713	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zhang2017	CYP3A5_3_3	NA	15	RAP5	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP5_CYP3A5_3_3	NA	NA	NA	644.9	NA	164.9	42.57699691930687	0.25569855791595597	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zhang2017	CYP3A5_3_3	NA	15	RAP5	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP5_CYP3A5_3_3	NA	NA	NA	19.9	NA	7.9	2.039771229002573	0.39698492462311563	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A5_3_3	NA	15	RAP5	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP5_CYP3A5_3_3	NA	NA	NA	8.5	NA	2.5	0.6454972243679028	0.29411764705882354	NA	NA	NA	NA	NA	l/hr	NA
+Zhang2017	CYP3A5_3_3	NA	15	RAP5	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP5_CYP3A5_3_3	NA	NA	NA	52.1	NA	12.9	3.3307656777383783	0.2476007677543186	NA	NA	NA	NA	NA	hr	NA
+Zhang2017	CYP3A5_3_3	NA	15	RAP5	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP5_CYP3A5_3_3	NA	NA	NA	4.1	NA	3.1	0.8004165582161995	0.7560975609756099	NA	NA	NA	NA	NA	hr	NA

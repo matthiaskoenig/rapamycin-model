@@ -2,10 +2,9 @@
 
 from typing import ClassVar, override
 
-import matplotlib
 import numpy as np
-from matplotlib.colors import to_hex
 from sbmlsim import Q
+from sbmlsim.engine import import_core
 from sbmlsim.plot import Figure
 from sbmlsim.simulation import Simulation
 
@@ -32,12 +31,15 @@ class DoseDependencyExperiment(RapamycinSimulationExperiment):
     #: the single doses of the studies [mg]
     doses: ClassVar[list[float]] = [2, 5, 10, 15, 20, 40]
     #: the color of every dose, light to dark with the dose
-    colors: ClassVar[dict[float, str]] = {
-        dose: to_hex(matplotlib.colormaps["YlGnBu"](value))
-        for dose, value in zip(
-            doses, np.linspace(0.35, 1.0, num=len(doses)), strict=True
+    colors: ClassVar[dict[float, str]] = dict(
+        zip(
+            doses,
+            import_core().color_scale(
+                "ylgnbu", 0.0, 1.0, np.linspace(0.35, 1.0, num=len(doses)).tolist()
+            ),
+            strict=True,
         )
-    }
+    )
     #: the end of the simulations [hr], 14 days
     tend = 14 * 24
     #: the output times [hr]: every 0.05 hr in the first day (the absorption
@@ -53,12 +55,12 @@ class DoseDependencyExperiment(RapamycinSimulationExperiment):
     #: decade below the concentration at 14 days after 2 mg oral, which keeps
     #: the bands of the draws of the fitted parameters on the axis
     concentrations: ClassVar[dict[str, float]] = {
-        "[Cveblood_rap]": 1e-3,
-        "[Cveplasma_rap]": 1e-5,
-        "[Cve_rx]": 1e-4,
+        "Carm_blood_rap": 1e-3,
+        "Carm_rap": 1e-5,
+        "Carm_blood_rap_m": 1e-4,
     }
     #: the excreted amounts over the 14 days
-    amounts: ClassVar[tuple[str, ...]] = ("Aurine_rx", "Afeces_rap", "Afeces_rx")
+    amounts: ClassVar[tuple[str, ...]] = ("Aurine_rap_m", "Afeces_rap", "Afeces_rap_m")
     #: the end of the timecourses of the first day [hr]
     tend_day = 24
     selections = ("time", *concentrations, *amounts)

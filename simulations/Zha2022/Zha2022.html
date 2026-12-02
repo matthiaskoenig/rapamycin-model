@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,7 +236,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
-      <tr><td class="mono">rapamycin_RAP05_3D</td><td><a href="datasets/Zha2022_rapamycin_RAP05_3D.tsv">datasets/Zha2022_rapamycin_RAP05_3D.tsv</a></td></tr>
+      <tr><td class="mono">rapamycin_RAP05_RTV</td><td><a href="datasets/Zha2022_rapamycin_RAP05_RTV.tsv">datasets/Zha2022_rapamycin_RAP05_RTV.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_RAP2</td><td><a href="datasets/Zha2022_rapamycin_RAP2.tsv">datasets/Zha2022_rapamycin_RAP2.tsv</a></td></tr>
       </tbody>
     </table>
@@ -249,11 +249,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig2</span>
       <span class="exp">
-<a href="Zha2022_Fig2.svg">svg</a>      </span>
+<a href="Zha2022_Fig2.svg">svg</a><a href="Zha2022_Fig2.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Zha2022_Fig2.svg" alt="Fig2">
-    </figure>
+    <figure data-figure="Fig2">
+  <img loading="lazy" src="Zha2022_Fig2.svg" alt="Fig2" width="504" height="360">  <script type="application/json" data-figure-spec="Fig2">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Zha2022","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"2 mg","legend":"2 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0879264,0.145478,0.257689,0.921502,1.18298,1.33167,1.49831,1.66757,1.88299,2.96166,3.7483,4.5928,5.52455,6.65624,7.88689,9.22377,10.6985,11.4676,12.2367,13.065003642292085,13.9525,14.8719,15.8519,16.921,17.99,19.1482,20.4846,21.8209,23.3354,25.0281,26.8099,28.7707,31.0443,33.0503,35.1901,37.5974,40.4059,43.4819,46.9591,50.8374,54.9165,63.9442,73.3731,83.4347,93.5737,103.588,113.601,124.527,135.458,147.072,159.062,171.398,183.903,197.245,209.245,223.646,238.046,252.447,269.247,286.048,305.249,324.449,343.64997820591583,365.251,386.851,437.253,500.0],"y":[0.0,0.011274979702058114,0.076797,0.476076,4.83041,5.50383,5.66073,5.710484855766492,5.67151,5.54601,4.66132,4.11735,3.63888,3.20083,2.76444,2.38326,2.05553,1.77471,1.65497,1.55035,1.45227,1.36154,1.28082,1.20731,1.13936,1.08195,1.02947,0.978997,0.937095,0.897662,0.861329,0.82968,0.800582,0.772227,0.750636,0.730144,0.709364,0.687299,0.665042,0.641597,0.617024,0.592563,0.542363,0.494715,0.448541,0.406389,0.368654,0.334427,0.300701,0.270365,0.241482,0.214896,0.190597,0.168768,0.148228,0.131898,0.114659,0.0996732,0.0866461,0.0735838,0.0624906,0.0518454,0.0430135,0.0356862,0.0289239,0.0234431,0.0143587,0.00779952]},{"id":"e1","kind":"curve","label":"2 mg \u00b1 SD (n=11)","legend":"2 mg \u00b1 SD (n=11)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,1.5,4.0,6.0,8.0,10.0,12.0,16.0,24.0,48.0,72.0,96.0,120.0,144.0,168.0,192.0,216.0,240.0,264.0,288.0],"y":[1.7108379725957448,3.9740884619183765,5.397234371347446,6.130138106410841,4.864511805711814,3.60435493587147,2.849573477373347,2.281846554242151,1.8333532238302226,1.312663406083692,0.8429486839400773,0.6475806136679545,0.53687933308823,0.41381713876788384,0.3637171521023563,0.30760079149227837,0.2642828990915166,0.22610627169791586,0.17819405737586116,0.14373664296616423,0.11803031793035862],"yerr":[null,null,null,null,null,null,0.9473054247237309,0.6957116052243567,0.5885107603941884,0.42989726549240903,0.26515800802890566,0.20007178081058932,0.190117416647788,0.15161262340266635,0.14483052913790062,0.13465738774075206,0.11288905292319751,0.09735586928454047,0.09768403513606136,0.09954364162801328,0.09298032459759484],"error_cap":3.0},{"id":"e2","kind":"curve","label":"0.5 mg + 3D regimen (ritonavir)","legend":"0.5 mg + 3D regimen (ritonavir)","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0712168,0.114416,0.189993,0.342454,0.928975,1.26554,1.63524,1.84384,1.96303,2.09216,2.21136,2.34049,2.65835,4.163495198588291,5.14793,6.02799,6.96843,8.13697,9.39182,10.7478,12.2096,13.8252,14.6341,15.56,16.4859,17.4118,18.4534,19.495014870734266,20.6524,21.8097,23.0829,24.4717,25.9763,27.4808,29.2169,31.0687,32.4575,33.8468,36.9756,40.7997,45.3192,50.7077,57.839,86.6132,135.13,185.352,236.535,286.118,339.564,397.51,500.0],"y":[0.0,0.00124485,0.00888004,0.0569566,0.349521,2.60354,3.51062,3.999,4.11162,4.14051,4.1500885038649455,4.14332,4.12311,4.03607,3.46444,3.13598,2.88427,2.65161,2.40604,2.18694,1.9928,1.82377,1.67569,1.61406,1.55213,1.49824,1.45132,1.40573,1.36668,1.32979,1.29868,1.27001,1.24422,1.22151,1.20316,1.18625,1.17212,1.16359,1.15645,1.14422,1.13411,1.12607,1.11933,1.11253,1.09024,1.05494,1.01966,0.984937,0.952425,0.918582,0.883247,0.824044]},{"id":"e3","kind":"curve","label":"0.5 mg + 3D regimen (ritonavir) \u00b1 SD (n=11)","legend":"0.5 mg + 3D regimen (ritonavir) \u00b1 SD (n=11)","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,1.5,2.0,2.5,6.0,8.0,10.0,12.0,16.0,24.0,48.0,72.0,96.0,144.0,168.0,192.0,216.0,240.0,264.0,288.0,312.0,336.0,360.0,384.0,408.0,432.0,456.0,480.0],"y":[0.2900986127444959,1.9307090931147632,4.4466472881085055,7.1004151407410365,8.532312139543995,11.671765452427493,10.549438240225935,9.38116780881145,8.729211650456548,7.807065607682756,6.346727568414649,4.720118831042608,3.9926845268378957,3.6535798135996087,3.196335393813789,3.0705384840641026,2.748935949573598,2.602355202560919,2.4557744555482404,2.2468421967465853,2.1133880837947436,2.0018116942776296,1.8344471100019593,1.8278837929715406,1.6900541353327532,1.623327078856832,1.4625258116115798,1.390329324276977,1.3575127391248847],"yerr":[null,null,null,null,null,null,null,null,null,0.7897858159936878,0.7963491330241063,0.568820809302933,0.49662432196833,0.4288033793206726,0.37410907073385213,0.34676191644044185,0.32160253449050447,0.3019125833992491,0.3019125833992491,0.32160253449050447,0.2548754780145835,0.22534055137770043,0.19580562474081736,0.2144016896603363,0.19908728325602656,0.16627069810393427,0.1717401289626163,0.18486676302345326,0.13892354381052405],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -261,7 +260,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py">zha2022.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py">zha2022.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Zha2022.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -300,9 +299,17 @@ class Zha2022(RapamycinSimulationExperiment):
     249 h (Table 1). All drugs were taken &#34;under non-fasting conditions&#34;
     (Supplement S1) without a reported meal, i.e., the fed state is not
     reported. The formulation of sirolimus is not reported.
+
+    1 of the 12 subjects of the sirolimus arm was a woman, so the study
+    runs on the male build of the model (D18).
     &#34;&#34;&#34;
 
     interventions: ClassVar[list[str]] = [&#34;RAP2&#34;, &#34;RAP05_3D&#34;]
+    #: the labels of the arms in the data
+    dataset_ids: ClassVar[dict[str, str]] = {
+        &#34;RAP2&#34;: &#34;rapamycin_RAP2&#34;,
+        &#34;RAP05_3D&#34;: &#34;rapamycin_RAP05_RTV&#34;,
+    }
     colors: ClassVar[dict[str, str]] = {
         &#34;RAP2&#34;: &#34;black&#34;,
         &#34;RAP05_3D&#34;: &#34;#e3256b&#34;,
@@ -315,19 +322,11 @@ class Zha2022(RapamycinSimulationExperiment):
         &#34;RAP2&#34;: 2,
         &#34;RAP05_3D&#34;: 0.5,
     }
-    #: the residual activity of CYP3A4 and CYP3A5 in the gut wall and the liver
-    #: under ritonavir. Ritonavir (100 mg once daily, at steady state from 14
-    #: days before to 19 days after the dose of sirolimus) is a strong
-    #: mechanism-based inactivator of CYP3A4 and CYP3A5 in the gut and the liver,
-    #: which inhibits CYP3A by more than 90 % (oral midazolam AUC ratios of 20 to
-    #: 30 with 100 mg ritonavir), a residual activity of 5 %. Its effect in the
-    #: study, a dose-normalized AUCinf ratio of 38 with a half-life of 96 -&gt; 249 h,
-    #: is on the first pass and on the elimination, so the inhibition acts in the
-    #: gut and the liver. P-glycoprotein is not changed. The value is not fitted.
-    f_cyp3a_ritonavir: ClassVar[float] = 0.05
-    f_cyp3a: ClassVar[dict[str, float]] = {
-        &#34;RAP2&#34;: 1.0,
-        &#34;RAP05_3D&#34;: f_cyp3a_ritonavir,
+    #: the perpetrator of an arm (`INTERACTIONS`): the ritonavir of the 3D
+    #: regimen
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        &#34;RAP2&#34;: None,
+        &#34;RAP05_3D&#34;: &#34;ritonavir&#34;,
     }
 
     @override
@@ -338,8 +337,8 @@ class Zha2022(RapamycinSimulationExperiment):
             for label, df_label in df.groupby(&#34;label&#34;):
                 label = str(label)
                 dset = DataSet.from_df(df_label, self.ureg)
-                dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
-                dsets[self.to_sid(label)] = dset
+                dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
+                dsets[label] = dset
 
         return dsets
 
@@ -347,29 +346,25 @@ class Zha2022(RapamycinSimulationExperiment):
     def simulations(self) -&gt; dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
+            perpetrator = self.perpetrators[intervention]
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f&#34;rap_{intervention}&#34;] = Simulation(
                 time_unit=&#34;hr&#34;,
                 end=500,
                 preinit_changes={
-                    **self.default_changes(),
+                    # the CYP3A5 genotype is not reported, the reference
+                    # *3/*3 of the model
+                    **changes,
                     # physiological changes (sirolimus arm, Table S1)
                     &#34;BW&#34;: Q(77.2, &#34;kg&#34;),
                     &#34;HEIGHT&#34;: Q(174, &#34;cm&#34;),
                     &#34;PODOSE_rap&#34;: Q(self.doses[intervention], &#34;mg&#34;),
                     # fed state not reported (non-fasting without a meal)
-                    &#34;GU__fed&#34;: Q(self.fasting_map[&#34;not reported&#34;], &#34;dimensionless&#34;),
-                    # CYP3A4 and CYP3A5 activity (inhibition by ritonavir), the
-                    # CYP3A5 genotype is not reported (reference *3/*3)
-                    **{
-                        f&#34;{organ}__f_{enzyme}&#34;: Q(
-                            activity * self.f_cyp3a[intervention], &#34;dimensionless&#34;
-                        )
-                        for organ in [&#34;GU&#34;, &#34;LI&#34;]
-                        for enzyme, activity in [
-                            (&#34;cyp3a4&#34;, self.cyp3a4_activity[&#34;*1/*1&#34;]),
-                            (&#34;cyp3a5&#34;, self.cyp3a5_activity[&#34;*3/*3&#34;]),
-                        ]
-                    },
+                    &#34;FED&#34;: Q(self.fasting_map[&#34;not reported&#34;], &#34;dimensionless&#34;),
                 },
             )
 
@@ -385,7 +380,7 @@ class Zha2022(RapamycinSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=f&#34;rapamycin_{intervention}&#34;,
+                    dataset=self.dataset_ids[intervention],
                     xid=&#34;time&#34;,
                     yid=&#34;mean&#34;,
                     yid_sd=&#34;mean_sd&#34;,
@@ -395,7 +390,7 @@ class Zha2022(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -426,13 +421,13 @@ class Zha2022(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f&#34;task_rap_{intervention}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
             # data
             plots[0].add_data(
-                dataset=f&#34;rapamycin_{intervention}&#34;,
+                dataset=self.dataset_ids[intervention],
                 xid=&#34;time&#34;,
                 yid=&#34;mean&#34;,
                 yid_sd=&#34;mean_sd&#34;,
@@ -453,11 +448,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py">zha2022.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zha2022.py">zha2022.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -571,14 +565,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

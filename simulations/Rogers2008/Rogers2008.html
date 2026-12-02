@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -201,15 +202,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <span class="sub">simulation experiment</span>
     <div class="badges">
 <span class="badge">models <b>1</b></span>
-<span class="badge">datasets <b>4</b></span>
+<span class="badge">datasets <b>29</b></span>
 <span class="badge">figures <b>1</b></span>
     </div>
   </div>
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,10 +236,35 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
+      <tr><td class="mono">auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5</td><td><a href="datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv">datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv</a></td></tr>
+      <tr><td class="mono">auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6</td><td><a href="datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv">datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv</a></td></tr>
+      <tr><td class="mono">auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7</td><td><a href="datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv">datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv</a></td></tr>
+      <tr><td class="mono">auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8</td><td><a href="datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv">datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv</a></td></tr>
+      <tr><td class="mono">auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL</td><td><a href="datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv">datasets/Rogers2008_auc_end_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv</a></td></tr>
+      <tr><td class="mono">auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5</td><td><a href="datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv">datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv</a></td></tr>
+      <tr><td class="mono">auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6</td><td><a href="datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv">datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv</a></td></tr>
+      <tr><td class="mono">auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7</td><td><a href="datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv">datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv</a></td></tr>
+      <tr><td class="mono">auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8</td><td><a href="datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv">datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv</a></td></tr>
+      <tr><td class="mono">auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL</td><td><a href="datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv">datasets/Rogers2008_auc_inf_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv</a></td></tr>
+      <tr><td class="mono">auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5</td><td><a href="datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv">datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv</a></td></tr>
+      <tr><td class="mono">auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6</td><td><a href="datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv">datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv</a></td></tr>
+      <tr><td class="mono">auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7</td><td><a href="datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv">datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv</a></td></tr>
+      <tr><td class="mono">auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8</td><td><a href="datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv">datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv</a></td></tr>
+      <tr><td class="mono">auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL</td><td><a href="datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv">datasets/Rogers2008_auc_per_dose_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv</a></td></tr>
+      <tr><td class="mono">cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5</td><td><a href="datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv">datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv</a></td></tr>
+      <tr><td class="mono">cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6</td><td><a href="datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv">datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv</a></td></tr>
+      <tr><td class="mono">cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7</td><td><a href="datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv">datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv</a></td></tr>
+      <tr><td class="mono">cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8</td><td><a href="datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv">datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv</a></td></tr>
+      <tr><td class="mono">cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL</td><td><a href="datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv">datasets/Rogers2008_cmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_P5</td><td><a href="datasets/Rogers2008_rapamycin_P5.tsv">datasets/Rogers2008_rapamycin_P5.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_P6</td><td><a href="datasets/Rogers2008_rapamycin_P6.tsv">datasets/Rogers2008_rapamycin_P6.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_P7</td><td><a href="datasets/Rogers2008_rapamycin_P7.tsv">datasets/Rogers2008_rapamycin_P7.tsv</a></td></tr>
       <tr><td class="mono">rapamycin_P8</td><td><a href="datasets/Rogers2008_rapamycin_P8.tsv">datasets/Rogers2008_rapamycin_P8.tsv</a></td></tr>
+      <tr><td class="mono">tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5</td><td><a href="datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv">datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P5.tsv</a></td></tr>
+      <tr><td class="mono">tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6</td><td><a href="datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv">datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6.tsv</a></td></tr>
+      <tr><td class="mono">tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7</td><td><a href="datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv">datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7.tsv</a></td></tr>
+      <tr><td class="mono">tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8</td><td><a href="datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv">datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8.tsv</a></td></tr>
+      <tr><td class="mono">tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL</td><td><a href="datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv">datasets/Rogers2008_tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -251,11 +276,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1</span>
       <span class="exp">
-<a href="Rogers2008_Fig1.svg">svg</a>      </span>
+<a href="Rogers2008_Fig1.svg">svg</a><a href="Rogers2008_Fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Rogers2008_Fig1.svg" alt="Fig1">
-    </figure>
+    <figure data-figure="Fig1">
+  <img loading="lazy" src="Rogers2008_Fig1.svg" alt="Fig1" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Rogers2008 (6 mg, tablet)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"P5","legend":"P5","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0366214,0.0562372,0.0736829,0.0889506,0.105309,0.120103,0.148047,0.177636,0.208133,0.237871,0.26761,0.319651,0.375423,0.620952,0.744087,0.811252,0.87282,0.939985,1.00715,1.07996,1.14723,1.2145001045988761,1.24813,1.29018,1.32381,1.36585,1.4079,1.44994,1.49198,1.51721,1.54243,1.58448,1.6097,1.63493,1.66015,1.68538,1.73583,1.78628,1.84514,1.904,1.97127,2.03854,2.10581,2.21512,2.34965,2.91809,3.22169,3.38614,3.55059,3.71504,3.87949,4.01864,4.15779,4.29694,4.44874,4.60054,4.75234,4.90414,5.06859,5.27099,5.46707,5.6758,5.90352,6.13123,6.35895,6.58666,6.83336,7.08005,7.32674,7.57343,7.8391,8.10476,8.37043,8.65507,8.93066,9.21591,9.52968,9.84346,10.1572,10.4569,10.7994,11.142,11.4846,11.8272,12.2138,12.601,12.9882,13.3754,13.7625,14.1497,14.6015,15.0532,15.5049,15.9566,16.4083,16.8926,17.4748,17.96,18.5422,19.1245,19.7067,20.386,21.0653,21.7446,22.4239,23.2002,24.0],"y":[0.0,0.000313973,0.00239237,0.0077278,0.0166877,0.0322013,0.0525773,0.110274,0.201859,0.330809,0.489846,0.679688,1.07639,1.57254,4.04504,5.1716,5.71098,6.154,6.58055,6.94922,7.28669,7.54486,7.75583,7.84497,7.94217,8.00921,8.08048,8.13878,8.18508,8.22031,8.23652,8.24925,8.26323,8.26755,8.269019243549655,8.26779,8.26402,8.24942,8.22628,8.18983,8.14455,8.0836,8.01447,7.93862,7.80429,7.62585,6.82636,6.41758,6.20765,6.006497610746727,5.8142,5.6306,5.48182,5.33883,5.20138,5.05745,4.91947,4.78711,4.66006,4.52809,4.37322,4.23061,4.08627,3.93697,3.79557,3.66153,3.53433,3.40374,3.28015,3.1631,3.05218,2.93914,2.83235,2.73141,2.62935,2.53616,2.44517,2.3511,2.26292,2.18023,2.10606,2.02661,1.95247,1.88327,1.81866,1.75085,1.68794,1.62965,1.57561,1.52548,1.47895,1.42884,1.38283,1.34055,1.30166,1.26585,1.23057,1.19196,1.16265,1.13053,1.10138,1.07486,1.04685,1.02159,0.998734,0.977956,0.956417,0.936338]},{"id":"e1","kind":"curve","label":"P5 (n=1)","legend":"P5 (n=1)","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,3.0,4.0,6.0,8.0,12.0,12.5,13.0,14.0],"y":[7.00197,15.282683705329378,13.1627,10.4652,6.6027,5.7254,4.01566,3.6503,3.71593,0.7635325478720139]},{"id":"e2","kind":"curve","label":"P6","legend":"P6","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d62728","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0364195,0.0554453,0.07312,0.087976,0.104427,0.118761,0.147431,0.177693,0.207196,0.235906,0.267008,0.317251,0.376086,0.618016,0.737516,0.802698,0.86788,0.933062,1.0037,1.069,1.14245,1.2159,1.24855,1.28936,1.322,1.36281,1.40362,1.44443,1.48524,1.50972,1.53421,1.57501,1.5994975626857062,1.62398,1.64847,1.67295,1.69744,1.72192,1.77905,1.83618,1.89331,1.95861,2.0239,2.09735,2.20345,2.33404,2.90203,3.19653,3.35605,3.51557,3.67509,3.84687,3.97572,4.12297,4.25182,4.39907,4.54632,4.69358,4.84083,5.00649,5.20897,5.41144,5.61391,5.83479,6.05567,6.27655,6.51584,6.75513,6.99441,7.25211,7.5098,7.76749,8.02519,8.30129,8.57739,8.87262,9.17712,9.48162,9.78613,10.0906,10.3962,10.7304,11.0646,11.4407,11.8167,12.1927,12.5688,12.9448,13.3209,13.7596,14.1357,14.5744,15.0131,15.4519,15.8906,16.3926,16.8642,17.4301,17.9961,18.562,19.1279,19.6938,20.3541,21.0143,21.6746,22.4291,23.1837,24.0],"y":[0.0,0.000358302,0.00262792,0.00874861,0.0186509,0.0363853,0.0588207,0.126543,0.234904,0.37891,0.554876,0.782856,1.22259,1.82444,4.62418,5.88335,6.48922,7.03172,7.50995,7.95717,8.30783,8.63518,8.89743,8.9948,9.10112,9.17457,9.25279,9.31691,9.36796,9.40694,9.42492,9.43909,9.45477,9.4597,9.461482420023787,9.46029,9.45629,9.44962,9.44045,9.41006,9.36845,9.31714,9.24837,9.17055,9.07413,8.92208,8.72056,7.79193,7.33158,7.09514,6.86857,6.65194,6.42958,6.27002,6.0949,5.94775,5.78618,5.6313,5.48274,5.34014,5.18643,5.00759,4.83798,4.67693,4.51027,4.35236,4.20256,4.04879,3.90325,3.76538,3.62488,3.49212,3.36659,3.24781,3.12758,3.01416,2.89993,2.78924,2.68532,2.5877,2.49599,2.40952,2.32086,2.23799,2.15117,2.07063,1.99589,1.926495685513775,1.86204,1.80215,1.73756,1.68638,1.63112,1.58026,1.5334,1.49019,1.44481,1.40576,1.363,1.32426,1.28907,1.25705,1.22783,1.19689,1.16892,1.14354,1.11728,1.09356,1.07034]},{"id":"e3","kind":"curve","label":"P6 (n=1)","legend":"P6 (n=1)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":6.0,"fill":"#d62728","edge":"#000000","edge_width":1.0}},"x":[0.0,0.5,1.0,2.0,3.0,6.0,8.0,12.0,13.0,14.0,15.0,18.0,20.0,24.0],"y":[0.0,12.7635,24.7612,37.95894404542515,22.6084,17.2134,15.7924,9.95436,9.33304,8.89986,8.50059,6.85757,6.96915,5.50334]},{"id":"e4","kind":"curve","label":"P7","legend":"P7","axis":"y","style":{"color":"#2ca02c","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#2ca02c","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0366399,0.0562675,0.0737209,0.0900854,0.105359,0.120157,0.149753,0.179349,0.20821,0.237956,0.270181,0.322236,0.37927,0.626801,0.749994,0.81719,0.884386,0.951582,1.01878,1.08883,1.16452,1.24022,1.27386,1.31591,1.35796,1.40001,1.44207,1.48412,1.52617,1.5514,1.57663,1.61868,1.64392,1.66915,1.69438,1.71961,1.77007,1.82054,1.871,1.92146,1.98033,2.03921,2.10649,2.24106,2.39244,3.0076,3.29868,3.5771,3.84287,4.00739,4.18457,4.36175,4.53892,4.7161,4.90593,5.09577,5.2856,5.48811,5.69702,5.90592,6.13382,6.36172,6.58962,6.81752,7.06442,7.31131,7.5582,7.80509,8.07098,8.33686,8.60274,8.87855,9.16427,9.44999,9.76428,10.0786,10.3787,10.6792,11.0226,11.3231,11.6665,12.0318,12.3559,12.7447,13.1336,13.5225,13.9114,14.3002,14.7539,15.2076,15.6613,16.114960022728052,16.5686,17.0559,17.5439,18.032,18.6176,19.2033,19.7889,20.3745,21.0578,21.741,22.4243,23.2051,24.0],"y":[0.0,0.000317359,0.00241899,0.00781425,0.0177137,0.032566,0.0531746,0.11583,0.210334,0.334726,0.495744,0.70536,1.11096,1.62881,4.16398,5.30815,5.85669,6.34656,6.77725,7.15027,7.4808,7.77578,8.01196,8.09966,8.195499355421052,8.27697,8.3451,8.40086,8.44519,8.47898,8.49456,8.50683,8.52038,8.52463,8.526174078997954,8.52515,8.52169,8.50803,8.48623,8.4572,8.42181,8.373504434467295,8.31869,8.24932,8.09392,7.90091,7.05897,6.67453,6.32746,6.01669,5.83431,5.64618,5.46629,5.29425,5.12967,4.96116,4.80029,4.64662,4.49016,4.33636,4.18982,4.03773,3.89328,3.756,3.62547,3.49123,3.36402,3.24341,3.12903,3.01242,2.90221,2.79803,2.69595,2.59626,2.50234,2.40529,2.31436,2.23288,2.15619,2.07413,2.0069,1.93493,1.86367,1.8047,1.7388,1.6778,1.62132,1.56898,1.52045,1.46825,1.42037,1.37642,1.33604,1.29889,1.26224,1.22859,1.1977,1.16389,1.13323,1.10537,1.07997,1.05307,1.02875,1.00666,0.983775,0.962689]},{"id":"e5","kind":"curve","label":"P7 (n=1)","legend":"P7 (n=1)","axis":"y","style":{"color":"#2ca02c","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"triangle","size":6.0,"fill":"#2ca02c","edge":"#000000","edge_width":1.0}},"x":[0.0,0.5,1.0,2.0,3.0,6.0,8.0,12.0,13.0,14.0,15.0,18.0,20.0,24.0],"y":[0.0,4.44884,8.61217,8.755464918578223,7.69002,4.27163,3.17227,2.69534,2.37264,2.22934,2.00728,1.78522,1.8957,1.5741]},{"id":"e6","kind":"curve","label":"P8","legend":"P8","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff7f0e","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0364902,0.0555604,0.0732627,0.0881398,0.104612,0.118962,0.147662,0.177956,0.207489,0.236228,0.267362,0.317656,0.376548,0.618699,0.743729,0.814398,0.879631,0.944864,1.01285,1.07818,1.15168,1.22518,1.25785,1.29868,1.33951,1.38035,1.42118,1.46201,1.50284,1.52734,1.55184,1.59268,1.61717,1.64167,1.66617,1.69067,1.73967,1.79684,1.854,1.91117,1.9765016469289738,2.04183,2.11533,2.221497151684084,2.35216,2.92888,3.23597,3.39565,3.55534,3.71502,3.88699,4.02211,4.16951,4.31692,4.47046,4.61787,4.76527,4.91267,5.078503389940727,5.28118,5.48386,5.70497,5.92608,6.14718,6.36829,6.60782,6.84735,7.08689,7.34484,7.6028,7.86076,8.11871,8.3951,8.68087,8.95785,9.26253,9.56721,9.87189,10.1766,10.4829,10.8174,11.1519,11.5283,11.8837,12.2603,12.6369,13.0135,13.39,13.8294,14.2059,14.6453,15.0846,15.5867,16.026,16.5283,16.9993,17.5645,18.0354,18.6006,19.1658,19.7309,20.3903,21.0496,21.709,22.4625,23.2161,24.0],"y":[0.0,0.000359311,0.00263517,0.00876447,0.0186734,0.0364099,0.058834,0.126493,0.234711,0.378483,0.554131,0.781669,1.220497616288461,1.82104,4.61517,5.92554,6.57321,7.10524,7.57354,7.99546,8.34035,8.66229,8.92027,9.0161,9.12079,9.20974,9.28403,9.3447,9.39277,9.4292,9.44586,9.45884,9.47283,9.47692,9.477980415105879,9.47618,9.47167,9.45512,9.42437,9.38282,9.33194,9.26407,9.18746,9.09275,8.94362,8.74616,7.82214,7.35129,7.11901,6.89606,6.68252,6.4629,6.29764,6.12438,5.95814,5.79206,5.63908,5.49208,5.35076,5.19818,5.02034,4.85137,4.67644,4.51062,4.35329,4.20385,4.05028,3.9048,3.76686,3.62623,3.49326,3.36749,3.24846,3.12795,3.010501859304925,2.90318,2.79207,2.68775,2.58978,2.49775,2.41083,2.32188,2.23875,2.1517,2.07529,2.00005,1.93021,1.86537,1.80514,1.74022,1.68879,1.63328,1.5822,1.52874,1.48588,1.4409,1.40226,1.35996,1.32774,1.29235,1.26013,1.23075,1.19961,1.17146,1.14591,1.11948,1.09558,1.07304]},{"id":"e7","kind":"curve","label":"P8 (n=1)","legend":"P8 (n=1)","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"star","size":6.0,"fill":"#ff7f0e","edge":"#000000","edge_width":1.0}},"x":[1.0,2.0,3.0,4.0,6.0,8.0,12.0,12.5,13.0,14.0,15.0,16.0,18.0,20.0],"y":[13.4504,17.724237640645043,15.9368,10.032,11.6750471109427,6.71318,4.56041,4.89295,4.7048,3.6503,4.01566,3.82751,3.39433,2.406549577820101]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -263,7 +287,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py">rogers2008.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py">rogers2008.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Rogers2008.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -299,6 +323,9 @@ class Rogers2008(RapamycinSimulationExperiment):
     Roux-en-Y gastric bypass (P5 to P8, individual whole blood profiles; P5
     lost the intravenous access at about 13.5 h). The gastric bypass is not
     represented in the model.
+
+    The study reports no sex of its four patients; it runs on the male
+    build of the model (D18).
     &#34;&#34;&#34;
 
     groups: ClassVar[list[str]] = [&#34;P5&#34;, &#34;P6&#34;, &#34;P7&#34;, &#34;P8&#34;]
@@ -341,7 +368,7 @@ class Rogers2008(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith(&#34;rapamycin_&#34;):
-                    dset.unit_conversion(&#34;value&#34;, 1 / self.Mr.rap)
+                    dset.unit_conversion(&#34;value&#34;, 1 / self.Mr[&#34;rap&#34;])
 
                 dsets[label] = dset
 
@@ -364,7 +391,7 @@ class Rogers2008(RapamycinSimulationExperiment):
                     # dose
                     &#34;PODOSE_rap&#34;: Q(6, &#34;mg&#34;),
                     # end stage renal disease, dialysis dependent
-                    &#34;KI__f_renal_function&#34;: Q(
+                    &#34;f_renal_function&#34;: Q(
                         self.renal_map[&#34;End stage renal disease&#34;],
                         &#34;dimensionless&#34;,
                     ),
@@ -392,7 +419,7 @@ class Rogers2008(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{group}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -425,7 +452,7 @@ class Rogers2008(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f&#34;task_rap_{group}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=group,
                 color=self.colors[group],
             )
@@ -452,11 +479,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py">rogers2008.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/rogers2008.py">rogers2008.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -570,14 +596,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

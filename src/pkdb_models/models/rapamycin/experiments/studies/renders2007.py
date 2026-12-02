@@ -34,6 +34,9 @@ class Renders2007(RapamycinSimulationExperiment):
     concentrations are whole blood levels. The patients received
     mycophenolate mofetil and/or prednisolone, some verapamil or diltiazem
     (CYP3A inhibitors), which is not reported per patient and not simulated.
+
+    2 of the 10 patients of the sirolimus arm were women, so the study runs
+    on the male build of the model (D18).
     """
 
     groups: ClassVar[list[str]] = ["CYP3A5_1_3", "CYP3A5_3_3"]
@@ -45,9 +48,11 @@ class Renders2007(RapamycinSimulationExperiment):
         "CYP3A5_1_3": Genotype.CYP3A5_1_3,
         "CYP3A5_3_3": Genotype.CYP3A5_3_3,
     }
-    f_cyp3a5: ClassVar[dict[str, float]] = {
-        "CYP3A5_1_3": RapamycinSimulationExperiment.cyp3a5_activity["*1/*3"],
-        "CYP3A5_3_3": RapamycinSimulationExperiment.cyp3a5_activity["*3/*3"],
+    #: the CYP3A5 genotype of the group (`g_cyp3a5`, the fraction of
+    #: functional alleles)
+    g_cyp3a5: ClassVar[dict[str, float]] = {
+        "CYP3A5_1_3": RapamycinSimulationExperiment.cyp3a5_genotype["*1/*3"],
+        "CYP3A5_3_3": RapamycinSimulationExperiment.cyp3a5_genotype["*3/*3"],
     }
     #: legend names of the groups
     legends: ClassVar[dict[str, str]] = {
@@ -75,7 +80,7 @@ class Renders2007(RapamycinSimulationExperiment):
                     continue
                 dset = DataSet.from_df(df_label, self.ureg)
 
-                dset.unit_conversion("mean", 1 / self.Mr.rap)
+                dset.unit_conversion("mean", 1 / self.Mr["rap"])
                 dsets[label] = dset
 
         return dsets
@@ -94,9 +99,8 @@ class Renders2007(RapamycinSimulationExperiment):
                 preinit_changes={
                     **self.default_changes(),
                     "BW": Q(70, "kg"),  # no bodyweight in article
-                    # CYP3A5 activity
-                    "GU__f_cyp3a5": Q(self.f_cyp3a5[group], "dimensionless"),
-                    "LI__f_cyp3a5": Q(self.f_cyp3a5[group], "dimensionless"),
+                    # the CYP3A5 genotype of the group
+                    "g_cyp3a5": Q(self.g_cyp3a5[group], "dimensionless"),
                 },
                 changes=[
                     self.add_doses(
@@ -127,7 +131,7 @@ class Renders2007(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{group}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -163,7 +167,7 @@ class Renders2007(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{group}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=f"{self.legends[group]} ({self.doses[group]:g} mg)",
                 color=self.colors[group],
             )

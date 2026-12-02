@@ -1,0 +1,14 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	0.25	hr	2.4995299024176963e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	0.5	hr	4.632607937303695e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	0.75	hr	5.240808648789139e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	1.0	hr	5.0811012677156225e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	2.0	hr	4.0626932418290255e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	3.0	hr	3.0541301914880554e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	4.0	hr	2.678927234582467e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	5.0	hr	2.313569253222507e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	6.0	hr	1.9525868165494912e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	8.0	hr	1.6473925746350332e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	10.0	hr	1.423145909429069e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	12.0	hr	1.0616165296701857e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP05	A8	1	dimensionless	FAM,fasted,RAP05	concentration			rapamycin	blood	LC MS/MS	rapamycin_A8	24.0	hr	6.787563695624422e-07	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		

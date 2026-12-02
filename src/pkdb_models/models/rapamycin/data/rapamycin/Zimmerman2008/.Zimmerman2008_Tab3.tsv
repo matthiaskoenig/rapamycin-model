@@ -1,0 +1,6 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2008	GRADE_C	NA	9	RAP15	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP15_GRADE_C_Tab3	NA	NA	NA	39.3	NA	21.1	7.033333333333334	0.5368956743002545	NA	NA	34.9	NA	NA	ng*hr/ml/kg	weight-normalized AUC (AUC divided by body weight), printed as ng·h/mL·kg
+Zimmerman2008	GRADE_C	NA	9	RAP15	bp_ratio	geometric mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP15_GRADE_C_Tab3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	62.8	NA	NA	dimensionless	mean ± SD as in Table II
+Zimmerman2008	GRADE_C	NA	9	RAP15	mrt	geometric mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP15_GRADE_C_Tab3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	263.0	NA	NA	hr	mean ± SD as in Table II
+Zimmerman2008	GRADE_C	NA	9	RAP15	oral clearance	geometric mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_Tab3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	91.2	NA	NA	ml/hr/kg	mean ± SD as in Table II
+Zimmerman2008	GRADE_C	NA	9	RAP15	thalf	geometric mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP15_GRADE_C_Tab3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	204.0	NA	NA	hr	mean ± SD as in Table II

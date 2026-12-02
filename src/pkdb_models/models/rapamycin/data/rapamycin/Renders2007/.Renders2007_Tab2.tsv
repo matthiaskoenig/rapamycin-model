@@ -1,11 +1,13 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Renders2007	TAC3_3	9.0	TAC	auc_end	fujimycin	plasma	LC MS/MS	12.0	hr	106.8	NA	NA	NA	17.5	NA	hr*ng/ml	NA
-Renders2007	TAC3_3	9.0	TAC	thalf	fujimycin	plasma	LC MS/MS	NA	NA	12.3	NA	NA	NA	2.9	NA	hr	NA
-Renders2007	TAC3_3	9.0	TAC	tmax	fujimycin	plasma	LC MS/MS	NA	NA	1.89	NA	NA	NA	0.79	NA	hr	NA
-Renders2007	TAC3_3	9.0	TAC	cmax	fujimycin	plasma	LC MS/MS	NA	NA	15.3	NA	NA	NA	4.1	NA	ng/ml	NA
-Renders2007	TAC3_3	9.0	TAC	clearance	fujimycin	plasma	LC MS/MS	NA	NA	19.5	NA	NA	NA	5.5	NA	ml/h	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	auc_end	fujimycin	plasma	LC MS/MS	12.0	hr	133.3	NA	NA	NA	42.2	NA	hr*ng/ml	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	thalf	fujimycin	plasma	LC MS/MS	NA	NA	9.1	NA	NA	NA	1.8	NA	hr	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	tmax	fujimycin	plasma	LC MS/MS	NA	NA	1.4	NA	NA	NA	0.49	NA	hr	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	cmax	fujimycin	plasma	LC MS/MS	NA	NA	22.4	NA	NA	NA	8.3	NA	ng/ml	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	clearance	fujimycin	plasma	LC MS/MS	NA	NA	60.5	NA	NA	NA	28.1	NA	ml/h	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Renders2007	TAC1_1_1_3	NA	7	TAC	auc_end	sample mean	NA	fujimycin	blood	LC/MS	auc_end_fujimycin_blood_TAC_TAC1_1_1_3	12.0	hr	NA	133.3	NA	42.2	15.95010076098939	0.31657914478619653	NA	NA	NA	NA	NA	hr*ng/ml	NA
+Renders2007	TAC1_1_1_3	NA	7	TAC	auc_per_dose	sample mean	NA	fujimycin	blood	LC/MS	auc_per_dose_fujimycin_blood_TAC_TAC1_1_1_3	12.0	hr	NA	23.4	NA	10.7	4.044219861198731	0.45726495726495725	NA	NA	NA	NA	NA	hr*ng/ml/mg	Dose adjusted AUC0-12; the table header prints the unit h*ng/ml without per mg.
+Renders2007	TAC1_1_1_3	NA	7	TAC	cmax	sample mean	NA	fujimycin	blood	LC/MS	cmax_fujimycin_blood_TAC_TAC1_1_1_3	NA	NA	NA	22.4	NA	8.3	3.137105125976586	0.37053571428571436	NA	NA	NA	NA	NA	ng/ml	NA
+Renders2007	TAC1_1_1_3	NA	7	TAC	oral clearance	sample mean	NA	fujimycin	blood	LC/MS	oral_clearance_fujimycin_blood_TAC_TAC1_1_1_3	NA	NA	NA	60.5	NA	28.1	10.620801691559285	0.4644628099173554	NA	NA	NA	NA	NA	l/hr	Printed unit ml/h; curated as l/h: clearance equals about 1/(dose-adjusted AUC) in l/h, and ml/h would be a 1000-fold too low oral clearance.
+Renders2007	TAC1_1_1_3	NA	7	TAC	thalf	sample mean	NA	fujimycin	blood	LC/MS	thalf_fujimycin_blood_TAC_TAC1_1_1_3	NA	NA	NA	9.1	NA	1.8	0.680336051416609	0.19780219780219782	NA	NA	NA	NA	NA	hr	NA
+Renders2007	TAC1_1_1_3	NA	7	TAC	tmax	sample mean	NA	fujimycin	blood	LC/MS	tmax_fujimycin_blood_TAC_TAC1_1_1_3	NA	NA	NA	1.4	NA	0.49	0.18520259177452134	0.35000000000000003	NA	NA	NA	NA	NA	hr	NA
+Renders2007	TAC3_3	NA	9	TAC	auc_end	sample mean	NA	fujimycin	blood	LC/MS	auc_end_fujimycin_blood_TAC_TAC3_3	12.0	hr	NA	106.8	NA	17.5	5.833333333333333	0.16385767790262173	NA	NA	NA	NA	NA	hr*ng/ml	NA
+Renders2007	TAC3_3	NA	9	TAC	auc_per_dose	sample mean	NA	fujimycin	blood	LC/MS	auc_per_dose_fujimycin_blood_TAC_TAC3_3	12.0	hr	NA	58.3	NA	18.7	6.233333333333333	0.32075471698113206	NA	NA	NA	NA	NA	hr*ng/ml/mg	Dose adjusted AUC0-12; the table header prints the unit h*ng/ml without per mg.
+Renders2007	TAC3_3	NA	9	TAC	cmax	sample mean	NA	fujimycin	blood	LC/MS	cmax_fujimycin_blood_TAC_TAC3_3	NA	NA	NA	15.3	NA	4.1	1.3666666666666665	0.2679738562091503	NA	NA	NA	NA	NA	ng/ml	NA
+Renders2007	TAC3_3	NA	9	TAC	oral clearance	sample mean	NA	fujimycin	blood	LC/MS	oral_clearance_fujimycin_blood_TAC_TAC3_3	NA	NA	NA	19.5	NA	5.5	1.8333333333333333	0.28205128205128205	NA	NA	NA	NA	NA	l/hr	Printed unit ml/h; curated as l/h: clearance equals about 1/(dose-adjusted AUC) in l/h, and ml/h would be a 1000-fold too low oral clearance.
+Renders2007	TAC3_3	NA	9	TAC	thalf	sample mean	NA	fujimycin	blood	LC/MS	thalf_fujimycin_blood_TAC_TAC3_3	NA	NA	NA	12.3	NA	2.9	0.9666666666666667	0.23577235772357721	NA	NA	NA	NA	NA	hr	NA
+Renders2007	TAC3_3	NA	9	TAC	tmax	sample mean	NA	fujimycin	blood	LC/MS	tmax_fujimycin_blood_TAC_TAC3_3	NA	NA	NA	1.89	NA	0.79	0.26333333333333336	0.417989417989418	NA	NA	NA	NA	NA	hr	NA

@@ -36,9 +36,17 @@ class Zha2022(RapamycinSimulationExperiment):
     249 h (Table 1). All drugs were taken "under non-fasting conditions"
     (Supplement S1) without a reported meal, i.e., the fed state is not
     reported. The formulation of sirolimus is not reported.
+
+    1 of the 12 subjects of the sirolimus arm was a woman, so the study
+    runs on the male build of the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["RAP2", "RAP05_3D"]
+    #: the labels of the arms in the data
+    dataset_ids: ClassVar[dict[str, str]] = {
+        "RAP2": "rapamycin_RAP2",
+        "RAP05_3D": "rapamycin_RAP05_RTV",
+    }
     colors: ClassVar[dict[str, str]] = {
         "RAP2": "black",
         "RAP05_3D": "#e3256b",
@@ -51,19 +59,11 @@ class Zha2022(RapamycinSimulationExperiment):
         "RAP2": 2,
         "RAP05_3D": 0.5,
     }
-    #: the residual activity of CYP3A4 and CYP3A5 in the gut wall and the liver
-    #: under ritonavir. Ritonavir (100 mg once daily, at steady state from 14
-    #: days before to 19 days after the dose of sirolimus) is a strong
-    #: mechanism-based inactivator of CYP3A4 and CYP3A5 in the gut and the liver,
-    #: which inhibits CYP3A by more than 90 % (oral midazolam AUC ratios of 20 to
-    #: 30 with 100 mg ritonavir), a residual activity of 5 %. Its effect in the
-    #: study, a dose-normalized AUCinf ratio of 38 with a half-life of 96 -> 249 h,
-    #: is on the first pass and on the elimination, so the inhibition acts in the
-    #: gut and the liver. P-glycoprotein is not changed. The value is not fitted.
-    f_cyp3a_ritonavir: ClassVar[float] = 0.05
-    f_cyp3a: ClassVar[dict[str, float]] = {
-        "RAP2": 1.0,
-        "RAP05_3D": f_cyp3a_ritonavir,
+    #: the perpetrator of an arm (`INTERACTIONS`): the ritonavir of the 3D
+    #: regimen
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        "RAP2": None,
+        "RAP05_3D": "ritonavir",
     }
 
     @override
@@ -74,8 +74,8 @@ class Zha2022(RapamycinSimulationExperiment):
             for label, df_label in df.groupby("label"):
                 label = str(label)
                 dset = DataSet.from_df(df_label, self.ureg)
-                dset.unit_conversion("mean", 1 / self.Mr.rap)
-                dsets[self.to_sid(label)] = dset
+                dset.unit_conversion("mean", 1 / self.Mr["rap"])
+                dsets[label] = dset
 
         return dsets
 
@@ -83,29 +83,25 @@ class Zha2022(RapamycinSimulationExperiment):
     def simulations(self) -> dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
+            perpetrator = self.perpetrators[intervention]
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f"rap_{intervention}"] = Simulation(
                 time_unit="hr",
                 end=500,
                 preinit_changes={
-                    **self.default_changes(),
+                    # the CYP3A5 genotype is not reported, the reference
+                    # *3/*3 of the model
+                    **changes,
                     # physiological changes (sirolimus arm, Table S1)
                     "BW": Q(77.2, "kg"),
                     "HEIGHT": Q(174, "cm"),
                     "PODOSE_rap": Q(self.doses[intervention], "mg"),
                     # fed state not reported (non-fasting without a meal)
-                    "GU__fed": Q(self.fasting_map["not reported"], "dimensionless"),
-                    # CYP3A4 and CYP3A5 activity (inhibition by ritonavir), the
-                    # CYP3A5 genotype is not reported (reference *3/*3)
-                    **{
-                        f"{organ}__f_{enzyme}": Q(
-                            activity * self.f_cyp3a[intervention], "dimensionless"
-                        )
-                        for organ in ["GU", "LI"]
-                        for enzyme, activity in [
-                            ("cyp3a4", self.cyp3a4_activity["*1/*1"]),
-                            ("cyp3a5", self.cyp3a5_activity["*3/*3"]),
-                        ]
-                    },
+                    "FED": Q(self.fasting_map["not reported"], "dimensionless"),
                 },
             )
 
@@ -121,7 +117,7 @@ class Zha2022(RapamycinSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=f"rapamycin_{intervention}",
+                    dataset=self.dataset_ids[intervention],
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
@@ -131,7 +127,7 @@ class Zha2022(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -162,13 +158,13 @@ class Zha2022(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
             # data
             plots[0].add_data(
-                dataset=f"rapamycin_{intervention}",
+                dataset=self.dataset_ids[intervention],
                 xid="time",
                 yid="mean",
                 yid_sd="mean_sd",

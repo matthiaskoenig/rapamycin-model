@@ -35,6 +35,9 @@ class Zimmerman1997(RapamycinSimulationExperiment):
     about 1 h after a light low-fat liquid breakfast, the evening dose 2 to 3 h
     after the evening meal; cyclosporine was taken 3 h after sirolimus. The
     troughs were sampled before the evening dose of the days 2, 4, 6, 9 and 13.
+
+    9 of the 30 patients of the sirolimus group were women, so the study
+    runs on the male build of the model (D18).
     """
 
     interventions: ClassVar[list[str]] = [
@@ -44,6 +47,14 @@ class Zimmerman1997(RapamycinSimulationExperiment):
         "RAP3_5",
         "RAP6_5",
     ]
+    #: the labels of the dose groups in the data
+    dataset_ids: ClassVar[dict[str, str]] = {
+        "RAP05": "blood_D0_5",
+        "RAP1_5": "blood_D1_5",
+        "RAP2_5": "blood_D2_5A",
+        "RAP3_5": "blood_D3_5",
+        "RAP6_5": "blood_D6_5",
+    }
     colors: ClassVar[dict[str, str]] = {
         "RAP05": "black",
         "RAP1_5": "#FFE299",
@@ -60,17 +71,11 @@ class Zimmerman1997(RapamycinSimulationExperiment):
     }
     bsa = 1.89  # [m^2]
 
-    #: the residual activity of CYP3A4, CYP3A5 and P-glycoprotein of the gut wall
-    #: under cyclosporine. Cyclosporine inhibits the intestinal CYP3A and the
-    #: P-glycoprotein efflux, i.e., the first pass of sirolimus, but not its
-    #: elimination: the half-life is unchanged with cyclosporine (Zimmerman2003,
-    #: t1/2 ratio 0.97 and 1.10). Here cyclosporine was taken at steady state 3 h
-    #: after sirolimus, not with it: the inhibition of the first pass is
-    #: incomplete, as with cyclosporine 4 h before sirolimus in Zimmerman2003
-    #: (AUC ratio 1.80 vs 3.30 when taken together, half of the effect on a log
-    #: scale), a residual activity of 30 %. The liver is not inhibited. The value
-    #: is not fitted.
-    f_gut_cyclosporine: ClassVar[float] = 0.3
+    #: the perpetrator of every arm (`INTERACTIONS`): cyclosporine was taken
+    #: at steady state 3 h after sirolimus, not with it, so the inhibition of
+    #: the first pass is incomplete, as with cyclosporine 4 h before
+    #: sirolimus in Zimmerman2003
+    perpetrator: ClassVar[str] = "cyclosporine_apart"
 
     def dose_label(self, intervention: str) -> str:
         """Get the label of a dose, per body surface area and absolute."""
@@ -87,10 +92,10 @@ class Zimmerman1997(RapamycinSimulationExperiment):
                 dset = DataSet.from_df(df_label, self.ureg)
 
                 # unit conversion
-                if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                if label.startswith("blood_"):
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
-                dsets[self.to_sid(label)] = dset
+                dsets[label] = dset
 
         return dsets
 
@@ -108,22 +113,12 @@ class Zimmerman1997(RapamycinSimulationExperiment):
                 end=12 * 26 + 200,
                 # every 3 min
                 preinit_changes={
-                    **self.default_changes(),
+                    # the genotypes are not reported, the reference *3/*3
+                    **self.interaction_changes(self.perpetrator),
                     # physiological changes
                     "BW": Q(83.2, "kg"),
                     # light breakfast (morning) and evening meal (evening dose)
-                    "GU__fed": Q(self.fasting_map["light breakfast"], "dimensionless"),
-                    # gut CYP3A4, CYP3A5 (genotype not reported, reference *3/*3)
-                    # and P-glycoprotein (inhibition by cyclosporine)
-                    "GU__f_cyp3a4": Q(
-                        self.cyp3a4_activity["*1/*1"] * self.f_gut_cyclosporine,
-                        "dimensionless",
-                    ),
-                    "GU__f_cyp3a5": Q(
-                        self.cyp3a5_activity["*3/*3"] * self.f_gut_cyclosporine,
-                        "dimensionless",
-                    ),
-                    "GU__f_pg": Q(self.f_gut_cyclosporine, "dimensionless"),
+                    "FED": Q(self.fasting_map["light breakfast"], "dimensionless"),
                 },
                 changes=[
                     # dose
@@ -146,7 +141,7 @@ class Zimmerman1997(RapamycinSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=f"rapamycin_{intervention}",
+                    dataset=self.dataset_ids[intervention],
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
@@ -156,7 +151,7 @@ class Zimmerman1997(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -188,13 +183,13 @@ class Zimmerman1997(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.dose_label(intervention),
                 color=self.colors[intervention],
             )
             # data
             plots[0].add_data(
-                dataset=f"rapamycin_{intervention}",
+                dataset=self.dataset_ids[intervention],
                 xid="time",
                 yid="mean",
                 yid_sd="mean_sd",

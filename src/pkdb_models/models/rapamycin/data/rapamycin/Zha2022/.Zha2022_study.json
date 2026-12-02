@@ -1,0 +1,22 @@
+{
+  "study": "Zha2022",
+  "collected": "2025-08-14",
+  "dating": "git",
+  "dating_commit": "945deeb57454fce93fe98a9d8fde57e24128598d",
+  "updated": "2026-10-25",
+  "released": "2025-08-28",
+  "pkdb_id": "PKDB01070",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Zha2022_Fig2.tsv": "5d2ea0ed0b49f1a544279063edd3fa18a44ef4f21ccc63cd0315a0b81bb94be5",
+    ".Zha2022_Fig3.tsv": "736c01a1517882ddc57faaf517a5e59e248b1a36fed98af2e0063f480ede0773",
+    ".Zha2022_Tab1.tsv": "b0e47c185342bd9ba55ecfaa42e052acdc4902720bb84af0ef4a8e4795c17b79",
+    ".Zha2022_Tab2.tsv": "154769a0586d4d86c2c385e54b21ba61cfa986d9918272276045f5ad11f2945f",
+    ".Zha2022_TabGroups.tsv": "fe949232cf4c8f6d46dbbf5657a75b9007b72a5afff80c0ebbe3c96eeb73b659",
+    ".Zha2022_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Zha2022_TabInterventions.tsv": "e6962054f33c7621476da7548d34c90f83a9fe424ee3462ab71396a00ff6de01"
+  },
+  "versions": {}
+}

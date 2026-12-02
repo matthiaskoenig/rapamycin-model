@@ -1,0 +1,23 @@
+{
+  "study": "Wang2014",
+  "collected": "2025-09-08",
+  "dating": "git",
+  "dating_commit": "e05cca2f153df5b6f07c8b093f3e47a510581d4c",
+  "updated": "2026-10-25",
+  "released": "2026-04-30",
+  "pkdb_id": "PKDB01175",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Wang2014_Fig1.tsv": "5b83d7fe04574e62f56e841320c5210c6a17d68c99b456fac7a3b9131efcdf2d",
+    ".Wang2014_Fig2.tsv": "c0c62fb6e45778a687cfdcf68172b8e7d9cd98aefa256b5543dcabfaa5ff33fb",
+    ".Wang2014_Fig3.tsv": "2106e1d30453e837c14b91ad9381fb3c78c94c6037374fb38e0a6b14da76a2e2",
+    ".Wang2014_Tab1.tsv": "55dc2dc3cfb1bfaa9b2be894cd1f5976fcbc9183105927c36fe7a06793f7386d",
+    ".Wang2014_TabGroups.tsv": "274076ddb17e91f990ca059b77b3ec04a396bbbfeaab473ebd5ccc124b0fa70e",
+    ".Wang2014_TabIndividuals.tsv": "c517e9b1daedcdd3b8815330315aeca190e48f84c7e61d71cb85903f14877906",
+    ".Wang2014_TabInterventions.tsv": "1695d554707b5b80d79e1b9a7f3f3c9f2d26e3183fef5681d4b9b0bc87a7326b",
+    ".Wang2014_Text.tsv": "3bf5ffb1ae57634bec4a2a21cf78f00b3b848f59ca2cbf09be21604c88c19062"
+  },
+  "versions": {}
+}

@@ -1,21 +1,21 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	sd	se	unit	comments
-Zimmerman2008	CONTROL	9.0	RAP15	cmax	rapamycin	blood	LC MS/MS	NA	NA	72.3	NA	NA	16.6	NA	ng/ml	NA
-Zimmerman2008	CONTROL	9.0	RAP15	tmax	rapamycin	blood	LC MS/MS	NA	NA	0.78	NA	NA	0.16	NA	hr	NA
-Zimmerman2008	CONTROL	9.0	RAP15	thalf	rapamycin	blood	LC MS/MS	NA	NA	80.0	NA	NA	5.4	NA	hr	NA
-Zimmerman2008	CONTROL	9.0	RAP15	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	838.0	NA	NA	277.0	NA	ng*hr/ml	NA
-Zimmerman2008	CONTROL	9.0	RAP15	vd_ss	rapamycin	blood	LC MS/MS	NA	NA	34.5	NA	NA	7.2	NA	l/kg	Vss/F
-Zimmerman2008	CONTROL	9.0	RAP15	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	300.0	NA	NA	66.0	NA	ml/hr/kg	cl/f
-Zimmerman2008	CONTROL	9.0	RAP15	mrt	rapamycin	blood	LC MS/MS	NA	NA	77.5	NA	NA	6.4	NA	hr	NA
-Zimmerman2008	CONTROL	9.0	RAP15	cmax	rapamycin	plasma	LC MS/MS	NA	NA	1.15	NA	NA	0.56	NA	ng/ml	NA
-Zimmerman2008	CONTROL	9.0	RAP15	tmax	rapamycin	plasma	LC MS/MS	NA	NA	0.89	NA	NA	0.16	NA	hr	NA
-Zimmerman2008	CONTROL	9.0	RAP15	bp_ratio	rapamycin	plasma	LC MS/MS	NA	NA	84.5	NA	NA	5.4	NA	dimensionless	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	cmax	rapamycin	blood	LC MS/MS	NA	NA	56.2	NA	NA	23.1	NA	ng/ml	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	tmax	rapamycin	blood	LC MS/MS	NA	NA	0.82	NA	NA	0.17	NA	hr	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	thalf	rapamycin	blood	LC MS/MS	NA	NA	214.0	NA	NA	69.0	NA	hr	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	2597.0	NA	NA	1092.0	NA	ng*hr/ml	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	vd_ss	rapamycin	blood	LC MS/MS	NA	NA	29.1	NA	NA	12.9	NA	l/kg	Vss/F
-Zimmerman2008	GRADE_C	9.0	RAP15	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	98.1	NA	NA	43.8	NA	ml/hr/kg	cl/f
-Zimmerman2008	GRADE_C	9.0	RAP15	mrt	rapamycin	blood	LC MS/MS	NA	NA	280.0	NA	NA	99.0	NA	hr	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	cmax	rapamycin	plasma	LC MS/MS	NA	NA	1.14	NA	NA	0.89	NA	ng/ml	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	tmax	rapamycin	plasma	LC MS/MS	NA	NA	0.85	NA	NA	0.17	NA	hr	NA
-Zimmerman2008	GRADE_C	9.0	RAP15	bp_ratio	rapamycin	plasma	LC MS/MS	NA	NA	65.5	NA	NA	21.0	NA	dimensionless	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2008	CONTROL	NA	9	RAP15	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	838.0	NA	277.0	92.33333333333333	0.3305489260143198	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	84.5	NA	5.4	1.8	0.06390532544378699	NA	NA	NA	NA	NA	dimensionless	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	72.3	NA	16.6	5.533333333333334	0.22959889349930845	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	cmax	sample mean	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP15_CONTROL	NA	NA	NA	1.15	NA	0.56	0.18666666666666668	0.4869565217391305	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	mrt	sample mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	77.5	NA	6.4	2.1333333333333333	0.08258064516129032	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_CONTROL_Tab2	NA	NA	NA	300.0	NA	66.0	22.0	0.22	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	80.0	NA	5.4	1.8	0.0675	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	0.78	NA	0.16	0.05333333333333334	0.20512820512820512	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	tmax	sample mean	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP15_CONTROL	NA	NA	NA	0.89	NA	0.16	0.05333333333333334	0.1797752808988764	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	vd_ss	sample mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP15_CONTROL	NA	NA	NA	34.5	NA	7.2	2.4	0.20869565217391306	NA	NA	NA	NA	NA	l/kg	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP15_GRADE_C_Tab2	NA	NA	NA	2597.0	NA	1092.0	364.0	0.42048517520215634	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP15_GRADE_C_Tab2	NA	NA	NA	65.5	NA	21.0	7.0	0.32061068702290074	NA	NA	NA	NA	NA	dimensionless	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP15_GRADE_C	NA	NA	NA	56.2	NA	23.1	7.7	0.4110320284697509	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	cmax	sample mean	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP15_GRADE_C	NA	NA	NA	1.14	NA	0.89	0.2966666666666667	0.780701754385965	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	mrt	sample mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP15_GRADE_C_Tab2	NA	NA	NA	280.0	NA	99.0	33.0	0.3535714285714286	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_Tab2	NA	NA	NA	98.1	NA	43.8	14.6	0.44648318042813456	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP15_GRADE_C_Tab2	NA	NA	NA	214.0	NA	69.0	23.0	0.32242990654205606	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP15_GRADE_C	NA	NA	NA	0.82	NA	0.17	0.05666666666666667	0.20731707317073172	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	tmax	sample mean	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP15_GRADE_C	NA	NA	NA	0.85	NA	0.17	0.05666666666666667	0.2	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	vd_ss	sample mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP15_GRADE_C	NA	NA	NA	29.1	NA	12.9	4.3	0.44329896907216493	NA	NA	NA	NA	NA	l/kg	NA

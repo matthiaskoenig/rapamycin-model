@@ -1,0 +1,1640 @@
+{
+ "contract": "figurereadouts/1",
+ "model": "rapamycin_body",
+ "keys": {
+  "lu": {
+   "label": "lung",
+   "readouts": [
+    {
+     "id": "[LU__Cpl_rap]",
+     "label": "rapamycin, lung plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LU__Cti_rap]",
+     "label": "rapamycin, lung tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LU__Cu_ti_rap",
+     "label": "rapamycin, lung tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LU__Cpl_rap_m]",
+     "label": "rapamycin metabolites, lung plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "lu/sub:rap": {
+   "label": "rapamycin, lung",
+   "readouts": [
+    {
+     "id": "[LU__Cpl_rap]",
+     "label": "rapamycin, lung plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LU__Cti_rap]",
+     "label": "rapamycin, lung tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LU__Cu_ti_rap",
+     "label": "rapamycin, lung tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "lu/sub:rap_m": {
+   "label": "rapamycin metabolites, lung",
+   "readouts": [
+    {
+     "id": "[LU__Cpl_rap_m]",
+     "label": "rapamycin metabolites, lung plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "he": {
+   "label": "heart",
+   "readouts": [
+    {
+     "id": "[HE__Cpl_rap]",
+     "label": "rapamycin, heart plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[HE__Cti_rap]",
+     "label": "rapamycin, heart tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "HE__Cu_ti_rap",
+     "label": "rapamycin, heart tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[HE__Cpl_rap_m]",
+     "label": "rapamycin metabolites, heart plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "he/sub:rap": {
+   "label": "rapamycin, heart",
+   "readouts": [
+    {
+     "id": "[HE__Cpl_rap]",
+     "label": "rapamycin, heart plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[HE__Cti_rap]",
+     "label": "rapamycin, heart tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "HE__Cu_ti_rap",
+     "label": "rapamycin, heart tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "he/sub:rap_m": {
+   "label": "rapamycin metabolites, heart",
+   "readouts": [
+    {
+     "id": "[HE__Cpl_rap_m]",
+     "label": "rapamycin metabolites, heart plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "he/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "heart",
+   "readouts": []
+  },
+  "br": {
+   "label": "brain",
+   "readouts": [
+    {
+     "id": "[BR__Cpl_rap]",
+     "label": "rapamycin, brain plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BR__Cti_rap]",
+     "label": "rapamycin, brain tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BR__Cu_ti_rap",
+     "label": "rapamycin, brain tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BR__Cpl_rap_m]",
+     "label": "rapamycin metabolites, brain plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "br/sub:rap": {
+   "label": "rapamycin, brain",
+   "readouts": [
+    {
+     "id": "[BR__Cpl_rap]",
+     "label": "rapamycin, brain plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BR__Cti_rap]",
+     "label": "rapamycin, brain tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BR__Cu_ti_rap",
+     "label": "rapamycin, brain tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "br/sub:rap_m": {
+   "label": "rapamycin metabolites, brain",
+   "readouts": [
+    {
+     "id": "[BR__Cpl_rap_m]",
+     "label": "rapamycin metabolites, brain plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "br/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "brain",
+   "readouts": []
+  },
+  "li": {
+   "label": "liver",
+   "readouts": [
+    {
+     "id": "[LI__Cpl_rap]",
+     "label": "rapamycin, liver plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cti_rap]",
+     "label": "rapamycin, liver tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_ti_rap",
+     "label": "rapamycin, liver tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cpl_rap_m]",
+     "label": "rapamycin metabolites, liver plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cis_rap_m]",
+     "label": "rapamycin metabolites, liver interstitium",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cic_rap_m]",
+     "label": "rapamycin metabolites, liver cells",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_is_rap_m",
+     "label": "rapamycin metabolites, liver interstitium unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_ic_rap_m",
+     "label": "rapamycin metabolites, liver cells unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "li/sub:rap": {
+   "label": "rapamycin, liver",
+   "readouts": [
+    {
+     "id": "[LI__Cpl_rap]",
+     "label": "rapamycin, liver plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cti_rap]",
+     "label": "rapamycin, liver tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_ti_rap",
+     "label": "rapamycin, liver tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "li/sub:rap_m": {
+   "label": "rapamycin metabolites, liver",
+   "readouts": [
+    {
+     "id": "[LI__Cpl_rap_m]",
+     "label": "rapamycin metabolites, liver plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cis_rap_m]",
+     "label": "rapamycin metabolites, liver interstitium",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cic_rap_m]",
+     "label": "rapamycin metabolites, liver cells",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_is_rap_m",
+     "label": "rapamycin metabolites, liver interstitium unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_ic_rap_m",
+     "label": "rapamycin metabolites, liver cells unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "li/txt:MET: RAP2RX: rap -> rap_m by CYP3A4 (first order)": {
+   "label": "RAP2RX, liver",
+   "readouts": [
+    {
+     "id": "LI__RAP2RX",
+     "label": "RAP2RX, liver flux",
+     "unit": "mmole/min",
+     "kind": "flux"
+    }
+   ]
+  },
+  "li/txt:MET: RAP2RX5: rap -> rap_m by CYP3A5 (first order)": {
+   "label": "RAP2RX5, liver",
+   "readouts": [
+    {
+     "id": "LI__RAP2RX5",
+     "label": "RAP2RX5, liver flux",
+     "unit": "mmole/min",
+     "kind": "flux"
+    }
+   ]
+  },
+  "li/txt:TRA: RXBEX: rap_m cell -> bile (first order)": {
+   "label": "RXBEX, liver",
+   "readouts": [
+    {
+     "id": "LI__RXBEX",
+     "label": "RXBEX, liver flux",
+     "unit": "mmole/min",
+     "kind": "flux"
+    }
+   ]
+  },
+  "ki": {
+   "label": "kidney",
+   "readouts": [
+    {
+     "id": "[KI__Cpl_rap]",
+     "label": "rapamycin, kidney plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[KI__Cti_rap]",
+     "label": "rapamycin, kidney tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "KI__Cu_ti_rap",
+     "label": "rapamycin, kidney tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[KI__Cpl_rap_m]",
+     "label": "rapamycin metabolites, kidney plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ki/sub:rap": {
+   "label": "rapamycin, kidney",
+   "readouts": [
+    {
+     "id": "[KI__Cpl_rap]",
+     "label": "rapamycin, kidney plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[KI__Cti_rap]",
+     "label": "rapamycin, kidney tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "KI__Cu_ti_rap",
+     "label": "rapamycin, kidney tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ki/sub:rap_m": {
+   "label": "rapamycin metabolites, kidney",
+   "readouts": [
+    {
+     "id": "[KI__Cpl_rap_m]",
+     "label": "rapamycin metabolites, kidney plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ki/txt:URI: filtered into the urine: rap_m (reabsorbed)": {
+   "label": "kidney",
+   "readouts": []
+  },
+  "st": {
+   "label": "stomach",
+   "readouts": [
+    {
+     "id": "[ST__Cpl_rap]",
+     "label": "rapamycin, stomach plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[ST__Cti_rap]",
+     "label": "rapamycin, stomach tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "ST__Cu_ti_rap",
+     "label": "rapamycin, stomach tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[ST__Cpl_rap_m]",
+     "label": "rapamycin metabolites, stomach plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "st/sub:rap": {
+   "label": "rapamycin, stomach",
+   "readouts": [
+    {
+     "id": "[ST__Cpl_rap]",
+     "label": "rapamycin, stomach plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[ST__Cti_rap]",
+     "label": "rapamycin, stomach tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "ST__Cu_ti_rap",
+     "label": "rapamycin, stomach tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "st/sub:rap_m": {
+   "label": "rapamycin metabolites, stomach",
+   "readouts": [
+    {
+     "id": "[ST__Cpl_rap_m]",
+     "label": "rapamycin metabolites, stomach plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "si": {
+   "label": "small intestine",
+   "readouts": [
+    {
+     "id": "[GU__Cpl_rap]",
+     "label": "rapamycin, small intestine plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GU__Cpl_rap_m]",
+     "label": "rapamycin metabolites, small intestine plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "si/sub:rap": {
+   "label": "rapamycin, small intestine",
+   "readouts": [
+    {
+     "id": "[GU__Cpl_rap]",
+     "label": "rapamycin, small intestine plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "si/sub:rap_m": {
+   "label": "rapamycin metabolites, small intestine",
+   "readouts": [
+    {
+     "id": "[GU__Cpl_rap_m]",
+     "label": "rapamycin metabolites, small intestine plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "si/txt:MET: RAP2RXGU: rap -> rap_m by CYP3A4 (first order)": {
+   "label": "RAP2RXGU, small intestine",
+   "readouts": []
+  },
+  "si/txt:MET: RAP2RX5GU: rap -> rap_m by CYP3A5 (first order)": {
+   "label": "RAP2RX5GU, small intestine",
+   "readouts": []
+  },
+  "si/txt:TRA: RAPPG: rap cell -> lumen by ABCB1 (first order)": {
+   "label": "RAPPG, small intestine",
+   "readouts": []
+  },
+  "si/txt:TRA: RXEFF: rap_m cell -> lumen (first order)": {
+   "label": "RXEFF, small intestine",
+   "readouts": []
+  },
+  "la": {
+   "label": "large intestine",
+   "readouts": []
+  },
+  "la/sub:rap": {
+   "label": "rapamycin, large intestine",
+   "readouts": []
+  },
+  "la/sub:rap_m": {
+   "label": "rapamycin metabolites, large intestine",
+   "readouts": []
+  },
+  "sp": {
+   "label": "spleen",
+   "readouts": [
+    {
+     "id": "[SP__Cpl_rap]",
+     "label": "rapamycin, spleen plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SP__Cti_rap]",
+     "label": "rapamycin, spleen tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SP__Cu_ti_rap",
+     "label": "rapamycin, spleen tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SP__Cpl_rap_m]",
+     "label": "rapamycin metabolites, spleen plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sp/sub:rap": {
+   "label": "rapamycin, spleen",
+   "readouts": [
+    {
+     "id": "[SP__Cpl_rap]",
+     "label": "rapamycin, spleen plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SP__Cti_rap]",
+     "label": "rapamycin, spleen tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SP__Cu_ti_rap",
+     "label": "rapamycin, spleen tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sp/sub:rap_m": {
+   "label": "rapamycin metabolites, spleen",
+   "readouts": [
+    {
+     "id": "[SP__Cpl_rap_m]",
+     "label": "rapamycin metabolites, spleen plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "pa": {
+   "label": "pancreas",
+   "readouts": [
+    {
+     "id": "[PA__Cpl_rap]",
+     "label": "rapamycin, pancreas plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[PA__Cti_rap]",
+     "label": "rapamycin, pancreas tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "PA__Cu_ti_rap",
+     "label": "rapamycin, pancreas tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[PA__Cpl_rap_m]",
+     "label": "rapamycin metabolites, pancreas plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "pa/sub:rap": {
+   "label": "rapamycin, pancreas",
+   "readouts": [
+    {
+     "id": "[PA__Cpl_rap]",
+     "label": "rapamycin, pancreas plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[PA__Cti_rap]",
+     "label": "rapamycin, pancreas tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "PA__Cu_ti_rap",
+     "label": "rapamycin, pancreas tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "pa/sub:rap_m": {
+   "label": "rapamycin metabolites, pancreas",
+   "readouts": [
+    {
+     "id": "[PA__Cpl_rap_m]",
+     "label": "rapamycin metabolites, pancreas plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "mu": {
+   "label": "muscle",
+   "readouts": [
+    {
+     "id": "[MU__Cpl_rap]",
+     "label": "rapamycin, muscle plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[MU__Cti_rap]",
+     "label": "rapamycin, muscle tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "MU__Cu_ti_rap",
+     "label": "rapamycin, muscle tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[MU__Cpl_rap_m]",
+     "label": "rapamycin metabolites, muscle plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "mu/sub:rap": {
+   "label": "rapamycin, muscle",
+   "readouts": [
+    {
+     "id": "[MU__Cpl_rap]",
+     "label": "rapamycin, muscle plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[MU__Cti_rap]",
+     "label": "rapamycin, muscle tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "MU__Cu_ti_rap",
+     "label": "rapamycin, muscle tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "mu/sub:rap_m": {
+   "label": "rapamycin metabolites, muscle",
+   "readouts": [
+    {
+     "id": "[MU__Cpl_rap_m]",
+     "label": "rapamycin metabolites, muscle plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "mu/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "muscle",
+   "readouts": []
+  },
+  "sk": {
+   "label": "skin",
+   "readouts": [
+    {
+     "id": "[SK__Cpl_rap]",
+     "label": "rapamycin, skin plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SK__Cti_rap]",
+     "label": "rapamycin, skin tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SK__Cu_ti_rap",
+     "label": "rapamycin, skin tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SK__Cpl_rap_m]",
+     "label": "rapamycin metabolites, skin plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sk/sub:rap": {
+   "label": "rapamycin, skin",
+   "readouts": [
+    {
+     "id": "[SK__Cpl_rap]",
+     "label": "rapamycin, skin plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SK__Cti_rap]",
+     "label": "rapamycin, skin tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SK__Cu_ti_rap",
+     "label": "rapamycin, skin tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sk/sub:rap_m": {
+   "label": "rapamycin metabolites, skin",
+   "readouts": [
+    {
+     "id": "[SK__Cpl_rap_m]",
+     "label": "rapamycin metabolites, skin plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sk/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "skin",
+   "readouts": []
+  },
+  "ad": {
+   "label": "adipose tissue",
+   "readouts": [
+    {
+     "id": "[AD__Cpl_rap]",
+     "label": "rapamycin, adipose tissue plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[AD__Cti_rap]",
+     "label": "rapamycin, adipose tissue tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "AD__Cu_ti_rap",
+     "label": "rapamycin, adipose tissue tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[AD__Cpl_rap_m]",
+     "label": "rapamycin metabolites, adipose tissue plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ad/sub:rap": {
+   "label": "rapamycin, adipose tissue",
+   "readouts": [
+    {
+     "id": "[AD__Cpl_rap]",
+     "label": "rapamycin, adipose tissue plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[AD__Cti_rap]",
+     "label": "rapamycin, adipose tissue tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "AD__Cu_ti_rap",
+     "label": "rapamycin, adipose tissue tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ad/sub:rap_m": {
+   "label": "rapamycin metabolites, adipose tissue",
+   "readouts": [
+    {
+     "id": "[AD__Cpl_rap_m]",
+     "label": "rapamycin metabolites, adipose tissue plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ad/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "adipose tissue",
+   "readouts": []
+  },
+  "bo": {
+   "label": "bone",
+   "readouts": [
+    {
+     "id": "[BO__Cpl_rap]",
+     "label": "rapamycin, bone plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BO__Cti_rap]",
+     "label": "rapamycin, bone tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BO__Cu_ti_rap",
+     "label": "rapamycin, bone tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BO__Cpl_rap_m]",
+     "label": "rapamycin metabolites, bone plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "bo/sub:rap": {
+   "label": "rapamycin, bone",
+   "readouts": [
+    {
+     "id": "[BO__Cpl_rap]",
+     "label": "rapamycin, bone plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BO__Cti_rap]",
+     "label": "rapamycin, bone tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BO__Cu_ti_rap",
+     "label": "rapamycin, bone tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "bo/sub:rap_m": {
+   "label": "rapamycin metabolites, bone",
+   "readouts": [
+    {
+     "id": "[BO__Cpl_rap_m]",
+     "label": "rapamycin metabolites, bone plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "bo/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "bone",
+   "readouts": []
+  },
+  "go": {
+   "label": "gonads",
+   "readouts": [
+    {
+     "id": "[GO__Cpl_rap]",
+     "label": "rapamycin, gonads plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GO__Cti_rap]",
+     "label": "rapamycin, gonads tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "GO__Cu_ti_rap",
+     "label": "rapamycin, gonads tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GO__Cpl_rap_m]",
+     "label": "rapamycin metabolites, gonads plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "go/sub:rap": {
+   "label": "rapamycin, gonads",
+   "readouts": [
+    {
+     "id": "[GO__Cpl_rap]",
+     "label": "rapamycin, gonads plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GO__Cti_rap]",
+     "label": "rapamycin, gonads tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "GO__Cu_ti_rap",
+     "label": "rapamycin, gonads tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "go/sub:rap_m": {
+   "label": "rapamycin metabolites, gonads",
+   "readouts": [
+    {
+     "id": "[GO__Cpl_rap_m]",
+     "label": "rapamycin metabolites, gonads plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "go/txt:SLW: slow pool of rap: tissue <-> pool": {
+   "label": "gonads",
+   "readouts": []
+  },
+  "blood": {
+   "label": "blood sample",
+   "readouts": [
+    {
+     "id": "Carm_rap",
+     "label": "rapamycin, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap",
+     "label": "rapamycin, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap",
+     "label": "rapamycin, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_rap_m",
+     "label": "rapamycin metabolites, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap_m",
+     "label": "rapamycin metabolites, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap_m",
+     "label": "rapamycin metabolites, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "blood/sub:rap": {
+   "label": "rapamycin, blood sample",
+   "readouts": [
+    {
+     "id": "Carm_rap",
+     "label": "rapamycin, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap",
+     "label": "rapamycin, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap",
+     "label": "rapamycin, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "blood/sub:rap_m": {
+   "label": "rapamycin metabolites, blood sample",
+   "readouts": [
+    {
+     "id": "Carm_rap_m",
+     "label": "rapamycin metabolites, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap_m",
+     "label": "rapamycin metabolites, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap_m",
+     "label": "rapamycin metabolites, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "blood/txt:OBS: arm vein: the observer Carm of every substance": {
+   "label": "blood sample",
+   "readouts": [
+    {
+     "id": "Carm_rap",
+     "label": "rapamycin, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap",
+     "label": "rapamycin, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap",
+     "label": "rapamycin, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_rap_m",
+     "label": "rapamycin metabolites, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap_m",
+     "label": "rapamycin metabolites, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap_m",
+     "label": "rapamycin metabolites, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sample": {
+   "label": "blood sample",
+   "readouts": [
+    {
+     "id": "Carm_rap",
+     "label": "rapamycin, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap",
+     "label": "rapamycin, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap",
+     "label": "rapamycin, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_rap_m",
+     "label": "rapamycin metabolites, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap_m",
+     "label": "rapamycin metabolites, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap_m",
+     "label": "rapamycin metabolites, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sub:rap": {
+   "label": "rapamycin",
+   "readouts": [
+    {
+     "id": "Carm_rap",
+     "label": "rapamycin, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap",
+     "label": "rapamycin, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap",
+     "label": "rapamycin, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sub:rap_m": {
+   "label": "rapamycin metabolites",
+   "readouts": [
+    {
+     "id": "Carm_rap_m",
+     "label": "rapamycin metabolites, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_rap_m",
+     "label": "rapamycin metabolites, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_rap_m",
+     "label": "rapamycin metabolites, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "lumen": {
+   "label": "intestinal lumen",
+   "readouts": [
+    {
+     "id": "GU__Clumen_st_rap",
+     "label": "rapamycin, stomach amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_du_rap",
+     "label": "rapamycin, duodenum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej1_rap",
+     "label": "rapamycin, upper jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej2_rap",
+     "label": "rapamycin, lower jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile1_rap",
+     "label": "rapamycin, upper ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile2_rap",
+     "label": "rapamycin, lower ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_cae_rap",
+     "label": "rapamycin, caecum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_asc_rap",
+     "label": "rapamycin, ascending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_tra_rap",
+     "label": "rapamycin, transverse colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_des_rap",
+     "label": "rapamycin, descending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_sig_rap",
+     "label": "rapamycin, sigmoid colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_rec_rap",
+     "label": "rapamycin, rectum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_st_rap_m",
+     "label": "rapamycin metabolites, stomach amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_du_rap_m",
+     "label": "rapamycin metabolites, duodenum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej1_rap_m",
+     "label": "rapamycin metabolites, upper jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej2_rap_m",
+     "label": "rapamycin metabolites, lower jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile1_rap_m",
+     "label": "rapamycin metabolites, upper ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile2_rap_m",
+     "label": "rapamycin metabolites, lower ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_cae_rap_m",
+     "label": "rapamycin metabolites, caecum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_asc_rap_m",
+     "label": "rapamycin metabolites, ascending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_tra_rap_m",
+     "label": "rapamycin metabolites, transverse colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_des_rap_m",
+     "label": "rapamycin metabolites, descending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_sig_rap_m",
+     "label": "rapamycin metabolites, sigmoid colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_rec_rap_m",
+     "label": "rapamycin metabolites, rectum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    }
+   ]
+  },
+  "lumen/sub:rap": {
+   "label": "rapamycin, intestinal lumen",
+   "readouts": [
+    {
+     "id": "GU__Clumen_st_rap",
+     "label": "rapamycin, stomach amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_du_rap",
+     "label": "rapamycin, duodenum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej1_rap",
+     "label": "rapamycin, upper jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej2_rap",
+     "label": "rapamycin, lower jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile1_rap",
+     "label": "rapamycin, upper ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile2_rap",
+     "label": "rapamycin, lower ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_cae_rap",
+     "label": "rapamycin, caecum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_asc_rap",
+     "label": "rapamycin, ascending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_tra_rap",
+     "label": "rapamycin, transverse colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_des_rap",
+     "label": "rapamycin, descending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_sig_rap",
+     "label": "rapamycin, sigmoid colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_rec_rap",
+     "label": "rapamycin, rectum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    }
+   ]
+  },
+  "lumen/sub:rap_m": {
+   "label": "rapamycin metabolites, intestinal lumen",
+   "readouts": [
+    {
+     "id": "GU__Clumen_st_rap_m",
+     "label": "rapamycin metabolites, stomach amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_du_rap_m",
+     "label": "rapamycin metabolites, duodenum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej1_rap_m",
+     "label": "rapamycin metabolites, upper jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_jej2_rap_m",
+     "label": "rapamycin metabolites, lower jejunum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile1_rap_m",
+     "label": "rapamycin metabolites, upper ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_ile2_rap_m",
+     "label": "rapamycin metabolites, lower ileum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_cae_rap_m",
+     "label": "rapamycin metabolites, caecum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_asc_rap_m",
+     "label": "rapamycin metabolites, ascending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_tra_rap_m",
+     "label": "rapamycin metabolites, transverse colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_des_rap_m",
+     "label": "rapamycin metabolites, descending colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_sig_rap_m",
+     "label": "rapamycin metabolites, sigmoid colon amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "GU__Clumen_rec_rap_m",
+     "label": "rapamycin metabolites, rectum amount",
+     "unit": "mmole",
+     "kind": "amount"
+    }
+   ]
+  },
+  "lumen/txt:ORL: tablet rap (first order dissolution, fed factor)": {
+   "label": "intestinal lumen",
+   "readouts": []
+  },
+  "lumen/txt:ABS: into the intestinal wall: rap (fraction absorbed)": {
+   "label": "intestinal lumen",
+   "readouts": []
+  },
+  "lumen/txt:BIL: bile into du: rap_m": {
+   "label": "intestinal lumen",
+   "readouts": []
+  },
+  "lumen/txt:FEC: from the last segment: rap, rap_m": {
+   "label": "intestinal lumen",
+   "readouts": []
+  },
+  "urine": {
+   "label": "urine",
+   "readouts": [
+    {
+     "id": "Aurine_rap_m",
+     "label": "rapamycin metabolites, urine amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "Rurine_rap_m",
+     "label": "rapamycin metabolites, urine rate",
+     "unit": "mmole/min",
+     "kind": "rate"
+    }
+   ]
+  },
+  "urine/sub:rap_m": {
+   "label": "rapamycin metabolites, urine",
+   "readouts": [
+    {
+     "id": "Aurine_rap_m",
+     "label": "rapamycin metabolites, urine amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "Rurine_rap_m",
+     "label": "rapamycin metabolites, urine rate",
+     "unit": "mmole/min",
+     "kind": "rate"
+    }
+   ]
+  },
+  "feces": {
+   "label": "feces",
+   "readouts": [
+    {
+     "id": "Afeces_rap",
+     "label": "rapamycin, feces amount",
+     "unit": "mmole",
+     "kind": "amount"
+    },
+    {
+     "id": "Afeces_rap_m",
+     "label": "rapamycin metabolites, feces amount",
+     "unit": "mmole",
+     "kind": "amount"
+    }
+   ]
+  },
+  "feces/sub:rap": {
+   "label": "rapamycin, feces",
+   "readouts": [
+    {
+     "id": "Afeces_rap",
+     "label": "rapamycin, feces amount",
+     "unit": "mmole",
+     "kind": "amount"
+    }
+   ]
+  },
+  "feces/sub:rap_m": {
+   "label": "rapamycin metabolites, feces",
+   "readouts": [
+    {
+     "id": "Afeces_rap_m",
+     "label": "rapamycin metabolites, feces amount",
+     "unit": "mmole",
+     "kind": "amount"
+    }
+   ]
+  },
+  "iv": {
+   "label": "intravenous dose",
+   "readouts": []
+  },
+  "route:iv": {
+   "label": "intravenous dose",
+   "readouts": []
+  },
+  "iv/txt:IV: rap into the venous blood": {
+   "label": "intravenous dose",
+   "readouts": []
+  },
+  "route:oral": {
+   "label": "oral dose",
+   "readouts": []
+  },
+  "bladder": {
+   "label": "bladder",
+   "readouts": []
+  },
+  "gallbladder": {
+   "label": "gallbladder",
+   "readouts": []
+  },
+  "uterus": {
+   "label": "uterus",
+   "readouts": []
+  }
+ }
+}

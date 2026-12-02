@@ -1,5 +1,13 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Zha2022	RAP2	0	NA	hr	NR	single dose	dosing	NR	rapamycin	2.0	mg	NA
-Zha2022	RAP05_3D	0	NA	hr	NR	single dose	dosing	NR	rapamycin	0.5	mg	3D regimen
-Zha2022	FUJI075	0	NA	hr	NR	single dose	dosing	NR	fujimycin	0.75	mg	NA
-Zha2022	FUJI075_3D	0	NA	hr	NR	single dose	dosing	NR	fujimycin	0.75	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Zha2022	DSV_EVE	-336.0	NA	hr	12.0	56.0	oral	multiple dose	dosing	NR	dasabuvir	250.0	mg	Dasabuvir 250 mg BID as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 28 of the everolimus arm; time relative to the everolimus dose on Day 15. The number of doses assumes two doses on each of the 28 days.
+Zha2022	DSV_RAPA	-336.0	NA	hr	12.0	68.0	oral	multiple dose	dosing	NR	dasabuvir	250.0	mg	Dasabuvir 250 mg BID as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 34 of the sirolimus arm; time relative to the sirolimus dose on Day 15. The number of doses assumes two doses on each of the 34 days.
+Zha2022	EVE075	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	everolimus	0.75	mg	Everolimus arm, Period 1 Day 1; non-fasting.
+Zha2022	EVE075_3D	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	everolimus	0.75	mg	Everolimus arm, Period 2 Day 15, co-administered with the 3D regimen; non-fasting.
+Zha2022	OMB_EVE	-336.0	NA	hr	24.0	28.0	oral	multiple dose	dosing	NR	ombitasvir	25.0	mg	Ombitasvir 25 mg QD as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 28 of the everolimus arm; time relative to the everolimus dose on Day 15.
+Zha2022	OMB_RAPA	-336.0	NA	hr	24.0	34.0	oral	multiple dose	dosing	NR	ombitasvir	25.0	mg	Ombitasvir 25 mg QD as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 34 of the sirolimus arm; time relative to the sirolimus dose on Day 15.
+Zha2022	PTV_EVE	-336.0	NA	hr	24.0	28.0	oral	multiple dose	dosing	NR	paritaprevir	150.0	mg	Paritaprevir 150 mg QD as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 28 of the everolimus arm; time relative to the everolimus dose on Day 15.
+Zha2022	PTV_RAPA	-336.0	NA	hr	24.0	34.0	oral	multiple dose	dosing	NR	paritaprevir	150.0	mg	Paritaprevir 150 mg QD as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 34 of the sirolimus arm; time relative to the sirolimus dose on Day 15.
+Zha2022	RAP2	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	rapamycin	2.0	mg	Sirolimus arm, Period 1 Day 1; non-fasting.
+Zha2022	RAP05	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	rapamycin	0.5	mg	Sirolimus arm, Period 2 Day 15, co-administered with the 3D regimen; non-fasting.
+Zha2022	RTV_EVE	-336.0	NA	hr	24.0	28.0	oral	multiple dose	dosing	NR	ritonavir	100.0	mg	Ritonavir 100 mg QD as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 28 of the everolimus arm; time relative to the everolimus dose on Day 15.
+Zha2022	RTV_RAPA	-336.0	NA	hr	24.0	34.0	oral	multiple dose	dosing	NR	ritonavir	100.0	mg	Ritonavir 100 mg QD as part of the 3D regimen (ombitasvir/paritaprevir/ritonavir 25/150/100 mg QD plus dasabuvir 250 mg BID), Period 2 Days 1 to 34 of the sirolimus arm; time relative to the sirolimus dose on Day 15.

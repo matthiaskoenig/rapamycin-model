@@ -2,7 +2,6 @@
 
 from typing import ClassVar, override
 
-import matplotlib.pyplot as plt
 from pkpdsim.metadata import (
     ApplicationForm,
     Coadministration,
@@ -15,6 +14,7 @@ from pkpdsim.metadata import (
 )
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.engine import import_core
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
 from sbmlsim.simulation import Simulation
@@ -33,6 +33,9 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
     the label, no interaction) after an overnight fast, fasting until 4 h after
     the dose. The mean and SD per time point (Table 3) are mapped, the
     individual curves of the same subjects (Fig1) are plotted.
+
+    The study reports no sex of its 12 subjects; it runs on the male build
+    of the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["RAP6"]
@@ -44,16 +47,18 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig1", "Tab3A"]:
+        for fig_id in ["Fig1", "Tab3"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
+                # the time course, not the pharmacokinetic parameters of Tab3
+                if not label.startswith("rapamycin_"):
+                    continue
                 dset = DataSet.from_df(df_label, self.ureg)
-                if label.startswith("rapamycin_"):
-                    if fig_id == "Fig1":
-                        dset.unit_conversion("value", 1 / self.Mr.rap)
-                    elif fig_id == "Tab3A":
-                        dset.unit_conversion("mean", 1 / self.Mr.rap)
+                if fig_id == "Fig1":
+                    dset.unit_conversion("value", 1 / self.Mr["rap"])
+                elif fig_id == "Tab3":
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[label] = dset
 
@@ -73,7 +78,7 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
                     "HEIGHT": Q(160, "cm"),
                     # dose
                     "PODOSE_rap": Q(6, "mg"),
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                 },
             )
 
@@ -98,7 +103,7 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -117,11 +122,18 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
     def figures(self) -> dict[str, Figure]:
         figures = {}
 
-        cmap = plt.get_cmap("copper")
-        subject_colors = {
-            subj: cmap(i / (len(self.subjects) - 1))
-            for i, subj in enumerate(self.subjects)
-        }
+        subject_colors = dict(
+            zip(
+                self.subjects,
+                import_core().color_scale(
+                    "copper",
+                    0.0,
+                    1.0,
+                    [i / (len(self.subjects) - 1) for i in range(len(self.subjects))],
+                ),
+                strict=True,
+            )
+        )
 
         # individual data
         fig = Figure(
@@ -138,7 +150,7 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label="6 mg",
                 color=self.colors[intervention],
             )
@@ -158,7 +170,7 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
         # mean data
         fig3a = Figure(
             experiment=self,
-            sid="Tab3A",
+            sid="Tab3",
             name=f"{self.__class__.__name__} (mean)",
         )
         plots3a = fig3a.create_plots(
@@ -173,7 +185,7 @@ class Leelahavanichkul2005(RapamycinSimulationExperiment):
             plots3a[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label="6 mg",
                 color=self.colors[intervention],
             )

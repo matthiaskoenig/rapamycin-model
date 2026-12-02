@@ -102,23 +102,24 @@ class Zhang2017(RapamycinSimulationExperiment):
         )
 
     def f_cyp3a(self, group: str) -> tuple[float, float]:
-        """Get the activity of CYP3A4 and CYP3A5 of a group.
+        """Get the activity of CYP3A4 and the CYP3A5 genotype of a group.
 
         Args:
             group: the group.
 
         Returns:
-            The activity of CYP3A4 and of CYP3A5, the genotype of the group for
-            its enzyme and the mean of the cohort for the other enzyme.
+            The activity of CYP3A4 (`f_cyp3a4`) and the fraction of functional
+            CYP3A5 alleles (`g_cyp3a5`), the genotype of the group for its
+            enzyme and the mean of the cohort for the other enzyme.
         """
         if group in self.cyp3a4_groups:
             return (
                 self.cyp3a4_activity[self.genotypes[group]],
-                self.mean_activity(self.cyp3a5_groups, self.cyp3a5_activity),
+                self.mean_activity(self.cyp3a5_groups, self.cyp3a5_genotype),
             )
         return (
             self.mean_activity(self.cyp3a4_groups, self.cyp3a4_activity),
-            self.cyp3a5_activity[self.genotypes[group]],
+            self.cyp3a5_genotype[self.genotypes[group]],
         )
 
     def group_label(self, group: str) -> str:
@@ -136,7 +137,7 @@ class Zhang2017(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[self.to_sid(label)] = dset
 
@@ -146,7 +147,7 @@ class Zhang2017(RapamycinSimulationExperiment):
     def simulations(self) -> dict[str, Simulation]:
         simulations = {}
         for group in self.groups:
-            f_cyp3a4, f_cyp3a5 = self.f_cyp3a(group)
+            f_cyp3a4, g_cyp3a5 = self.f_cyp3a(group)
             simulations[f"rap_RAP5_{group}"] = Simulation(
                 time_unit="hr",
                 end=150,
@@ -158,12 +159,12 @@ class Zhang2017(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(5, "mg"),
                     # fasted
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
-                    # CYP3A4 and CYP3A5 activity
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
+                    # the activity of CYP3A4 (the *1G alleles) and the
+                    # CYP3A5 genotype of the group
                     "GU__f_cyp3a4": Q(f_cyp3a4, "dimensionless"),
                     "LI__f_cyp3a4": Q(f_cyp3a4, "dimensionless"),
-                    "GU__f_cyp3a5": Q(f_cyp3a5, "dimensionless"),
-                    "LI__f_cyp3a5": Q(f_cyp3a5, "dimensionless"),
+                    "g_cyp3a5": Q(g_cyp3a5, "dimensionless"),
                 },
             )
 
@@ -191,7 +192,7 @@ class Zhang2017(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_RAP5_{group}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -228,7 +229,7 @@ class Zhang2017(RapamycinSimulationExperiment):
                 plots[0].add_data(
                     task=f"task_rap_RAP5_{group}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                     label=self.group_label(group),
                     color=self.colors[group],
                 )

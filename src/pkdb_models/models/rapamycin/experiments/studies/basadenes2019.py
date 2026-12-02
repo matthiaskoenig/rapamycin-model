@@ -36,8 +36,11 @@ class BasaDenes2019(RapamycinSimulationExperiment):
     The formulation has a higher bioavailability than Rapamune (Cmax per dose
     about twice the one of the solution) and its absorption is less than dose
     proportional from 10 to 40 mg, neither of which the model describes: a
-    limitation of the model. The means and SD (Fig1A) are mapped, the
-    individual curves of the same subjects (Fig1C, 0-24 h) are plotted.
+    limitation of the model. The means and SD (Fig1) are mapped, the
+    individual curves of the same subjects (Fig1, 0-48 h) are plotted.
+
+    5 of the 32 subjects of the four cohorts were women, so the study runs
+    on the male build of the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["RAP05", "RAP2", "RAP10", "RAP40", "RAP40_FD"]
@@ -86,31 +89,31 @@ class BasaDenes2019(RapamycinSimulationExperiment):
         "RAP40": RapamycinSimulationExperiment.fasting_map["fasted"],
         "RAP40_FD": RapamycinSimulationExperiment.fasting_map["fed"],
     }
-    #: the subjects of the individual curves in the data (S: 0.5 mg, A: 2 mg,
-    #: B: 10 mg, C: 40 mg, D: 40 mg fed)
+    #: the labels of the individual curves in the data (A: 0.5 mg, B: 2 mg,
+    #: C: 10 mg, D: 40 mg fasted and fed)
     intervention_subjects: ClassVar[dict[str, list[str]]] = {
-        "RAP05": [f"S{i}" for i in range(1, 9)],
-        "RAP2": [f"A{i}" for i in range(1, 9)],
-        "RAP10": [f"B{i}" for i in range(1, 9)],
-        "RAP40": [f"C{i}" for i in range(1, 9)],
-        "RAP40_FD": [f"D{i}" for i in range(1, 9)],
+        "RAP05": [f"A{i}" for i in range(1, 9)],
+        "RAP2": [f"B{i}" for i in range(1, 9)],
+        "RAP10": [f"C{i}" for i in range(1, 9)],
+        "RAP40": [f"D{i}" for i in range(1, 9)],
+        "RAP40_FD": [f"D{i}_FD" for i in range(1, 9)],
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig1A", "Fig1C"]:
-            df = self.load_dataframe(fig_id)
-            for label, df_label in df.groupby("label"):
-                label = str(label)
-                dset = DataSet.from_df(df_label, self.ureg)
-                if label.startswith("rapamycin_"):
-                    if fig_id == "Fig1A":
-                        dset.unit_conversion("mean", 1 / self.Mr.rap)
-                    elif fig_id == "Fig1C":
-                        dset.unit_conversion("value", 1 / self.Mr.rap)
+        df = self.load_dataframe("Fig1")
+        for label, df_label in df.groupby("label"):
+            label = str(label)
+            dset = DataSet.from_df(df_label, self.ureg)
+            if label.startswith("rapamycin_"):
+                # the means of the groups, else the individuals
+                if df_label["count"].iloc[0] > 1:
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
+                else:
+                    dset.unit_conversion("value", 1 / self.Mr["rap"])
 
-                dsets[label] = dset
+            dsets[label] = dset
 
         return dsets
 
@@ -129,7 +132,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(self.doses[intervention], "mg"),
                     # fasted or fed
-                    "GU__fed": Q(self.fed[intervention], "dimensionless"),
+                    "FED": Q(self.fed[intervention], "dimensionless"),
                 },
             )
 
@@ -154,7 +157,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -176,15 +179,15 @@ class BasaDenes2019(RapamycinSimulationExperiment):
     def figures(self) -> dict[str, Figure]:
         figures = {}
 
-        # individual data (Fig1C)
+        # individual data (Fig1)
         fig1c = Figure(
             experiment=self,
-            sid="Fig1C",
+            sid="Fig1_individuals",
             num_cols=len(self.interventions),
             name=f"{self.__class__.__name__} (individuals)",
         )
         plots1c = fig1c.create_plots(
-            xaxis=Axis(self.label_time, unit=self.unit_time, min=0, max=25),
+            xaxis=Axis(self.label_time, unit=self.unit_time, min=0, max=50),
             legend=True,
         )
         for kp, intervention in enumerate(self.interventions):
@@ -195,18 +198,18 @@ class BasaDenes2019(RapamycinSimulationExperiment):
             plots1c[kp].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
             for subject in self.intervention_subjects[intervention]:
                 plots1c[kp].add_data(
-                    dataset=f"rapamycin_{intervention}_{subject}",
+                    dataset=f"rapamycin_{subject}",
                     xid="time",
                     yid="value",
                     count="count",
                     yid_sd=None,
-                    label=subject,
+                    label=subject.removesuffix("_FD"),
                     color=self.colors[intervention],
                 )
         figures |= self.figures_by_sid(fig1c)
@@ -214,7 +217,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
         # mean data (dose dependency)
         fig1a = Figure(
             experiment=self,
-            sid="Fig1A_dose",
+            sid="Fig1_dose",
             name=f"{self.__class__.__name__} (dose)",
         )
         plots1a = fig1a.create_plots(
@@ -233,7 +236,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
             plots1a[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
@@ -251,7 +254,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
         # mean data (fasted vs. fed)
         fig1a = Figure(
             experiment=self,
-            sid="Fig1A_food",
+            sid="Fig1_food",
             name=f"{self.__class__.__name__} (food)",
         )
         plots1a = fig1a.create_plots(
@@ -264,7 +267,7 @@ class BasaDenes2019(RapamycinSimulationExperiment):
             plots1a[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )

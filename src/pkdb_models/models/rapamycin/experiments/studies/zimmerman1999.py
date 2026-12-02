@@ -32,6 +32,9 @@ class Zimmerman1999(RapamycinSimulationExperiment):
     breakfast (randomized crossover). The error bars of Fig1 are standard
     errors (n=22): the bars of the fasted Cmax would give an SD of 24 ng/mL
     (Table I: 22.8) as standard errors and are much too small as SD.
+
+    2 of the 23 subjects were women, so the study runs on the male build of
+    the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["FASTED", "FED"]
@@ -61,7 +64,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[self.to_sid(label)] = dset
 
@@ -81,7 +84,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(15, "mg"),
                     # fasting/fed
-                    "GU__fed": Q(self.fed[intervention], "dimensionless"),
+                    "FED": Q(self.fed[intervention], "dimensionless"),
                 },
             )
 
@@ -106,7 +109,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -139,7 +142,7 @@ class Zimmerman1999(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )

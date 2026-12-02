@@ -1,0 +1,26 @@
+{
+  "study": "Renders2007",
+  "collected": "2025-09-09",
+  "dating": "git",
+  "dating_commit": "a364440bcc4f67cb00b406ed69dbf7dc6a431140",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01080",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Renders2007_Fig1.tsv": "a0b3d180e580964227bcfccf72ffa88b40adfee93bbd7118126c1db37973899a",
+    ".Renders2007_Fig2.tsv": "49a636abe69c10c32116fce42a6d55963615a9f55c02d93f28fb6fbf0d16ea98",
+    ".Renders2007_Fig3.tsv": "50637f70784ca38b8a08c20c4a2b5c526a802ec246d0d1f4109517386d01a5e0",
+    ".Renders2007_Fig4.tsv": "2adb7c494e870c79e80908aec13eb51aae6fa8ee0845d7936ebce4147f315eb5",
+    ".Renders2007_Tab1.tsv": "5b177f314dfa1587ceab50cce1c91ffca3659eaaef0b294aeaa3087bfd4ac7b0",
+    ".Renders2007_Tab2.tsv": "c46578aa9d8eb8253b5682bc31a6e4e1e4ee225fa9081ac6dbee55c14c1bb6eb",
+    ".Renders2007_Tab3.tsv": "14984ae60efda5db36ed4433cb55936fb0f3a9f4ed6d4c9a3c0b0760de232c63",
+    ".Renders2007_TabGroups.tsv": "7720f60f93058f8f441f7c4ed39fc1d89acdb217c9558fc1e9a4c121de57d7b1",
+    ".Renders2007_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Renders2007_TabInterventions.tsv": "7b87f47bdbec0bc4ae3de5d666db49357a76d94b95f6c8a7806dab283aafcf07",
+    ".Renders2007_Text.tsv": "1588d96b7e11cfd9a669653e02f005d58bf036b2ef0a7dcbc848e8a4b7529380"
+  },
+  "versions": {}
+}

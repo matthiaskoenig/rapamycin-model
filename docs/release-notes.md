@@ -1,5 +1,157 @@
 # Release notes
 
+## Release notes for rapamycin-model 0.7.0
+
+Made from pkdb_models c685248cce with pkpdsim 0.57.0.
+
+App: <https://matthiaskoenig.github.io/rapamycin-model/rapamycin_app.html>
+
+The changes since 0.6.0.
+
+### Core libraries
+
+pkpdsim 0.11.0 → 0.57.0 (latest 5 of 355):
+
+- **Requires sbmlsim 0.64.0 and sbmlsim-core 0.62.0.**
+- **`setup_figure(definition, model_sbml, knobs=...)` appends the knobs of a model to the knobs of the drawing**, as `read_setup_figure(path, knobs=...)` does, instead of replacing the knobs of every region.
+- **The setup drawing is laid out again** (`setup_drawing`, the drawing of `setup_figure` and of `write_setup`): every text is 14 pixels high at the width of the drawing, 446 pixels (the labels were 13 pixels and the note of the gas 11 pixels, its subscripts 7.7 pixels), so the labels and the values an app prints beside the parts read on a phone.
+- The examples of the cardiovascular system and of the lobes of the liver are exported again with sbmlsim-core 0.62.0.
+- **Requires sbmlsim 0.63.0 and sbmlsim-core 0.58.0.**
+
+sbmlsim 0.13.0 → 0.64.0 (latest 5 of 563):
+
+- **Requires `sbmlsim-core>=0.62.0`** (from 0.58.0).
+- **`livefigure/2`**, `livefigure/1` is refused.
+- **`panelbundle/3`**, which an endpoint of `panelbundle/2` refuses:
+- **The panel annotation is the namespace `https://sbmlsim.org/ns/panel/2`** (with `<steadyState>`, `timeShift` and `missing="true"`).
+- **`fitproblem/1` without `variable_step_size`.**
+
+sbmlutils 0.17.0 → 0.19.1 (latest 5 of 36):
+
+- An `Uncertainty` is no longer hinted to carry an `sboTerm`, like its `UncertParameter` and `UncertSpan` children: SBO has no term for an uncertainty, a confidence interval, a standard error or a distribution, and the `type` of the children says what the uncertainty states.
+- An `InitialAssignment`, an `AssignmentRule` and a `RateRule` are not hinted to carry a `name` or an `sboTerm`: they are identified by the symbol they set, which carries both.
+- A `Deletion` is not hinted to carry a `name` or an `sboTerm`, like a replaced element: it is identified by the element of the submodel it references.
+- Import `OdeSystem` from `sbmlsim_core`.
+- The deprecated `sbmlutils.converters.ode` namespace retains its six public aliases and `system`/`formats` imports.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `numpy` | 2.5.3 | 2.5.5 |
+| `pandas` | 3.0.6 | 3.1.1 |
+| `petab` | 0.9.0 | 0.10.0 |
+| `pillow` | 12.3.0 | 13.0.0 |
+| `pint` | 0.26.1 | 0.26.2 |
+| `pkpdsim` | 0.11.0 | 0.57.0 |
+| `pkpdutils` | 1.3.0 | 2.0.1 |
+| `pymetadata` | 0.8.1 | 0.9.2 |
+| `sbmlsim` | 0.13.0 | 0.64.0 |
+| `sbmlsim-core` | - | 0.63.0 |
+| `sbmlutils` | 0.17.0 | 0.19.1 |
+| `typst` | 0.15.0 | 0.15.2 |
+
+57 other packages changed.
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `antimony` | 3.1.3 | 3.3.0 |
+| `anyio` | - | 4.16.0 |
+| `backoff` | 2.2.1 | - |
+| `certifi` | 2026.10.19 | 2026.11.20 |
+| `chardet` | 7.6.0 | - |
+| `charset-normalizer` | 3.5.2 | 3.5.3 |
+| `click` | 8.5.0 | 8.5.1 |
+| `cloudpickle` | 3.1.2 | 3.1.3 |
+| `colorbrewer` | 0.3 | - |
+| `colour` | 0.1.5 | - |
+| `cycler` | 0.12.1 | - |
+| `decorator` | 5.3.1 | - |
+| `deepmerge` | 3.0.1 | - |
+| `dill` | 0.4.1 | - |
+| `fastexcel` | - | 0.21.0 |
+| `fonttools` | 4.66.1 | - |
+| `h11` | - | 0.16.0 |
+| `h5netcdf` | 1.8.1 | 1.8.3 |
+| `hdf5plugin` | - | 7.1.0 |
+| `httpcore2` | - | 2.16.2 |
+| `httpx2` | - | 2.16.2 |
+| `httpx2-jsfetch` | - | 1.0 |
+| `igraph` | 1.0.0 | - |
+| `kiwisolver` | 1.5.1 | - |
+| `libroadrunner` | 2.11.0 | - |
+| `markdown` | 3.11 | 3.11.3 |
+| `markdown-it-py` | 4.2.0 | 4.3.0 |
+| `matplotlib` | 3.11.2 | - |
+| `multiprocess` | 0.70.19 | - |
+| `narwhals` | 2.26.0 | 2.29.0 |
+| `networkx` | 3.7 | - |
+| `numpy` | 2.5.3 | 2.5.5 |
+| `packaging` | 26.3 | 26.4 |
+| `pandas` | 3.0.6 | 3.1.1 |
+| `petab` | 0.9.0 | 0.10.0 |
+| `pillow` | 12.3.0 | 13.0.0 |
+| `pint` | 0.26.1 | 0.26.2 |
+| `pkdb` | - | 0.12.20 |
+| `pkpdsim` | 0.11.0 | 0.57.0 |
+| `pkpdutils` | 1.3.0 | 2.0.1 |
+| `pkpdutils-core` | - | 0.7.1 |
+| `platformdirs` | 4.12.4 | 4.14.8 |
+| `polars` | - | 1.44.2 |
+| `polars-runtime-32` | - | 1.44.2 |
+| `py4cytoscape` | 1.13.0 | - |
+| `pydantic` | 2.14.1 | 2.14.4 |
+| `pydantic-core` | 2.50.1 | 2.50.5 |
+| `pymdown-extensions` | 12.1 | 13.1.2 |
+| `pymetadata` | 0.8.1 | 0.9.2 |
+| `pymetadata-core` | - | 0.4.0 |
+| `pyparsing` | 3.3.3 | - |
+| `python-dateutil` | 2.9.0.post0 | 4.0.0 |
+| `pyyaml` | 6.0.3 | 6.0.4 |
+| `salib` | 1.6.0 | - |
+| `sbmlode` | 0.3.0 | - |
+| `sbmlsim` | 0.13.0 | 0.64.0 |
+| `sbmlsim-core` | - | 0.63.0 |
+| `sbmlutils` | 0.17.0 | 0.19.1 |
+| `seaborn` | 0.13.2 | - |
+| `simrun` | - | 0.7.0 |
+| `six` | 1.17.0 | - |
+| `texttable` | 1.7.0 | - |
+| `threadpoolctl` | 3.7.0 | 3.8.0 |
+| `truststore` | - | 0.10.5 |
+| `typing-inspection` | 0.4.4 | 0.4.5 |
+| `typst` | 0.15.0 | 0.15.2 |
+| `tzdata` | 2026.5 | 2026.6 |
+| `zensical` | 0.0.70 | 0.1.3 |
+| `zensical-ui` | - | 0.0.43 |
+
+</details>
+
+### Data
+
+- Changed: `rapamycin/BasaDenes2019`, `rapamycin/Bottiger2001`, `rapamycin/Brattstrom2000`, `rapamycin/Kelly1999`, `rapamycin/KorthBradley2012`, `rapamycin/Leelahavanichkul2005`, `rapamycin/Leung2006`, `rapamycin/Renders2007`, `rapamycin/Rogers2008`, `rapamycin/Tortorici2013`, `rapamycin/Tortorici2014`, `rapamycin/Wang2014`, `rapamycin/Zha2022`, `rapamycin/Zhang2017`, `rapamycin/Zimmerman1997`, `rapamycin/Zimmerman1999`, `rapamycin/Zimmerman2003`, `rapamycin/Zimmerman2005`, `rapamycin/Zimmerman2008`
+
+### Analysis
+
+#### Models
+
+- `rapamycin_body.xml`: added 8 species, 1 reaction, 273 parameters; removed 27 species, 32 reactions, 30 parameters; changed values `BW` 75 → 73, `BW_ref` 75 → 73, `HEIGHT` 170 → 176, `Kp_rap` 0.648136 → 92.0352, `ftissue_rap` 3.7157 → 4274.7
+- `rapamycin_body_flat.xml`: added 116 species, 257 reactions, 445 parameters; removed 38 species, 49 reactions, 49 parameters; changed values `BW` 75 → 73, `BW_ref` 75 → 73, `GU__RXEFF_k` 1 → 100, `GU__f_cyp3a5` 0 → 1, `HEIGHT` 170 → 176, `Kp_rap` 0.648136 → 92.0352, `LI__RAP2RX_k` 0.0261505 → 30.7489, `LI__RXBEX_k` 0.15 → 0.099367, `LI__f_cyp3a5` 0 → 1, `ftissue_rap` 3.7157 → 4274.7
+- `rapamycin_intestine.xml`: removed
+- `rapamycin_kidney.xml`: removed
+- `rapamycin_liver.xml`: removed
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+- `PK`: `PK_20261017_094949__24b18` is no longer adopted
+
 ## Release notes for rapamycin-model 0.6.0
 
 Made from pkdb_models 3a0b49144b with pkpdsim 0.11.0.

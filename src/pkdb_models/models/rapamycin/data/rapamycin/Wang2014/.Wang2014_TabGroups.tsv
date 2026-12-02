@@ -1,13 +1,30 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Wang2014	all	24	NA	species	24	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
-Wang2014	all	24	NA	healthy	24	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
-Wang2014	all	24	NA	sex	21	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Wang2014	all	24	NA	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Wang2014	all	24	NA	overnight fast	24	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
 Wang2014	all	24	NA	age	24	NA	NA	39.7	NA	11.4	NA	23.0	61.0	years	NA
-Wang2014	all	24	NA	bmi	24	NA	NA	22.3	NA	1.7	NA	NA	NA	kg/m^2	NA
+Wang2014	all	24	NA	bmi	24	NA	NA	22.3	NA	1.7	NA	NA	NA	kg/m^2	inclusion: body mass index 18.0 to 25.0 kg/m^2
+Wang2014	all	24	NA	cyp3a5 genotype	3	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	cyp3a5 genotype	8	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	cyp3a5 genotype	13	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
 Wang2014	all	24	NA	ethnicity	24	NA	chinese	NA	NA	NA	NA	NA	NA	NA	NA
-Wang2014	all	24	NA	medication	24	NA	Y	NA	NA	NA	NA	NA	NA	NA	All patients received concomitant medications during the study, with the most common being prednisone (23/24 patients).
-Wang2014	all	24	NA	cyp3a5 genotype	3	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	EM
-Wang2014	all	24	NA	cyp3a5 genotype	13	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	PM (6+CsA)
-Wang2014	all	24	NA	cyp3a5 genotype	8	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	IM (2+CsA)
+Wang2014	all	24	NA	healthy	24	NA	N	NA	NA	NA	NA	NA	NA	NA	stable renal transplant recipients, renal allograft at least 2 months before screening
+Wang2014	all	24	NA	medical procedure	24	NA	kidney transplantation	NA	NA	NA	NA	NA	NA	NA	stable renal transplant recipients, primary or secondary renal allograft at least 2 months before screening
+Wang2014	all	24	NA	medication	24	NA	Y	NA	NA	NA	NA	NA	NA	NA	all patients received concomitant medications
+Wang2014	all	24	NA	medication	3	calcium dobesilate	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	medication	9	cyclosporine	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	medication	6	fujimycin	Y	NA	NA	NA	NA	NA	NA	NA	tacrolimus
+Wang2014	all	24	NA	medication	5	irbesartan	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	medication	3	losartan	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	medication	21	mycophenolate mofetil	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	medication	23	prednisone	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	all	24	NA	overnight fast	24	NA	NR	NA	NA	NA	NA	NA	NA	NA	sirolimus taken with or without food as before the study
+Wang2014	all	24	NA	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	87.5% male
+Wang2014	all	24	NA	sex	21	NA	M	NA	NA	NA	NA	NA	NA	NA	87.5% male
+Wang2014	all	24	NA	species	24	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	em	3	all	cyp3a5 genotype	3	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	im	8	all	cyp3a5 genotype	8	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	pm	13	all	cyp3a5 genotype	13	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	with_csa	9	all	cyp3a5 genotype	1	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	with_csa	9	all	cyp3a5 genotype	2	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	with_csa	9	all	cyp3a5 genotype	6	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	without_csa	15	all	cyp3a5 genotype	2	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	without_csa	15	all	cyp3a5 genotype	6	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Wang2014	without_csa	15	all	cyp3a5 genotype	7	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA

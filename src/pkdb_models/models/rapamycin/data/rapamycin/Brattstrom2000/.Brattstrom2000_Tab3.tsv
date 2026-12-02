@@ -1,36 +1,41 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	sd	se	unit	comments
-Brattstrom2000	RAP_D03	6.0	RAP03	cmax	rapamycin	blood	HPLC MS	NA	NA	3.52	NA	NA	2.62	NA	ng/ml	NA
-Brattstrom2000	RAP_D03	6.0	RAP03	tmax	rapamycin	blood	HPLC MS	NA	NA	0.9	NA	NA	0.1	NA	hr	NA
-Brattstrom2000	RAP_D03	6.0	RAP03	auc_end	rapamycin	blood	HPLC MS	48.0	hr	34.5	NA	NA	41.2	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	cmax	rapamycin	blood	HPLC MS	NA	NA	11.7	NA	NA	4.7	NA	ng/ml	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	tmax	rapamycin	blood	HPLC MS	NA	NA	0.8	NA	NA	0.2	NA	hr	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	thalf	rapamycin	blood	HPLC MS	NA	NA	69.7	NA	NA	9.9	NA	hr	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	auc_end	rapamycin	blood	HPLC MS	144.0	hr	116.0	NA	NA	47.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	auc_inf	rapamycin	blood	HPLC MS	NA	NA	149.0	NA	NA	52.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D1	6.0	RAP1	oral-clearance	rapamycin	blood	HPLC MS	NA	NA	251.0	NA	NA	109.0	NA	ml/hr/kg	cl/f, units incorrect in table
-Brattstrom2000	RAP_D1	6.0	RAP1	vd	rapamycin	blood	HPLC MS	NA	NA	18.6	NA	NA	6.7	NA	l/kg	vss/f
-Brattstrom2000	RAP_D1	6.0	RAP1	mrt	rapamycin	blood	HPLC MS	NA	NA	76.2	NA	NA	14.6	NA	hr	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	cmax	rapamycin	blood	HPLC MS	NA	NA	32.2	NA	NA	8.89	NA	ng/ml	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	tmax	rapamycin	blood	HPLC MS	NA	NA	0.7	NA	NA	0.3	NA	hr	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	thalf	rapamycin	blood	HPLC MS	NA	NA	86.2	NA	NA	10.8	NA	hr	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	auc_end	rapamycin	blood	HPLC MS	144.0	hr	276.0	NA	NA	125.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	auc_inf	rapamycin	blood	HPLC MS	NA	NA	335.0	NA	NA	136.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	oral-clearance	rapamycin	blood	HPLC MS	NA	NA	342.0	NA	NA	158.0	NA	ml/hr/kg	units incorrect in table
-Brattstrom2000	RAP_D3	6.0	RAP3	vd	rapamycin	blood	HPLC MS	NA	NA	30.2	NA	NA	14.5	NA	l/kg	NA
-Brattstrom2000	RAP_D3	6.0	RAP3	mrt	rapamycin	blood	HPLC MS	NA	NA	88.2	NA	NA	11.7	NA	hr	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	cmax	rapamycin	blood	HPLC MS	NA	NA	47.6	NA	NA	14.2	NA	ng/ml	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	tmax	rapamycin	blood	HPLC MS	NA	NA	0.6	NA	NA	0.3	NA	hr	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	thalf	rapamycin	blood	HPLC MS	NA	NA	80.3	NA	NA	19.5	NA	hr	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	auc_end	rapamycin	blood	HPLC MS	144.0	hr	481.0	NA	NA	186.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	auc_inf	rapamycin	blood	HPLC MS	NA	NA	565.0	NA	NA	204.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	oral-clearance	rapamycin	blood	HPLC MS	NA	NA	299.0	NA	NA	95.0	NA	ml/hr/kg	units incorrect in table
-Brattstrom2000	RAP_D5	6.0	RAP5	vd	rapamycin	blood	HPLC MS	NA	NA	22.4	NA	NA	4.6	NA	l/kg	NA
-Brattstrom2000	RAP_D5	6.0	RAP5	mrt	rapamycin	blood	HPLC MS	NA	NA	78.9	NA	NA	19.8	NA	hr	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	cmax	rapamycin	blood	HPLC MS	NA	NA	83.6	NA	NA	27.13	NA	ng/ml	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	tmax	rapamycin	blood	HPLC MS	NA	NA	0.8	NA	NA	0.2	NA	hr	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	thalf	rapamycin	blood	HPLC MS	NA	NA	86.4	NA	NA	16.7	NA	hr	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	auc_end	rapamycin	blood	HPLC MS	312.0	hr	876.0	NA	NA	234.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	auc_inf	rapamycin	blood	HPLC MS	NA	NA	924.0	NA	NA	231.0	NA	ng*hr/ml	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	oral-clearance	rapamycin	blood	HPLC MS	NA	NA	256.0	NA	NA	67.0	NA	ml/hr/kg	units incorrect in table
-Brattstrom2000	RAP_D8	6.0	RAP8	vd	rapamycin	blood	HPLC MS	NA	NA	22.5	NA	NA	8.1	NA	l/kg	NA
-Brattstrom2000	RAP_D8	6.0	RAP8	mrt	rapamycin	blood	HPLC MS	NA	NA	85.9	NA	NA	12.2	NA	hr	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Brattstrom2000	RAP_ALL	NA	25	NA	mrt	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	mrt_rapamycin_blood_RAP_ALL	NA	NA	NA	NA	NA	NA	NA	NA	59.8	109.0	NA	NA	NA	hr	"Pooled over the sirolimus dose groups (""All subjects""). The printed mean 14.9 and SD 11.6 lie outside the range 59.8-109 and below every group mean (76.2-88.2 hours); they are misprints and are not curated."
+Brattstrom2000	RAP_ALL	NA	25	NA	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	oral_clearance_rapamycin_blood_RAP_ALL	NA	NA	NA	278.0	NA	117.0	23.4	0.420863309352518	145.0	567.0	NA	NA	NA	ml/hr/kg	"Pooled over the sirolimus dose groups (""All subjects""). Cl/F normalized by body weight."
+Brattstrom2000	RAP_ALL	NA	25	NA	thalf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	thalf_rapamycin_blood_RAP_ALL	NA	NA	NA	81.5	NA	15.6	3.12	0.19141104294478528	55.7	113.0	NA	NA	NA	hr	"Pooled over the sirolimus dose groups (""All subjects""). The range 55.7-113 is printed in the tmax column; it belongs to t1/2. The abstract gives 82 +- 12 hours."
+Brattstrom2000	RAP_ALL	NA	30	NA	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	tmax_rapamycin_blood_RAP_ALL	NA	NA	NA	0.78	NA	0.22	0.04016632088371218	0.28205128205128205	0.3	1.0	NA	NA	NA	hr	"Pooled over the sirolimus dose groups (""All subjects""). The range 0.3-1.0 is printed in the Cmax column; it belongs to tmax (text: range 20 minutes to 1 hour)."
+Brattstrom2000	RAP_ALL	NA	25	NA	vd_ss	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	vd_ss_rapamycin_blood_RAP_ALL	NA	NA	NA	22.8	NA	10.0	2.0	0.43859649122807015	6.7	51.3	NA	NA	NA	l/kg	"Pooled over the sirolimus dose groups (""All subjects""). The abstract gives 23 +- 10 L/kg."
+Brattstrom2000	RAP_D1	NA	6	RAP1	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_end_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	116.0	NA	47.0	19.187669651801563	0.4051724137931034	NA	NA	NA	NA	NA	ng*hr/ml	AUCt: AUC to the last observable concentration (linear/log-linear trapezoidal rule); tlast differs between subjects and is not reported.
+Brattstrom2000	RAP_D1	NA	6	RAP1	auc_inf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_inf_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	149.0	NA	52.0	21.22891110412088	0.348993288590604	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Brattstrom2000	RAP_D1	NA	6	RAP1	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	cmax_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	11.7	NA	4.7	1.9187669651801564	0.4017094017094017	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D1	NA	6	RAP1	mrt	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	mrt_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	76.2	NA	14.6	5.9604250407724	0.1916010498687664	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D1	NA	6	RAP1	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	oral_clearance_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	251.0	NA	109.0	44.49906366056107	0.4342629482071713	NA	NA	NA	NA	NA	ml/hr/kg	Cl/F normalized by body weight.
+Brattstrom2000	RAP_D1	NA	6	RAP1	thalf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	thalf_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	69.7	NA	9.9	4.041658075592244	0.14203730272596843	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D1	NA	6	RAP1	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	tmax_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	0.8	NA	0.2	0.08164965809277261	0.25	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D1	NA	6	RAP1	vd_ss	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	vd_ss_rapamycin_blood_RAP1_RAP_D1	NA	NA	NA	18.6	NA	6.7	2.7352635461078827	0.3602150537634408	NA	NA	NA	NA	NA	l/kg	Vss/F = (Cl/F) x MRT, normalized by body weight.
+Brattstrom2000	RAP_D03	NA	6	RAP03	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_end_rapamycin_blood_RAP03_RAP_D03	NA	NA	NA	34.5	NA	41.2	16.81982956711116	1.1942028985507247	NA	NA	NA	NA	NA	ng*hr/ml	AUCt: AUC to the last observable concentration (linear/log-linear trapezoidal rule); tlast differs between subjects and is not reported. Profiles of the 0.3 mg/m2 group were incomplete because of a lack of assay sensitivity.
+Brattstrom2000	RAP_D03	NA	6	RAP03	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	cmax_rapamycin_blood_RAP03_RAP_D03	NA	NA	NA	3.52	NA	2.62	1.0696105210153213	0.7443181818181819	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D03	NA	6	RAP03	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	tmax_rapamycin_blood_RAP03_RAP_D03	NA	NA	NA	0.9	NA	0.1	0.040824829046386304	0.11111111111111112	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_end_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	276.0	NA	125.0	51.03103630798288	0.4528985507246377	NA	NA	NA	NA	NA	ng*hr/ml	AUCt: AUC to the last observable concentration (linear/log-linear trapezoidal rule); tlast differs between subjects and is not reported.
+Brattstrom2000	RAP_D3	NA	6	RAP3	auc_inf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_inf_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	335.0	NA	136.0	55.52176750308538	0.4059701492537313	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	cmax_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	32.2	NA	8.89	3.629327302223743	0.27608695652173915	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	mrt	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	mrt_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	88.2	NA	11.7	4.776504998427197	0.13265306122448978	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	oral_clearance_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	342.0	NA	158.0	64.50322989329037	0.4619883040935672	NA	NA	NA	NA	NA	ml/hr/kg	Cl/F normalized by body weight.
+Brattstrom2000	RAP_D3	NA	6	RAP3	thalf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	thalf_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	86.2	NA	10.8	4.409081537009722	0.12529002320185614	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	tmax_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	0.7	NA	0.3	0.12247448713915891	0.4285714285714286	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D3	NA	6	RAP3	vd_ss	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	vd_ss_rapamycin_blood_RAP3_RAP_D3	NA	NA	NA	30.2	NA	14.5	5.9196002117260145	0.48013245033112584	NA	NA	NA	NA	NA	l/kg	Vss/F = (Cl/F) x MRT, normalized by body weight.
+Brattstrom2000	RAP_D5	NA	6	RAP5	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_end_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	481.0	NA	186.0	75.93418202627853	0.3866943866943867	NA	NA	NA	NA	NA	ng*hr/ml	AUCt: AUC to the last observable concentration (linear/log-linear trapezoidal rule); tlast differs between subjects and is not reported.
+Brattstrom2000	RAP_D5	NA	6	RAP5	auc_inf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_inf_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	565.0	NA	204.0	83.28265125462806	0.36106194690265486	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	cmax_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	47.6	NA	14.2	5.797125724586855	0.29831932773109243	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	mrt	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	mrt_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	78.9	NA	19.8	8.083316151184489	0.2509505703422053	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	oral_clearance_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	299.0	NA	95.0	38.78358759406699	0.3177257525083612	NA	NA	NA	NA	NA	ml/hr/kg	Cl/F normalized by body weight.
+Brattstrom2000	RAP_D5	NA	6	RAP5	thalf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	thalf_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	80.3	NA	19.5	7.960841664045329	0.24283935242839352	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	tmax_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	0.6	NA	0.3	0.12247448713915891	0.5	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D5	NA	6	RAP5	vd_ss	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	vd_ss_rapamycin_blood_RAP5_RAP_D5	NA	NA	NA	22.4	NA	4.6	1.8779421361337698	0.20535714285714285	NA	NA	NA	NA	NA	l/kg	Vss/F = (Cl/F) x MRT, normalized by body weight.
+Brattstrom2000	RAP_D8	NA	6	RAP8	auc_end	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_end_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	876.0	NA	234.0	95.53009996854395	0.2671232876712329	NA	NA	NA	NA	NA	ng*hr/ml	AUCt: AUC to the last observable concentration (linear/log-linear trapezoidal rule); tlast differs between subjects and is not reported.
+Brattstrom2000	RAP_D8	NA	6	RAP8	auc_inf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	auc_inf_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	924.0	NA	231.0	94.30535509715237	0.25	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	cmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	cmax_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	83.6	NA	27.13	11.075776120284605	0.3245215311004785	NA	NA	NA	NA	NA	ng/ml	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	mrt	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	mrt_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	85.9	NA	12.2	4.980629143659129	0.14202561117578577	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	oral_clearance_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	256.0	NA	67.0	27.352635461078826	0.26171875	NA	NA	NA	NA	NA	ml/hr/kg	Cl/F normalized by body weight.
+Brattstrom2000	RAP_D8	NA	6	RAP8	thalf	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	thalf_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	86.4	NA	16.7	6.817746450746513	0.193287037037037	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	tmax	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	tmax_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	0.8	NA	0.2	0.08164965809277261	0.25	NA	NA	NA	NA	NA	hr	NA
+Brattstrom2000	RAP_D8	NA	6	RAP8	vd_ss	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	vd_ss_rapamycin_blood_RAP8_RAP_D8	NA	NA	NA	22.5	NA	8.1	3.3068111527572905	0.36	NA	NA	NA	NA	NA	l/kg	Vss/F = (Cl/F) x MRT, normalized by body weight.

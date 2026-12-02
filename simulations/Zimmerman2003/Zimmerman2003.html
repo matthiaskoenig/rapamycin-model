@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,9 +236,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
-      <tr><td class="mono">rapamycin_RAP10</td><td><a href="datasets/Zimmerman2003_rapamycin_RAP10.tsv">datasets/Zimmerman2003_rapamycin_RAP10.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_CSA300</td><td><a href="datasets/Zimmerman2003_rapamycin_RAP10_CSA300.tsv">datasets/Zimmerman2003_rapamycin_RAP10_CSA300.tsv</a></td></tr>
-      <tr><td class="mono">rapamycin_RAP10_CSA300B</td><td><a href="datasets/Zimmerman2003_rapamycin_RAP10_CSA300B.tsv">datasets/Zimmerman2003_rapamycin_RAP10_CSA300B.tsv</a></td></tr>
+      <tr><td class="mono">rapa_RAP10</td><td><a href="datasets/Zimmerman2003_rapa_RAP10.tsv">datasets/Zimmerman2003_rapa_RAP10.tsv</a></td></tr>
+      <tr><td class="mono">rapa_RAP10_CSA300</td><td><a href="datasets/Zimmerman2003_rapa_RAP10_CSA300.tsv">datasets/Zimmerman2003_rapa_RAP10_CSA300.tsv</a></td></tr>
+      <tr><td class="mono">rapa_RAP10_CSA300_4h_before</td><td><a href="datasets/Zimmerman2003_rapa_RAP10_CSA300_4h_before.tsv">datasets/Zimmerman2003_rapa_RAP10_CSA300_4h_before.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -250,11 +250,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1</span>
       <span class="exp">
-<a href="Zimmerman2003_Fig1.svg">svg</a>      </span>
+<a href="Zimmerman2003_Fig1.svg">svg</a><a href="Zimmerman2003_Fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Zimmerman2003_Fig1.svg" alt="Fig1">
-    </figure>
+    <figure data-figure="Fig1">
+  <img loading="lazy" src="Zimmerman2003_Fig1.svg" alt="Fig1" width="504" height="360">  <script type="application/json" data-figure-spec="Fig1">{"contract":"figure/1","width":504.0,"height":360.0,"title":"Zimmerman2003","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"10 mg","legend":"10 mg","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0562684,0.0885439,0.145493,0.258021,0.689149,0.808211,0.927274,1.05175,1.18705,1.26281,1.33858,1.41976,1.46305,1.51176,1.59835,1.69035,1.91224,2.91913,3.57686,4.161504377494741,4.79512,5.19726,5.61158,6.0504,6.48988,6.94768,7.42672,7.92444,8.41126,8.95467,9.49808,10.0415,10.6267,11.2119,11.8615,12.4904,13.1821,13.8739,14.6285,15.3562,16.2109,17.0656,18.0153,18.964976940215063,20.0096,21.0543,22.1939,23.4285,24.6631,26.0877,27.6072,31.026,35.2054,40.4795,47.179,55.1613,65.2819,76.1203,87.3618,98.9454,111.026,123.589,136.163,150.0],"y":[0.0,0.00835834,0.0590943,0.391511,2.43706,18.5863,22.1483,24.865026095645973,26.8846,28.2928,28.7926,29.1246,29.3253,29.377,29.39568047314215,29.341,29.1836,28.5232,24.344,21.9451,20.1101,18.3682,17.373,16.4257,15.5006,14.6474,13.8296,13.0448,12.2993,11.6329,10.9554,10.3414,9.78456,9.24246,8.75393,8.26759,7.84661,7.43357,7.06672,6.7126,6.41088,6.09955,5.82821,5.566499393618632,5.34012,5.12515,4.93982,4.76543,4.60317,4.46328,4.324,4.19597,3.96257,3.74118,3.51521,3.27178,3.01573,2.72474,2.44551,2.18636,1.94809,1.72725,1.52411,1.34474,1.17165]},{"id":"e1","kind":"curve","label":"10 mg \u00b1 SD (n=21)","legend":"10 mg \u00b1 SD (n=21)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.33,0.67,1.0,2.0,3.0,5.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[20.20407759197149,43.569486220261204,46.96053335264407,33.19944531220004,22.22776700968385,13.443861050640477,8.240244531690376,5.40817323306481,3.4348025792523273,2.3080998223638245,1.6375475990894055,1.3050062028815368,1.0321909916504763,0.8682174545071883],"yerr":[13.42417109954922,null,null,null,5.808535571920337,3.3090056695026377,2.074008181612233,1.476746331844153,1.028253001432225,0.6705522232744192,0.5447553135247323,0.4346009760308758,0.3574820009234587,0.26898660962998316],"error_cap":3.0},{"id":"e2","kind":"curve","label":"10 mg + cyclosporine 300 mg","legend":"10 mg + cyclosporine 300 mg","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.0,0.046797,0.0726025,0.117085,0.194979,0.274636,0.353484,0.496551,0.95149,1.10707,1.26842,1.43553,1.61416,1.70636,1.80432,1.90804,1.96567,2.02329,2.07515,2.13578,2.25703,2.39561,2.551501472908436,2.87195,3.83331,4.37028,5.06751,5.80809,6.59545,7.00602,7.43614,7.87821,8.32027,8.79181,9.24968,9.78157,10.3135,10.8482,11.4497,12.0513,12.6528,13.2553,13.9582,14.661,15.3639,16.1672,16.9705,17.7738,18.6775,19.5813,20.5854,21.5895,22.694,23.899,25.2044,26.6101,28.1163,29.8233,31.6308,33.639,35.9485,38.5592,41.5716,44.9856,48.8031,52.8732,57.2448,62.2194,67.3447,72.6222,77.8314,83.2671,88.8323,94.3051,100.131,105.832,111.534,117.537,123.806,136.342,143.412,150.0],"y":[0.0,0.00368704,0.0275097,0.197623,1.27013,3.81365,7.86974,18.3642,57.8631,68.4262,76.9091,83.2033,87.5396,88.9765,90.0075,90.6262,90.79,90.84172667066892,90.8024,90.6643,90.13496004214575,89.2022,87.851,84.4807,73.4039,67.7288,61.16498556136374,55.1019,49.5355,46.9462,44.4394,42.0647,39.8774,37.7337,35.8233,33.7968,31.9585,30.2817,28.5799,27.0531,25.6824,24.4489,23.1662,22.0318,21.027,20.0168,19.134,18.3606,17.6021,16.944,16.3114,15.7655,15.2474,14.7625,14.3129,13.8981,13.5155,13.1408,12.794967888404233,12.4555,12.107,11.7507,11.3737,10.9769,10.5604,10.1401,9.71073,9.24626,8.7919,8.3478,7.93164,7.5196,7.11996,6.74771,6.37287,6.02617,5.69835,5.37248,5.05209,4.46754,4.16825,3.90743]},{"id":"e3","kind":"curve","label":"10 mg + cyclosporine 300 mg \u00b1 SD (n=21)","legend":"10 mg + cyclosporine 300 mg \u00b1 SD (n=21)","axis":"y","style":{"color":"#e3256b","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#e3256b","edge":"#000000","edge_width":1.0}},"x":[0.33,0.67,1.0,2.0,3.0,5.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[21.04636994420852,67.79906492422266,95.92287839956577,87.81718186699898,78.77074322673887,49.27957203672526,30.420974435989553,19.96342263418948,13.389166742053657,8.875792397469231,6.087476545713121,4.290221565550199,3.2586869056027647,2.704086616532405],"yerr":[null,null,35.67162806032432,25.509425524893068,16.52862005493715,15.631633394113305,9.374604491781037,6.694583371026829,3.773907292490613,3.386671587695925,2.3223203425963974,1.5566000223809107,1.4625258116115796,1.1081066919689833],"error_cap":3.0},{"id":"e4","kind":"curve","label":"10 mg 4 h after cyclosporine 300 mg","legend":"10 mg 4 h after cyclosporine 300 mg","axis":"y","style":{"color":"#d65282","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d65282","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0647073,0.102772,0.169894,0.236492,0.304184,0.423466,0.799593,0.930099,1.06061,1.19679,1.34431,1.42375,1.50319,1.5883,1.6337,1.68476,1.72448,1.76988,1.86634,2.07921,2.33507,3.15383,3.67408,4.35638,5.08598,5.48292,5.89267,6.32231,6.74623,7.18972,7.65456,8.1194,8.61812,9.14686,9.67561,10.2044,10.8008,11.3973,11.9938,12.6566,13.3194,14.0159,14.7162,15.5165,16.3168,17.117,18.0174,19.0177,20.0181,21.0185,22.1189,23.3193,24.6198,26.0203,27.5208,29.1214,30.9221,32.9228,35.1236,40.4261,47.33,55.5846,65.7902,76.6133,87.5558,99.2439,110.998,123.526,136.601,150.0],"y":[0.0,0.0162191,0.113972,0.742356,2.19881,4.6063,10.7093,33.6079,39.7964,44.5719,48.1458,50.6387,51.4926,52.0651,52.4152,52.5068,52.54132888138221,52.5233,52.46,52.196,51.1629,49.462,43.4606,40.0334,36.1091,32.5001,30.7479,29.0753,27.4566,25.983,24.5616,23.1926,21.9366,20.7036,19.5141,18.4343,17.4536,16.4544,15.557,14.7505,13.9491,13.236,12.5704,11.9771,11.3803,10.8584,10.4008,9.95195,9.52223,9.15316,8.83441,8.5318,8.24851,7.98591,7.74384,7.52097,7.31518,7.11341,6.91653,6.72401,6.32538,5.88243,5.41242,4.88985,4.39237,3.94116,3.51039,3.12472,2.76021,2.42508,2.12383]},{"id":"e5","kind":"curve","label":"10 mg 4 h after cyclosporine 300 mg \u00b1 SD (n=21)","legend":"10 mg 4 h after cyclosporine 300 mg \u00b1 SD (n=21)","axis":"y","style":{"color":"#d65282","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d65282","edge":"#000000","edge_width":1.0}},"x":[0.33,0.67,1.0,2.0,3.0,5.0,8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[9.207239907505361,44.92590507321435,58.57760449648474,54.366142735299576,42.563110942263705,27.740953315235355,17.710017120412477,11.945236995361595,6.805065874372206,4.57353808402993,3.2444663853701914,2.4481172523460852,1.9099252558517714,1.662706981039343],"yerr":[5.713367474979269,null,null,null,null,17.21776834313109,9.112071810564291,5.7757189867682435,3.020219720164227,2.052130458177505,1.3148511784271646,0.9910608715931875,0.6760216541331011,0.7460303691242314],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -262,7 +261,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py">zimmerman2003.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py">zimmerman2003.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Zimmerman2003.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -300,9 +299,18 @@ class Zimmerman2003(RapamycinSimulationExperiment):
     the mean residence time were unchanged (Table I): cyclosporine inhibits the
     first pass of sirolimus (intestinal CYP3A and P-glycoprotein), not its
     elimination.
+
+    6 of the 21 subjects were women, so the study runs on the male build of
+    the model (D18).
     &#34;&#34;&#34;
 
     interventions: ClassVar[list[str]] = [&#34;RAP10&#34;, &#34;RAP10_CSA300&#34;, &#34;RAP10_CSA300B&#34;]
+    #: the labels of the arms in the data
+    dataset_ids: ClassVar[dict[str, str]] = {
+        &#34;RAP10&#34;: &#34;rapa_RAP10&#34;,
+        &#34;RAP10_CSA300&#34;: &#34;rapa_RAP10_CSA300&#34;,
+        &#34;RAP10_CSA300B&#34;: &#34;rapa_RAP10_CSA300_4h_before&#34;,
+    }
     colors: ClassVar[dict[str, str]] = {
         &#34;RAP10&#34;: &#34;black&#34;,
         &#34;RAP10_CSA300&#34;: &#34;#e3256b&#34;,
@@ -313,20 +321,12 @@ class Zimmerman2003(RapamycinSimulationExperiment):
         &#34;RAP10_CSA300&#34;: &#34;10 mg + cyclosporine 300 mg&#34;,
         &#34;RAP10_CSA300B&#34;: &#34;10 mg 4 h after cyclosporine 300 mg&#34;,
     }
-    #: the residual activity of CYP3A4, CYP3A5 and P-glycoprotein of the gut wall
-    #: under cyclosporine; the liver is not inhibited (half-life unchanged).
-    #: Taken together, the gut wall is exposed to the high luminal concentration
-    #: of the 300 mg dose (about 1 mg/mL, far above the inhibitory constants of
-    #: cyclosporine for CYP3A4 and P-glycoprotein in the low micromolar range),
-    #: a near complete inhibition of the first pass, a residual activity of
-    #: 10 %. Taken 4 h before sirolimus, cyclosporine is absorbed (tmax 1.5 h)
-    #: and only its blood concentration reaches the gut wall: the AUC ratio of
-    #: 1.80 is half of the joint effect (3.30) on a log scale, a residual
-    #: activity of 30 %. The values are not fitted.
-    f_gut_cyclosporine: ClassVar[dict[str, float]] = {
-        &#34;RAP10&#34;: 1.0,
-        &#34;RAP10_CSA300&#34;: 0.1,
-        &#34;RAP10_CSA300B&#34;: 0.3,
+    #: the perpetrator of an arm, the activities of `INTERACTIONS`:
+    #: cyclosporine taken together with sirolimus and 4 h before it
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        &#34;RAP10&#34;: None,
+        &#34;RAP10_CSA300&#34;: &#34;cyclosporine&#34;,
+        &#34;RAP10_CSA300B&#34;: &#34;cyclosporine_apart&#34;,
     }
 
     @override
@@ -336,14 +336,14 @@ class Zimmerman2003(RapamycinSimulationExperiment):
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby(&#34;label&#34;):
                 label = str(label)
-                if not label.startswith(&#34;rapamycin_&#34;):
+                if not label.startswith(&#34;rapa_&#34;):
                     continue
                 # the predose samples (time 0) are below the limit of
                 # quantification
                 df_label = df_label[df_label.time &gt; 0]
                 dset = DataSet.from_df(df_label, self.ureg)
-                dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
-                dsets[self.to_sid(label)] = dset
+                dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
+                dsets[label] = dset
 
         return dsets
 
@@ -351,30 +351,22 @@ class Zimmerman2003(RapamycinSimulationExperiment):
     def simulations(self) -&gt; dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
+            perpetrator = self.perpetrators[intervention]
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f&#34;rap_{intervention}&#34;] = Simulation(
                 time_unit=&#34;hr&#34;,
                 end=150,
                 preinit_changes={
-                    **self.default_changes(),
+                    # the genotypes are not reported, the reference *3/*3
+                    **changes,
                     &#34;BW&#34;: Q(74.6, &#34;kg&#34;),
                     &#34;PODOSE_rap&#34;: Q(10, &#34;mg&#34;),
                     # fasted (clear liquid breakfast)
-                    &#34;GU__fed&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
-                    # gut CYP3A4, CYP3A5 (genotype not reported, reference *3/*3)
-                    # and P-glycoprotein (inhibition by cyclosporine)
-                    &#34;GU__f_cyp3a4&#34;: Q(
-                        self.cyp3a4_activity[&#34;*1/*1&#34;]
-                        * self.f_gut_cyclosporine[intervention],
-                        &#34;dimensionless&#34;,
-                    ),
-                    &#34;GU__f_cyp3a5&#34;: Q(
-                        self.cyp3a5_activity[&#34;*3/*3&#34;]
-                        * self.f_gut_cyclosporine[intervention],
-                        &#34;dimensionless&#34;,
-                    ),
-                    &#34;GU__f_pg&#34;: Q(
-                        self.f_gut_cyclosporine[intervention], &#34;dimensionless&#34;
-                    ),
+                    &#34;FED&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
                 },
             )
 
@@ -390,7 +382,7 @@ class Zimmerman2003(RapamycinSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=f&#34;rapamycin_{intervention}&#34;,
+                    dataset=self.dataset_ids[intervention],
                     xid=&#34;time&#34;,
                     yid=&#34;mean&#34;,
                     yid_sd=&#34;mean_sd&#34;,
@@ -400,7 +392,7 @@ class Zimmerman2003(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -434,13 +426,13 @@ class Zimmerman2003(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f&#34;task_rap_{intervention}&#34;,
                 xid=&#34;time&#34;,
-                yid=&#34;[Cveblood_rap]&#34;,
+                yid=&#34;Carm_blood_rap&#34;,
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
             # data
             plots[0].add_data(
-                dataset=f&#34;rapamycin_{intervention}&#34;,
+                dataset=self.dataset_ids[intervention],
                 xid=&#34;time&#34;,
                 yid=&#34;mean&#34;,
                 yid_sd=&#34;mean_sd&#34;,
@@ -461,11 +453,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py">zimmerman2003.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/zimmerman2003.py">zimmerman2003.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -579,14 +570,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

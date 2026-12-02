@@ -35,9 +35,18 @@ class Zimmerman2003(RapamycinSimulationExperiment):
     the mean residence time were unchanged (Table I): cyclosporine inhibits the
     first pass of sirolimus (intestinal CYP3A and P-glycoprotein), not its
     elimination.
+
+    6 of the 21 subjects were women, so the study runs on the male build of
+    the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["RAP10", "RAP10_CSA300", "RAP10_CSA300B"]
+    #: the labels of the arms in the data
+    dataset_ids: ClassVar[dict[str, str]] = {
+        "RAP10": "rapa_RAP10",
+        "RAP10_CSA300": "rapa_RAP10_CSA300",
+        "RAP10_CSA300B": "rapa_RAP10_CSA300_4h_before",
+    }
     colors: ClassVar[dict[str, str]] = {
         "RAP10": "black",
         "RAP10_CSA300": "#e3256b",
@@ -48,20 +57,12 @@ class Zimmerman2003(RapamycinSimulationExperiment):
         "RAP10_CSA300": "10 mg + cyclosporine 300 mg",
         "RAP10_CSA300B": "10 mg 4 h after cyclosporine 300 mg",
     }
-    #: the residual activity of CYP3A4, CYP3A5 and P-glycoprotein of the gut wall
-    #: under cyclosporine; the liver is not inhibited (half-life unchanged).
-    #: Taken together, the gut wall is exposed to the high luminal concentration
-    #: of the 300 mg dose (about 1 mg/mL, far above the inhibitory constants of
-    #: cyclosporine for CYP3A4 and P-glycoprotein in the low micromolar range),
-    #: a near complete inhibition of the first pass, a residual activity of
-    #: 10 %. Taken 4 h before sirolimus, cyclosporine is absorbed (tmax 1.5 h)
-    #: and only its blood concentration reaches the gut wall: the AUC ratio of
-    #: 1.80 is half of the joint effect (3.30) on a log scale, a residual
-    #: activity of 30 %. The values are not fitted.
-    f_gut_cyclosporine: ClassVar[dict[str, float]] = {
-        "RAP10": 1.0,
-        "RAP10_CSA300": 0.1,
-        "RAP10_CSA300B": 0.3,
+    #: the perpetrator of an arm, the activities of `INTERACTIONS`:
+    #: cyclosporine taken together with sirolimus and 4 h before it
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        "RAP10": None,
+        "RAP10_CSA300": "cyclosporine",
+        "RAP10_CSA300B": "cyclosporine_apart",
     }
 
     @override
@@ -71,14 +72,14 @@ class Zimmerman2003(RapamycinSimulationExperiment):
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
-                if not label.startswith("rapamycin_"):
+                if not label.startswith("rapa_"):
                     continue
                 # the predose samples (time 0) are below the limit of
                 # quantification
                 df_label = df_label[df_label.time > 0]
                 dset = DataSet.from_df(df_label, self.ureg)
-                dset.unit_conversion("mean", 1 / self.Mr.rap)
-                dsets[self.to_sid(label)] = dset
+                dset.unit_conversion("mean", 1 / self.Mr["rap"])
+                dsets[label] = dset
 
         return dsets
 
@@ -86,30 +87,22 @@ class Zimmerman2003(RapamycinSimulationExperiment):
     def simulations(self) -> dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
+            perpetrator = self.perpetrators[intervention]
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f"rap_{intervention}"] = Simulation(
                 time_unit="hr",
                 end=150,
                 preinit_changes={
-                    **self.default_changes(),
+                    # the genotypes are not reported, the reference *3/*3
+                    **changes,
                     "BW": Q(74.6, "kg"),
                     "PODOSE_rap": Q(10, "mg"),
                     # fasted (clear liquid breakfast)
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
-                    # gut CYP3A4, CYP3A5 (genotype not reported, reference *3/*3)
-                    # and P-glycoprotein (inhibition by cyclosporine)
-                    "GU__f_cyp3a4": Q(
-                        self.cyp3a4_activity["*1/*1"]
-                        * self.f_gut_cyclosporine[intervention],
-                        "dimensionless",
-                    ),
-                    "GU__f_cyp3a5": Q(
-                        self.cyp3a5_activity["*3/*3"]
-                        * self.f_gut_cyclosporine[intervention],
-                        "dimensionless",
-                    ),
-                    "GU__f_pg": Q(
-                        self.f_gut_cyclosporine[intervention], "dimensionless"
-                    ),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                 },
             )
 
@@ -125,7 +118,7 @@ class Zimmerman2003(RapamycinSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=f"rapamycin_{intervention}",
+                    dataset=self.dataset_ids[intervention],
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
@@ -135,7 +128,7 @@ class Zimmerman2003(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -169,13 +162,13 @@ class Zimmerman2003(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_intervention[intervention],
                 color=self.colors[intervention],
             )
             # data
             plots[0].add_data(
-                dataset=f"rapamycin_{intervention}",
+                dataset=self.dataset_ids[intervention],
                 xid="time",
                 yid="mean",
                 yid_sd="mean_sd",

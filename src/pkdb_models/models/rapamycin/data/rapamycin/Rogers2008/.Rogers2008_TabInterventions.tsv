@@ -1,8 +1,14 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Rogers2008	RAP6	0	NA	hr	oral	single dose	dosing	tablet	rapamycin	6	mg	NA
-Rogers2008	MMF1000_D1	0	NA	hr	oral	single dose	dosing	NR	mycophenolic acid	1000	mg	1 g mycophenolate mofetil BID
-Rogers2008	MMF1000_D2	12	NA	hr	oral	single dose	dosing	NR	mycophenolic acid	1000	mg	1 g mycophenolate mofetil BID
-Rogers2008	TAC4_D1	0	NA	hr	oral	single dose	dosing	NR	fujimycin	4	mg	4 mg BID
-Rogers2008	TAC4_D2	12	NA	hr	oral	single dose	dosing	NR	fujimycin	4	mg	4 mg BID
-Rogers2008	MMF2000	0	NA	hr	oral	single dose	dosing	NR	mycophenolic acid	2000	mg	1g BID, motefil
-Rogers2008	MMF1500	0	NA	hr	oral	single dose	dosing	NR	mycophenolic acid	1500	mg	750mg BID, motefil
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Rogers2008	MMF750SS_D1	0.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	mycophenolate mofetil	750.0	mg	NA
+Rogers2008	MMF750SS_D2	12.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	mycophenolate mofetil	750.0	mg	NA
+Rogers2008	MMF1000_D1	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	mycophenolate mofetil	1000.0	mg	NA
+Rogers2008	MMF1000_D2	12.0	NA	hr	NA	NA	oral	single dose	dosing	NR	mycophenolate mofetil	1000.0	mg	NA
+Rogers2008	MMF1000SS_D1	0.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	mycophenolate mofetil	1000.0	mg	NA
+Rogers2008	MMF1000SS_D2	12.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	mycophenolate mofetil	1000.0	mg	NA
+Rogers2008	PRED5	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	prednisone	5.0	mg	Maintenance prednisone 5 mg once daily (QD) of patient 2 (Table 1); route and dosing time not reported, oral assumed.
+Rogers2008	PRED7_5	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	prednisone	7.5	mg	Maintenance prednisone 7.5 mg once daily (QD) of patient 3 (Table 1); route and dosing time not reported, oral assumed.
+Rogers2008	RAP6	0.0	NA	hr	NA	NA	oral	single dose	dosing	tablet	rapamycin	6.0	mg	NA
+Rogers2008	TAC4_D1	0.0	NA	hr	NA	NA	oral	single dose	dosing	NR	fujimycin	4.0	mg	NA
+Rogers2008	TAC4_D2	12.0	NA	hr	NA	NA	oral	single dose	dosing	NR	fujimycin	4.0	mg	NA
+Rogers2008	TAC4SS_D1	0.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	fujimycin	4.0	mg	NA
+Rogers2008	TAC4SS_D2	12.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	fujimycin	4.0	mg	NA

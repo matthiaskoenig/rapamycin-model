@@ -1,29 +1,29 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	0.33	hr	NA	24.3076688596761	NA	5.1548877165953	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	0.67	hr	NA	65.1358060325122	NA	20.7437961610997	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	1.0	hr	NA	80.8700663898459	NA	21.9781340868041	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	2.0	hr	NA	52.4628384382997	NA	14.2578749992974	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	3.0	hr	NA	38.3813474074787	NA	12.8352702269862	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	5.0	hr	NA	25.2002382084299	NA	10.9422453812929	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	8.0	hr	NA	16.5458497071385	NA	7.1844061964834	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	12.0	hr	NA	11.2625009050276	NA	5.2833488021109	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	24.0	hr	NA	7.6662080751902	NA	3.0675810604026	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	48.0	hr	NA	4.73983045731293	NA	1.97686579798858	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	72.0	hr	NA	3.81763847956101	NA	1.46373416059502	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	96.0	hr	NA	3.00182867433467	NA	1.35549370972684	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	120.0	hr	NA	2.33215042516747	NA	1.13546750878456	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20	144.0	hr	NA	1.81187076134993	NA	0.8499662106384	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	0.33	hr	NA	8.64058932463315	NA	3.14299786757641	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	0.67	hr	NA	22.7234873991652	NA	8.465379367346	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	1.0	hr	NA	24.8742024132608	NA	8.7141957624685	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	2.0	hr	NA	15.6075983841565	NA	5.0356509011359	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	3.0	hr	NA	9.9303642747255	NA	3.15698824341961	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	5.0	hr	NA	5.23630370245119	NA	1.66468709206238	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	8.0	hr	NA	2.89889249827605	NA	0.93530152826447	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	12.0	hr	NA	1.84442588748134	NA	0.50508529094187	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	24.0	hr	NA	1.2066315342649	NA	0.336503013632802	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	48.0	hr	NA	0.806030369312784	NA	0.228813456841851	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	72.0	hr	NA	0.610249979860196	NA	0.17626537353833	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	96.0	hr	NA	0.446229921669691	NA	0.154304342727364	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	120.0	hr	NA	0.340201439968454	NA	0.112946735850707	NA	ng/ml	NA
-Tortorici2014	NA	all	14.0	RAP20, RIF600	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	144.0	hr	NA	0.278051034129461	NA	0.074733221307591	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	0.33	hr	NA	25.44	NA	3.629999999999999	0.9701583081421002	0.14268867924528297	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	0.67	hr	NA	68.4	NA	16.459999999999994	4.399120041878504	0.24064327485380105	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	1.0	hr	NA	83.92	NA	20.179999999999993	5.393331861792722	0.24046711153479494	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	2.0	hr	NA	54.41	NA	12.189999999999998	3.257914538912453	0.22403969858481895	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	3.0	hr	NA	39.16	NA	11.740000000000002	3.137646980051863	0.29979570990806953	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	5.0	hr	NA	25.61	NA	10.700000000000003	2.859695288462942	0.41780554470909814	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	8.0	hr	NA	16.8	NA	7.0	1.8708286933869707	0.41666666666666663	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	12.0	hr	NA	11.52	NA	5.16	1.37906800826811	0.4479166666666667	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	24.0	hr	NA	7.861	NA	2.8790000000000004	0.7694451154658699	0.3662383920620787	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	48.0	hr	NA	4.866	NA	1.8230000000000004	0.48721724400634975	0.3746403616933828	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	72.0	hr	NA	3.905	NA	1.4390000000000005	0.38458892711197884	0.3685019206145968	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	96.0	hr	NA	3.067	NA	1.2889999999999997	0.344499740825115	0.4202804043038799	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	120.0	hr	NA	2.389	NA	1.0530000000000004	0.28142608773378297	0.44077019673503576	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20	144.0	hr	NA	1.853	NA	0.8179999999999998	0.2186196958843631	0.4414463032919589	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	0.33	hr	NA	8.855	NA	3.045	0.8138104816233322	0.3438735177865612	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	0.67	hr	NA	22.46	NA	6.609999999999999	1.766596809041125	0.29430097951914513	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	1.0	hr	NA	24.99	NA	6.640000000000001	1.7746146462984982	0.26570628251300527	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	2.0	hr	NA	15.68	NA	2.469999999999999	0.6601352675236879	0.15752551020408156	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	3.0	hr	NA	9.949	NA	3.2010000000000005	0.8555032353616706	0.32174087848024935	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	5.0	hr	NA	5.262	NA	1.6540000000000008	0.44205009412315016	0.31432915241353115	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	8.0	hr	NA	2.889	NA	0.923	0.24668212628516772	0.3194877120110765	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	12.0	hr	NA	1.84	NA	0.4869999999999999	0.13015622481135064	0.2646739130434782	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	24.0	hr	NA	1.22	NA	0.30899999999999994	0.08258372375093911	0.2532786885245901	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	48.0	hr	NA	0.813	NA	0.22100000000000009	0.05906473446264581	0.2718327183271834	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	72.0	hr	NA	0.6191	NA	0.18530000000000002	0.04952350812637225	0.2993054433855597	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	96.0	hr	NA	0.4463	NA	0.1456	0.038913236822448995	0.3262379565314811	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	120.0	hr	NA	0.3409	NA	0.1094	0.029238379865219228	0.3209152244059842	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2014	all	NA	14	RAP20,RIF600	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP20_RIF600	144.0	hr	NA	0.278	NA	0.07069999999999999	0.0188953698032084	0.25431654676258986	NA	NA	NA	NA	NA	ng/ml	NA

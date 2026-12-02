@@ -1,0 +1,3675 @@
+{
+  "contract": "figure/1",
+  "width": 2160.0,
+  "height": 720.0,
+  "fonts": {
+    "plot_title": 15.0,
+    "title_weight": "bold",
+    "label": 15.0,
+    "label_weight": "bold",
+    "tick": 15.0,
+    "legend": 12.0
+  },
+  "grid": {
+    "rows": 2,
+    "columns": 6,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "AUC [nmole/l*hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 380.28247269769287,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            345.7113388160844,
+            323.29501973482195,
+            303.07464856217587,
+            284.7646392733427,
+            268.12527227529745,
+            252.9542715364504,
+            239.07955875648494,
+            226.3540339412297,
+            214.651321216664,
+            203.86217559070005,
+            193.89190122273646
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            345.7113388160844
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            323.29501973482195
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            303.07464856217587
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            284.7646392733427
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            268.12527227529745
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            252.9542715364504
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            239.07955875648494
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            226.3540339412297
+          ]
+        },
+        {
+          "id": "e10",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            214.651321216664
+          ]
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            203.86217559070005
+          ]
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            193.89190122273646
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "row": 0,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Cmax [nmole/l]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 16.602406980247665,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e13",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            15.093097254770603,
+            14.70256529479809,
+            14.329625400822803,
+            13.973111754214868,
+            13.632023873432578,
+            13.305351548888178,
+            12.992235392116307,
+            12.691832241244358,
+            12.403424942897164,
+            12.12627577857577,
+            11.859804018891108
+          ]
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            15.093097254770603
+          ]
+        },
+        {
+          "id": "e16",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            14.70256529479809
+          ]
+        },
+        {
+          "id": "e17",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            14.329625400822803
+          ]
+        },
+        {
+          "id": "e18",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            13.973111754214868
+          ]
+        },
+        {
+          "id": "e19",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            13.632023873432578
+          ]
+        },
+        {
+          "id": "e20",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            13.305351548888178
+          ]
+        },
+        {
+          "id": "e21",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            12.992235392116307
+          ]
+        },
+        {
+          "id": "e22",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            12.691832241244358
+          ]
+        },
+        {
+          "id": "e23",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            12.403424942897164
+          ]
+        },
+        {
+          "id": "e24",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            12.12627577857577
+          ]
+        },
+        {
+          "id": "e25",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            11.859804018891108
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "row": 0,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Tmax [hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 1.6644211143691134,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e26",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e27",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            1.5131101039719212,
+            1.5048808055239167,
+            1.4925322610583351,
+            1.4787423600417984,
+            1.4690920737818696,
+            1.4617291706901048,
+            1.4505568668138242,
+            1.4395563550444048,
+            1.4330835385263052,
+            1.420633011464804,
+            1.4177698381142918
+          ]
+        },
+        {
+          "id": "e28",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            1.5131101039719212
+          ]
+        },
+        {
+          "id": "e29",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            1.5048808055239167
+          ]
+        },
+        {
+          "id": "e30",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            1.4925322610583351
+          ]
+        },
+        {
+          "id": "e31",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            1.4787423600417984
+          ]
+        },
+        {
+          "id": "e32",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            1.4690920737818696
+          ]
+        },
+        {
+          "id": "e33",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            1.4617291706901048
+          ]
+        },
+        {
+          "id": "e34",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            1.4505568668138242
+          ]
+        },
+        {
+          "id": "e35",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            1.4395563550444048
+          ]
+        },
+        {
+          "id": "e36",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            1.4330835385263052
+          ]
+        },
+        {
+          "id": "e37",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            1.420633011464804
+          ]
+        },
+        {
+          "id": "e38",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            1.4177698381142918
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "row": 0,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Half-life [hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 75.67809723144701,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e39",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e40",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            68.79827021040637,
+            66.60794524326953,
+            64.60286084665553,
+            62.76081536420933,
+            61.04489254516022,
+            59.46369452824223,
+            58.00099323803793,
+            56.640818477663764,
+            55.38647432415012,
+            54.19597241402428,
+            53.08425296237234
+          ]
+        },
+        {
+          "id": "e41",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            68.79827021040637
+          ]
+        },
+        {
+          "id": "e42",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            66.60794524326953
+          ]
+        },
+        {
+          "id": "e43",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            64.60286084665553
+          ]
+        },
+        {
+          "id": "e44",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            62.76081536420933
+          ]
+        },
+        {
+          "id": "e45",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            61.04489254516022
+          ]
+        },
+        {
+          "id": "e46",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            59.46369452824223
+          ]
+        },
+        {
+          "id": "e47",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            58.00099323803793
+          ]
+        },
+        {
+          "id": "e48",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            56.640818477663764
+          ]
+        },
+        {
+          "id": "e49",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            55.38647432415012
+          ]
+        },
+        {
+          "id": "e50",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            54.19597241402428
+          ]
+        },
+        {
+          "id": "e51",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            53.08425296237234
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "row": 0,
+      "column": 4,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "CL/F [l/hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 31.029526796164873,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e52",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e53",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            15.820802630924817,
+            16.917770224757156,
+            18.046480907029718,
+            19.20684700403408,
+            20.398789014809147,
+            21.622211894112684,
+            22.87703259588558,
+            24.16316936548224,
+            25.48053665675476,
+            26.82906156001779,
+            28.208660723786245
+          ]
+        },
+        {
+          "id": "e54",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            15.820802630924817
+          ]
+        },
+        {
+          "id": "e55",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            16.917770224757156
+          ]
+        },
+        {
+          "id": "e56",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            18.046480907029718
+          ]
+        },
+        {
+          "id": "e57",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            19.20684700403408
+          ]
+        },
+        {
+          "id": "e58",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            20.398789014809147
+          ]
+        },
+        {
+          "id": "e59",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            21.622211894112684
+          ]
+        },
+        {
+          "id": "e60",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            22.87703259588558
+          ]
+        },
+        {
+          "id": "e61",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            24.16316936548224
+          ]
+        },
+        {
+          "id": "e62",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            25.48053665675476
+          ]
+        },
+        {
+          "id": "e63",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            26.82906156001779
+          ]
+        },
+        {
+          "id": "e64",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            28.208660723786245
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "row": 0,
+      "column": 5,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Vz/F [l]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 2376.37733507,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e65",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e66",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            1570.292550953746,
+            1625.7123225380938,
+            1681.972209519563,
+            1739.078528134546,
+            1796.5042899755788,
+            1854.9258211766592,
+            1914.298507033427,
+            1974.5037248362046,
+            2036.0424580604094,
+            2097.7176579240736,
+            2160.3430318818178
+          ]
+        },
+        {
+          "id": "e67",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            1570.292550953746
+          ]
+        },
+        {
+          "id": "e68",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            1625.7123225380938
+          ]
+        },
+        {
+          "id": "e69",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            1681.972209519563
+          ]
+        },
+        {
+          "id": "e70",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            1739.078528134546
+          ]
+        },
+        {
+          "id": "e71",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            1796.5042899755788
+          ]
+        },
+        {
+          "id": "e72",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            1854.9258211766592
+          ]
+        },
+        {
+          "id": "e73",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            1914.298507033427
+          ]
+        },
+        {
+          "id": "e74",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            1974.5037248362046
+          ]
+        },
+        {
+          "id": "e75",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            2036.0424580604094
+          ]
+        },
+        {
+          "id": "e76",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            2097.7176579240736
+          ]
+        },
+        {
+          "id": "e77",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            2160.3430318818178
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "row": 1,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin metabolites blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "AUC [nmole/l*hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 126.20744999579892,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e78",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e79",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            114.73404545072628,
+            112.20812733352543,
+            109.79663295535487,
+            107.4918323500131,
+            105.28667099268009,
+            103.17476467755579,
+            101.15025194912378,
+            99.20774315789916,
+            97.34229926199744,
+            95.54934925301303,
+            93.82471315809968
+          ]
+        },
+        {
+          "id": "e80",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            114.73404545072628
+          ]
+        },
+        {
+          "id": "e81",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            112.20812733352543
+          ]
+        },
+        {
+          "id": "e82",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            109.79663295535487
+          ]
+        },
+        {
+          "id": "e83",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            107.4918323500131
+          ]
+        },
+        {
+          "id": "e84",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            105.28667099268009
+          ]
+        },
+        {
+          "id": "e85",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            103.17476467755579
+          ]
+        },
+        {
+          "id": "e86",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            101.15025194912378
+          ]
+        },
+        {
+          "id": "e87",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            99.20774315789916
+          ]
+        },
+        {
+          "id": "e88",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            97.34229926199744
+          ]
+        },
+        {
+          "id": "e89",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            95.54934925301303
+          ]
+        },
+        {
+          "id": "e90",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            93.82471315809968
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "row": 1,
+      "column": 1,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin metabolites blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Cmax [nmole/l]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 6.0082019860415805,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e91",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e92",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            4.824676967327944,
+            4.908395526167273,
+            4.986830310102868,
+            5.060333271269157,
+            5.129253354260649,
+            5.193894637794493,
+            5.25453525059722,
+            5.31143863534895,
+            5.364840722967778,
+            5.414961162439756,
+            5.462001805492346
+          ]
+        },
+        {
+          "id": "e93",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            4.824676967327944
+          ]
+        },
+        {
+          "id": "e94",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            4.908395526167273
+          ]
+        },
+        {
+          "id": "e95",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            4.986830310102868
+          ]
+        },
+        {
+          "id": "e96",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            5.060333271269157
+          ]
+        },
+        {
+          "id": "e97",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            5.129253354260649
+          ]
+        },
+        {
+          "id": "e98",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            5.193894637794493
+          ]
+        },
+        {
+          "id": "e99",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            5.25453525059722
+          ]
+        },
+        {
+          "id": "e100",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            5.31143863534895
+          ]
+        },
+        {
+          "id": "e101",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            5.364840722967778
+          ]
+        },
+        {
+          "id": "e102",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            5.414961162439756
+          ]
+        },
+        {
+          "id": "e103",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            5.462001805492346
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "row": 1,
+      "column": 2,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin metabolites blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Tmax [hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 2.464712022516086,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e104",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e105",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            2.2406472931964414,
+            2.227331442319269,
+            2.2121265301468362,
+            2.1998038519935927,
+            2.186595707143289,
+            2.1719986188373426,
+            2.1619008840281255,
+            2.149042425333805,
+            2.138334492300669,
+            2.127862222240057,
+            2.118425030990347
+          ]
+        },
+        {
+          "id": "e106",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            2.2406472931964414
+          ]
+        },
+        {
+          "id": "e107",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            2.227331442319269
+          ]
+        },
+        {
+          "id": "e108",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            2.2121265301468362
+          ]
+        },
+        {
+          "id": "e109",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            2.1998038519935927
+          ]
+        },
+        {
+          "id": "e110",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            2.186595707143289
+          ]
+        },
+        {
+          "id": "e111",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            2.1719986188373426
+          ]
+        },
+        {
+          "id": "e112",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            2.1619008840281255
+          ]
+        },
+        {
+          "id": "e113",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            2.149042425333805
+          ]
+        },
+        {
+          "id": "e114",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            2.138334492300669
+          ]
+        },
+        {
+          "id": "e115",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            2.127862222240057
+          ]
+        },
+        {
+          "id": "e116",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            2.118425030990347
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "row": 1,
+      "column": 3,
+      "row_span": 1,
+      "column_span": 1,
+      "title": "rapamycin metabolites blood",
+      "x": {
+        "label": "CYP3A5 functional alleles [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "Half-life [hr]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 75.67848740649033,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": false,
+      "elements": [
+        {
+          "id": "e117",
+          "kind": "rule",
+          "axis": "y",
+          "style": {
+            "color": "#808080",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.5
+            }
+          },
+          "orientation": "vertical",
+          "value": 0.0
+        },
+        {
+          "id": "e118",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.1,
+            0.2,
+            0.30000000000000004,
+            0.4,
+            0.5,
+            0.6000000000000001,
+            0.7000000000000001,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "y": [
+            68.79862491499121,
+            66.60887217725234,
+            64.605143502718,
+            62.760339264374494,
+            61.050682409169326,
+            59.46655189893497,
+            58.00361312312162,
+            56.64527324318437,
+            55.387641133310915,
+            54.19770943875181,
+            53.084488100166645
+          ]
+        },
+        {
+          "id": "e119",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            68.79862491499121
+          ]
+        },
+        {
+          "id": "e120",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#afde8f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.1
+          ],
+          "y": [
+            66.60887217725234
+          ]
+        },
+        {
+          "id": "e121",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#92d183",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.2
+          ],
+          "y": [
+            64.605143502718
+          ]
+        },
+        {
+          "id": "e122",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#74c477",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.30000000000000004
+          ],
+          "y": [
+            62.760339264374494
+          ]
+        },
+        {
+          "id": "e123",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#55b567",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.4
+          ],
+          "y": [
+            61.050682409169326
+          ]
+        },
+        {
+          "id": "e124",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#3ba358",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.5
+          ],
+          "y": [
+            59.46655189893497
+          ]
+        },
+        {
+          "id": "e125",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2a8d49",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.6000000000000001
+          ],
+          "y": [
+            58.00361312312162
+          ]
+        },
+        {
+          "id": "e126",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#177b3f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.7000000000000001
+          ],
+          "y": [
+            56.64527324318437
+          ]
+        },
+        {
+          "id": "e127",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#036b38",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.8
+          ],
+          "y": [
+            55.387641133310915
+          ]
+        },
+        {
+          "id": "e128",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#005830",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            54.19770943875181
+          ]
+        },
+        {
+          "id": "e129",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#004529",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 8.94427190999916,
+              "edge": "#000000",
+              "edge_width": 1.5
+            }
+          },
+          "x": [
+            1.0
+          ],
+          "y": [
+            53.084488100166645
+          ]
+        }
+      ]
+    }
+  ]
+}

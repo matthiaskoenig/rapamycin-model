@@ -1,45 +1,45 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	value	unit	comments
-Zimmerman1999	S1	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1401.0699899295	ng*hr/ml	NA
-Zimmerman1999	S2	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1220.11581067472	ng*hr/ml	NA
-Zimmerman1999	S3	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1112.59231285666	ng*hr/ml	NA
-Zimmerman1999	S4	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1096.8571668345	ng*hr/ml	NA
-Zimmerman1999	S5	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	965.730949983215	ng*hr/ml	NA
-Zimmerman1999	S6	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	934.260657938905	ng*hr/ml	NA
-Zimmerman1999	S7	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	915.902987579724	ng*hr/ml	NA
-Zimmerman1999	S8	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	784.776770728432	ng*hr/ml	NA
-Zimmerman1999	S9	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	755.929003021148	ng*hr/ml	NA
-Zimmerman1999	S10	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	740.193856998992	ng*hr/ml	NA
-Zimmerman1999	S11	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	703.47851628063	ng*hr/ml	NA
-Zimmerman1999	S12	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	666.763175562269	ng*hr/ml	NA
-Zimmerman1999	S13	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	627.425310506881	ng*hr/ml	NA
-Zimmerman1999	S14	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	590.709969788519	ng*hr/ml	NA
-Zimmerman1999	S15	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	538.259483048002	ng*hr/ml	NA
-Zimmerman1999	S16	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	506.789191003692	ng*hr/ml	NA
-Zimmerman1999	S17	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	483.186471970459	ng*hr/ml	NA
-Zimmerman1999	S18	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	438.60355824102	ng*hr/ml	NA
-Zimmerman1999	S19	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	276.007049345417	ng*hr/ml	NA
-Zimmerman1999	S20	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	742.816381336018	ng*hr/ml	NA
-Zimmerman1999	S21	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	475.318898959382	ng*hr/ml	NA
-Zimmerman1999	S22	NA	1.0	FASTED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1083.74454514937	ng*hr/ml	NA
-Zimmerman1999	A1	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	496.299093655588	ng*hr/ml	NA
-Zimmerman1999	A2	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	590.709969788519	ng*hr/ml	NA
-Zimmerman1999	A3	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	703.47851628063	ng*hr/ml	NA
-Zimmerman1999	A4	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	734.948808324941	ng*hr/ml	NA
-Zimmerman1999	A5	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	753.306478684122	ng*hr/ml	NA
-Zimmerman1999	A6	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	792.644343739509	ng*hr/ml	NA
-Zimmerman1999	A7	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	826.737160120845	ng*hr/ml	NA
-Zimmerman1999	A8	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	847.717354817052	ng*hr/ml	NA
-Zimmerman1999	A9	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	871.320073850285	ng*hr/ml	NA
-Zimmerman1999	A10	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	889.677744209466	ng*hr/ml	NA
-Zimmerman1999	A11	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1010.31386371265	ng*hr/ml	NA
-Zimmerman1999	A12	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1026.04900973481	ng*hr/ml	NA
-Zimmerman1999	A13	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1065.38687479019	ng*hr/ml	NA
-Zimmerman1999	A14	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1186.02299429338	ng*hr/ml	NA
-Zimmerman1999	A15	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1227.9833836858	ng*hr/ml	NA
-Zimmerman1999	A16	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1256.83115139308	ng*hr/ml	NA
-Zimmerman1999	A17	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1298.79154078549	ng*hr/ml	NA
-Zimmerman1999	A18	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1345.99697885196	ng*hr/ml	NA
-Zimmerman1999	A19	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1471.8781470292	ng*hr/ml	NA
-Zimmerman1999	A20	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1705.2828130245	ng*hr/ml	NA
-Zimmerman1999	A21	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1679.05756965424	ng*hr/ml	NA
-Zimmerman1999	A22	NA	1.0	FED	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	779.53172205438	ng*hr/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman1999	all	S1	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S1	NA	NA	439.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S1	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S1	NA	NA	705.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S2	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S2	NA	NA	1396.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S2	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S2	NA	NA	1343.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S3	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S3	NA	NA	684.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S3	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S3	NA	NA	1251.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S4	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S4	NA	NA	264.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S4	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S4	NA	NA	491.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S5	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S5	NA	NA	531.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S5	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S5	NA	NA	746.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S6	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S6	NA	NA	485.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S6	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S6	NA	NA	1060.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S7	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S7	NA	NA	779.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S7	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S7	NA	NA	731.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S8	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S8	NA	NA	594.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S8	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S8	NA	NA	882.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S9	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S9	NA	NA	777.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S9	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S9	NA	NA	1181.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S10	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S10	NA	NA	666.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S10	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S10	NA	NA	840.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S11	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S11	NA	NA	919.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S11	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S11	NA	NA	1015.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S12	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S12	NA	NA	1213.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S12	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S12	NA	NA	1690.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S13	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S13	NA	NA	1103.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S13	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S13	NA	NA	1699.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S14	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S14	NA	NA	740.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S14	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S14	NA	NA	1007.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S15	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S15	NA	NA	692.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S15	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S15	NA	NA	791.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S16	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S16	NA	NA	929.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S16	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S16	NA	NA	1225.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S17	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S17	NA	NA	1090.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S17	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S17	NA	NA	1472.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S18	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S18	NA	NA	957.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S18	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S18	NA	NA	1298.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S19	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S19	NA	NA	745.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S19	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S19	NA	NA	823.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S20	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S20	NA	NA	478.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S20	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S20	NA	NA	585.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S21	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S21	NA	NA	617.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S21	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S21	NA	NA	868.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S22	1	FASTED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FASTED_RAP15_S22	NA	NA	742.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman1999	all	S22	1	FED,RAP15	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_FED_RAP15_S22	NA	NA	799.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA

@@ -1,81 +1,90 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	unit	comments
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	0.5	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	1.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	2.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	3.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	4.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	6.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	8.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	12.0	hr	39.751552795031	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	12.5	hr	39.0759840700008	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	13.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	14.0	hr	36.7808232187969	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	15.0	hr	57.6734350168733	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	16.0	hr	NA	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	18.0	hr	65.0730336011548	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	20.0	hr	76.4241077364332	mg/l	NA
-Rogers2008	NA	P6	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P6	24.0	hr	70.3477880980872	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	0.5	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	1.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	2.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	3.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	4.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	6.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	8.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	12.0	hr	20.7039337474119	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	12.5	hr	41.3534167822161	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	13.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	14.0	hr	42.3708853305981	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	15.0	hr	41.7314060313661	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	16.0	hr	NA	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	18.0	hr	46.2324538910099	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	20.0	hr	47.4392336378774	mg/l	NA
-Rogers2008	NA	P7	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P7	24.0	hr	39.9130054893915	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	0.5	hr	0.621118012422343	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	1.0	hr	3.93374741200827	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	2.0	hr	15.3209109730848	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	3.0	hr	25.2587991718426	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	4.0	hr	30.6418219461697	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	6.0	hr	35.1966873706004	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	8.0	hr	31.8840579710144	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	12.0	hr	32.0910973084886	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	12.5	hr	61.0221538422575	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	13.0	hr	65.7669636129947	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	14.0	hr	NA	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	15.0	hr	70.5105070880898	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	16.0	hr	76.9109984107989	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	18.0	hr	75.4256336226818	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	20.0	hr	74.1473081720389	mg/l	NA
-Rogers2008	NA	P8	1.0	MMF1000_D1, MMF1000_D2, TAC4_D1, TAC4_D2, RAP6	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_P8	24.0	hr	67.4505036690916	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	0.5	hr	63.3333333333333	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	1.0	hr	67.7083333333332	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	2.0	hr	68.7499999999999	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	3.0	hr	68.1249999999999	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	4.0	hr	59.9999999999999	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	6.0	hr	44.1666666666666	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	8.0	hr	43.9583333333333	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	12.0	hr	35.6249999999999	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	12.5	hr	54.0004846753312	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	13.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	14.0	hr	50.2404244735532	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	15.0	hr	68.3092483705979	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	16.0	hr	55.1936788133106	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	18.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	20.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST2	1.0	MMF2000	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST2	24.0	hr	42.5749014706068	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	0.5	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	1.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	2.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	3.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	4.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	6.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	8.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	12.0	hr	45.625	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	12.5	hr	61.90005484484	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	13.0	hr	70.4061069091743	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	14.0	hr	67.8928102240984	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	15.0	hr	61.0142469038173	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	16.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	18.0	hr	47.6722829483565	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	20.0	hr	NA	mg/l	NA
-Rogers2008	NA	PST3	1.0	MMF1500, TAC4_D1, TAC4_D2	concentration	mycophenolic acid	blood	LC MS/MS	MPAG_PST3	24.0	hr	49.0198079155133	mg/l	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Rogers2008	PRE_ALL	NA	3	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	12.0	hr	NA	907.4	NA	231.3	133.54111726356047	0.25490412166629933	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PRE_ALL	NA	3	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	907.4	NA	231.3	133.54111726356047	0.25490412166629933	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC0-12:dose of the Fig. 4A table, per g mycophenolate mofetil (MMF 1 g).
+Rogers2008	PRE_ALL	NA	3	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	67.2	NA	16.6	9.584014468547789	0.24702380952380953	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	NA	3	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_PRE_ALL	NA	NA	NA	6.7	NA	2.3	1.3279056191361391	0.34328358208955223	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	12.0	hr	980.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	980.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC0-12:dose of the Fig. 4A table, per g mycophenolate mofetil (MMF 1 g).
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	76.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P6	NA	NA	8.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	concentration_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_RAP6_TAC4_D1_P6	12.0	hr	39.339	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	12.0	hr	648.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	648.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC0-12:dose of the Fig. 4A table, per g mycophenolate mofetil (MMF 1 g).
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	48.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P7	NA	NA	8.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	concentration_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_RAP6_TAC4_D1_P7	12.0	hr	21.243	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	12.0	hr	1093.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	auc_per_dose	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	1093.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC0-12:dose of the Fig. 4A table, per g mycophenolate mofetil (MMF 1 g).
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	77.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8	NA	NA	4.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_RAP6_TAC4_D1_P8	12.0	hr	319.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	auc_per_dose	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_RAP6_TAC4_D1_P8	NA	NA	319.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l/g	First dose; AUC0-12:dose of the Fig. 4A table, per g mycophenolate mofetil (MMF 1 g).
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_RAP6_TAC4_D1_P8	NA	NA	35.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000_D1_RAP6_TAC4_D1_P8	NA	NA	6.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PST_ALL	NA	2	MMF750SS_D1,MMF750SS_D2,MMF1000SS_D1,MMF1000SS_D2,PRED5,PRED7_5,TAC4SS_D1,TAC4SS_D2	auc_end	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_MMF1000SS_D1_MMF1000SS_D2_PRED5_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST_ALL	12.0	hr	NA	903.9	NA	42.5	30.052038200428267	0.04701847549507689	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PST_ALL	NA	2	MMF750SS_D1,MMF750SS_D2,MMF1000SS_D1,MMF1000SS_D2,PRED5,PRED7_5,TAC4SS_D1,TAC4SS_D2	auc_per_dose	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_MMF1000SS_D1_MMF1000SS_D2_PRED5_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST_ALL	NA	NA	NA	1059.6	NA	262.7	185.756951417706	0.24792374480936202	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC/Dose (G) of the Fig. 4B table: AUC0-12 per g mycophenolate mofetil.
+Rogers2008	PST_ALL	NA	2	MMF750SS_D1,MMF750SS_D2,MMF1000SS_D1,MMF1000SS_D2,PRED5,PRED7_5,TAC4SS_D1,TAC4SS_D2	cmax	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_MMF1000SS_D1_MMF1000SS_D2_PRED5_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST_ALL	NA	NA	NA	69.8	NA	1.7	1.2020815280171306	0.024355300859598854	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	NA	2	MMF750SS_D1,MMF750SS_D2,MMF1000SS_D1,MMF1000SS_D2,PRED5,PRED7_5,TAC4SS_D1,TAC4SS_D2	tmax	sample mean	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_MMF1000SS_D1_MMF1000SS_D2_PRED5_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST_ALL	NA	NA	NA	2.5	NA	0.7	0.4949747468305832	0.27999999999999997	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_MMF1000SS_D2_PRED5_PST2	12.0	hr	873.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	auc_per_dose	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_MMF1000SS_D2_PRED5_PST2	NA	NA	873.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC/Dose (G) of the Fig. 4B table: AUC0-12 per g mycophenolate mofetil.
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_MMF1000SS_D2_PRED5_PST2	NA	NA	68.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_MMF1000SS_D2_PRED5_PST2	NA	NA	3.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_PRED5_PST2	12.0	hr	613.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_PRED5_PST2	NA	NA	68.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF1000SS_D1_PRED5_PST2	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	auc_end	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_end_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST3	12.0	hr	934.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	auc_per_dose	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	auc_per_dose_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST3	NA	NA	1245.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr*mg/l/g	Second dose; AUC/Dose (G) of the Fig. 4B table: AUC0-12 per g mycophenolate mofetil. MMF 750 mg (934.0/0.75 g).
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	cmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	cmax_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST3	NA	NA	71.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	tmax	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	tmax_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_MMF750SS_D2_PRED7_5_TAC4SS_D1_TAC4SS_D2_PST3	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,PRED7_5,TAC4SS_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	concentration_mycophenolic_acid_glucuronide_plasma_MMF750SS_D1_PRED7_5_TAC4SS_D1_PST3	12.0	hr	45.992	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P6_dose2	13.0	hr	39.255	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P6_dose2	14.0	hr	36.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P6_dose2	15.0	hr	57.492	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P6_dose2	18.0	hr	64.993	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P6_dose2	20.0	hr	76.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P6	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P6_dose2	24.0	hr	70.332	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P7_dose2	13.0	hr	42.009	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P7_dose2	14.0	hr	42.823	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P7_dose2	15.0	hr	41.839	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P7_dose2	18.0	hr	46.588	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P7_dose2	20.0	hr	47.994	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P7	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P7_dose2	24.0	hr	40.322	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	0.0	hr	0.084	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	0.5	hr	0.506	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	1.0	hr	3.821	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	2.0	hr	15.174	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	3.0	hr	25.093	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	4.0	hr	30.572	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	6.0	hr	35.011	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	8.0	hr	31.837	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,RAP6,TAC4_D1	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose1	12.0	hr	32.089	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	12.5	hr	43.835	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	13.0	hr	61.087	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	14.0	hr	65.752	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	15.0	hr	70.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	16.0	hr	76.991	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	18.0	hr	75.671	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	20.0	hr	74.491	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PRE_ALL	P8	1	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_P8_dose2	24.0	hr	67.663	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	0.0	hr	49.575	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	0.5	hr	63.091	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	1.0	hr	67.493	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	2.0	hr	68.566	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	3.0	hr	67.832	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	4.0	hr	59.988	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	6.0	hr	44.158	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	8.0	hr	44.158	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose1	12.0	hr	35.667	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose2	12.5	hr	45.091	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose2	13.0	hr	54.007	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose2	14.0	hr	50.677	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose2	15.0	hr	68.566	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose2	16.0	hr	55.333	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST2	1	MMF1000SS_D1,MMF1000SS_D2,PRED5	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST2_dose2	24.0	hr	42.832	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	12.5	hr	47.996	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	13.0	hr	62.669	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	14.0	hr	70.992	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	15.0	hr	68.509	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	16.0	hr	61.822	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	18.0	hr	48.504	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Rogers2008	PST_ALL	PST3	1	MMF750SS_D1,MMF750SS_D2,PRED7_5,TAC4SS_D1,TAC4SS_D2	concentration	NA	NA	mycophenolic acid glucuronide	plasma	HPLC	MPAG_PST3_dose2	24.0	hr	49.661	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA

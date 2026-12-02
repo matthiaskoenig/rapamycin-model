@@ -1,0 +1,19 @@
+{
+  "study": "Zimmerman2005",
+  "collected": "2025-09-11",
+  "dating": "git",
+  "dating_commit": "34e5c072169e93cac2c15a962e9b0a4f56e1adc6",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01085",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Zimmerman2005_Tab2.tsv": "f9070a9f010124c2a184a7fff00c89874b09b2b38304a95f3d629be6d1665f9c",
+    ".Zimmerman2005_TabGroups.tsv": "f096d66f88c2867dfd92204d65ad8987c76e140d3ef9846cbba06c3f1a7dffa4",
+    ".Zimmerman2005_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Zimmerman2005_TabInterventions.tsv": "17db4a77059102879a943f64ae603637df798eeca427ce867dd4a0e78d1a3530"
+  },
+  "versions": {}
+}

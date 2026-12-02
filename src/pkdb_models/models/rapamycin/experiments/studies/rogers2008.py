@@ -33,6 +33,9 @@ class Rogers2008(RapamycinSimulationExperiment):
     Roux-en-Y gastric bypass (P5 to P8, individual whole blood profiles; P5
     lost the intravenous access at about 13.5 h). The gastric bypass is not
     represented in the model.
+
+    The study reports no sex of its four patients; it runs on the male
+    build of the model (D18).
     """
 
     groups: ClassVar[list[str]] = ["P5", "P6", "P7", "P8"]
@@ -75,7 +78,7 @@ class Rogers2008(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("value", 1 / self.Mr.rap)
+                    dset.unit_conversion("value", 1 / self.Mr["rap"])
 
                 dsets[label] = dset
 
@@ -98,7 +101,7 @@ class Rogers2008(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(6, "mg"),
                     # end stage renal disease, dialysis dependent
-                    "KI__f_renal_function": Q(
+                    "f_renal_function": Q(
                         self.renal_map["End stage renal disease"],
                         "dimensionless",
                     ),
@@ -126,7 +129,7 @@ class Rogers2008(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{group}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -159,7 +162,7 @@ class Rogers2008(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{group}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=group,
                 color=self.colors[group],
             )

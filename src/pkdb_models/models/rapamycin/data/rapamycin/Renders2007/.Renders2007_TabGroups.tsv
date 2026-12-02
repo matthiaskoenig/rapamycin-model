@@ -1,19 +1,80 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Renders2007	all	154.0	NA	species	154.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	There was a lot of data about it, I kinda didn't know how to approach this, so i focused on the part of the patients that the data that we need is based on
-Renders2007	all	154.0	NA	healthy	154.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	all	154.0	NA	sex	97.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	all	154.0	NA	sex	57.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	all	154.0	NA	ethnicity	154.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	TAC	16.0	all	sex	9.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	TAC	16.0	all	sex	7.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	TAC	16.0	all	age	16.0	NA	NA	55.6	NA	12.4	NA	NA	NA	years	do we consider this?
-Renders2007	TAC	16.0	all	albumin measurement	16.0	NA	NA	4.28	NA	0.33	NA	NA	NA	g/dl	NA
-Renders2007	RAP	10.0	all	sex	8.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	RAP	10.0	all	sex	2.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	RAP	10.0	all	age	10.0	NA	NA	52.9	NA	9.63	NA	NA	NA	years	NA
-Renders2007	RAP	10.0	all	albumin measurement	10.0	NA	NA	3.81	NA	0.22	NA	NA	NA	g/dl	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	cyp3a5 genotype	1.0	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	TAC1_1_1_3	7.0	TAC	cyp3a5 genotype	6.0	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	TAC3_3	9.0	TAC	cyp3a5 genotype	9.0	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	RAP1_3	3.0	RAP	cyp3a5 genotype	3.0	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
-Renders2007	RAP3_3	7.0	RAP	cyp3a5 genotype	7.0	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	all	154	NA	sex	57	NA	F	NA	NA	NA	NA	NA	NA	NA	Sum of the tacrolimus (52) and sirolimus (5) cohorts of Table 1.
+Renders2007	all	154	NA	sex	97	NA	M	NA	NA	NA	NA	NA	NA	NA	Sum of the tacrolimus (82) and sirolimus (15) cohorts of Table 1.
+Renders2007	all	154	NA	ethnicity	154	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	"Discussion: ""our study with Caucasian patients""."
+Renders2007	all	154	NA	healthy	154	NA	N	NA	NA	NA	NA	NA	NA	NA	Stable kidney transplant recipients.
+Renders2007	all	154	NA	medical procedure	154	NA	kidney transplantation	NA	NA	NA	NA	NA	NA	NA	Stable kidney transplant recipients (Methods: 154 patients undergoing renal transplantation).
+Renders2007	all	154	NA	medication	96	mycophenolate mofetil	Y	NA	NA	NA	NA	NA	NA	NA	500-1000 mg/day; 29 with mycophenolate mofetil alone and 67 with mycophenolate mofetil and prednisolone (Methods).
+Renders2007	all	154	NA	medication	113	prednisolone	Y	NA	NA	NA	NA	NA	NA	NA	5-10 mg/day; 46 with prednisolone alone and 67 with prednisolone and mycophenolate mofetil (Methods).
+Renders2007	all	154	NA	species	154	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort	20	all	age	20	NA	NA	54.1	NA	11.1	NA	NA	NA	yr	NA
+Renders2007	RAPcohort	20	all	cyp3a5 genotype	4	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort	20	all	cyp3a5 genotype	16	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort	20	all	sex	5	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort	20	all	sex	15	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAP	10	RAPcohort	age	10	NA	NA	52.9	NA	9.63	NA	NA	NA	yr	NA
+Renders2007	RAP	10	RAPcohort	albumin measurement	10	NA	NA	3.81	NA	0.22	NA	NA	NA	g/dl	NA
+Renders2007	RAP	10	RAPcohort	cyp3a5 genotype	3	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAP	10	RAPcohort	cyp3a5 genotype	7	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAP	10	RAPcohort	medication duration	10	rapamycin	NA	19.5	NA	9.9	NA	NA	NA	month	Footnote b of Table 4: exposition to sirolimus approximately 19.5 +- 9.9 months.
+Renders2007	RAP	10	RAPcohort	sex	2	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAP	10	RAPcohort	sex	8	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAP	10	RAPcohort	time since medical procedure	10	NA	NA	117.0	NA	54.2	NA	NA	NA	month	Time since kidney transplantation (Table 4).
+Renders2007	RAP1_3	3	RAP	cyp3a5 genotype	3	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAP3_3	7	RAP	cyp3a5 genotype	7	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCB1_2677GG	6	RAPcohort	ABCB1 genotype	6	NA	G2677T/A G/G	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCB1_2677GT	12	RAPcohort	ABCB1 genotype	12	NA	G2677T/A G/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCB1_2677TT	2	RAPcohort	ABCB1 genotype	2	NA	G2677T/A T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCB1_3435CC	3	RAPcohort	ABCB1 genotype	3	NA	C3435T C/C	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCB1_3435CT	11	RAPcohort	ABCB1 genotype	11	NA	C3435T C/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCB1_3435TT	6	RAPcohort	ABCB1 genotype	6	NA	C3435T T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_24CC	9	RAPcohort	ABCC2 genotype	9	NA	-24 C/C	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_24CT	9	RAPcohort	ABCC2 genotype	9	NA	-24 C/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_24TT	2	RAPcohort	ABCC2 genotype	2	NA	-24 T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_1249AA	2	RAPcohort	ABCC2 genotype	2	NA	G1249A A/A	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_1249GA	8	RAPcohort	ABCC2 genotype	8	NA	G1249A G/A	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_1249GG	10	RAPcohort	ABCC2 genotype	10	NA	G1249A G/G	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_3972CC	10	RAPcohort	ABCC2 genotype	10	NA	C3972T C/C	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_3972CT	8	RAPcohort	ABCC2 genotype	8	NA	C3972T C/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_ABCC2_3972TT	2	RAPcohort	ABCC2 genotype	2	NA	C3972T T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_CYP3A5_1_3	4	RAPcohort	cyp3a5 genotype	4	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	RAPcohort_CYP3A5_3_3	16	RAPcohort	cyp3a5 genotype	16	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort	134	all	age	134	NA	NA	50.4	NA	11.6	NA	NA	NA	yr	NA
+Renders2007	TACcohort	134	all	cyp3a5 genotype	3	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort	134	all	cyp3a5 genotype	15	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort	134	all	cyp3a5 genotype	116	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort	134	all	sex	52	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort	134	all	sex	82	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC	16	TACcohort	age	16	NA	NA	55.6	NA	12.4	NA	NA	NA	yr	NA
+Renders2007	TAC	16	TACcohort	albumin measurement	16	NA	NA	4.28	NA	0.33	NA	NA	NA	g/dl	NA
+Renders2007	TAC	16	TACcohort	cyp3a5 genotype	1	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC	16	TACcohort	cyp3a5 genotype	6	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC	16	TACcohort	cyp3a5 genotype	9	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC	16	TACcohort	sex	7	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC	16	TACcohort	sex	9	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC	16	TACcohort	time since medical procedure	16	NA	NA	25.8	NA	9.6	NA	NA	NA	month	Time since kidney transplantation (Table 4).
+Renders2007	TAC1_1_1_3	7	TAC	cyp3a5 genotype	1	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC1_1_1_3	7	TAC	cyp3a5 genotype	6	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TAC3_3	9	TAC	cyp3a5 genotype	9	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCB1_2677GG	47	TACcohort	ABCB1 genotype	47	NA	G2677T/A G/G	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCB1_2677GT	69	TACcohort	ABCB1 genotype	69	NA	G2677T/A G/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCB1_2677TT	18	TACcohort	ABCB1 genotype	18	NA	G2677T/A T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCB1_3435CC	30	TACcohort	ABCB1 genotype	30	NA	C3435T C/C	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCB1_3435CT	72	TACcohort	ABCB1 genotype	72	NA	C3435T C/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCB1_3435TT	32	TACcohort	ABCB1 genotype	32	NA	C3435T T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_24CC	51	TACcohort	ABCC2 genotype	51	NA	-24 C/C	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_24CT	70	TACcohort	ABCC2 genotype	70	NA	-24 C/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_24TT	13	TACcohort	ABCC2 genotype	13	NA	-24 T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_1249AA	7	TACcohort	ABCC2 genotype	7	NA	G1249A A/A	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_1249GA	38	TACcohort	ABCC2 genotype	38	NA	G1249A G/A	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_1249GG	89	TACcohort	ABCC2 genotype	89	NA	G1249A G/G	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_3972CC	65	TACcohort	ABCC2 genotype	65	NA	C3972T C/C	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_3972CT	49	TACcohort	ABCC2 genotype	49	NA	C3972T C/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_ABCC2_3972TT	20	TACcohort	ABCC2 genotype	20	NA	C3972T T/T	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_CYP3A5_1_1	3	TACcohort	cyp3a5 genotype	3	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_CYP3A5_1_3	15	TACcohort	cyp3a5 genotype	15	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_CYP3A5_3_3	116	TACcohort	cyp3a5 genotype	116	NA	*3/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_CYP3A5_3_3	116	TACcohort	concentration	116	creatinine	NA	NA	1.54	NA	NA	NA	NA	mg/dl	"Serum creatinine of CYP3A5 non-expressors, reported as median without dispersion (Results: ""1.78 vs 1.54 mg/dl, P=0.083"")."
+Renders2007	TACcohort_CYP3A5exp	18	TACcohort	cyp3a5 genotype	3	NA	*1/*1	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_CYP3A5exp	18	TACcohort	cyp3a5 genotype	15	NA	*1/*3	NA	NA	NA	NA	NA	NA	NA	NA
+Renders2007	TACcohort_CYP3A5exp	18	TACcohort	concentration	18	creatinine	NA	NA	1.78	NA	NA	NA	NA	mg/dl	"Serum creatinine of CYP3A5 expressors, reported as median without dispersion (Results: ""1.78 vs 1.54 mg/dl, P=0.083"")."

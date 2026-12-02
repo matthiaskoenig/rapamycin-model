@@ -1,3 +1,5 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Bottiger2001	RAP10	0	NA	hr	oral	single dose	dosing	solution	rapamycin	10	mg	NA
-Bottiger2001	DIL120	0	NA	hr	oral	single dose	dosing	solution	diltiazem	120	mg	In the diltiazem alone and the diltiazem plus sirolimus treatment groups, the subjects received two 60-mg strength Cardizem tablets (Pharmacia and Upjohn, Stockholm, Sweden) at approximately 7:00 AM on study day 1
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Bottiger2001	DIL120	0.0	NA	hr	NA	NA	oral	single dose	dosing	tablet	diltiazem	120.0	mg	Two 60-mg Cardizem tablets with 240 ml water at about 7:00 AM after an overnight fast (Methods). Diltiazem alone; in the combination period the diltiazem rows (Fig3, Table II) use DIL120 with RAP10_1H_AFTER, times relative to the diltiazem dose.
+Bottiger2001	DIL120_1H_BEFORE	-1.0	NA	hr	NA	NA	oral	single dose	dosing	tablet	diltiazem	120.0	mg	Diltiazem 120 mg of the combination period, taken about 1 h before sirolimus (7:00 vs 8:00 AM, Methods); time relative to the sirolimus dose.
+Bottiger2001	RAP10	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	10.0	mg	Sirolimus oral solution with 240 ml water at about 8:00 AM after an overnight fast (Methods). Sirolimus alone; in the combination period the sirolimus rows (Fig1, Fig2, Table I) use RAP10 with DIL120_1H_BEFORE, times relative to the sirolimus dose.
+Bottiger2001	RAP10_1H_AFTER	1.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	10.0	mg	Sirolimus 10 mg of the combination period, taken about 1 h after diltiazem (8:00 vs 7:00 AM, Methods); time relative to the diltiazem dose.

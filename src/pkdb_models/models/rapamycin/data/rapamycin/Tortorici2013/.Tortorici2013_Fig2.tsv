@@ -1,49 +1,46 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	0.33	hr	NA	1.91213861068681	NA	1.1448341708847647	0.2203234389126003	ng/ml	only 3 SE readable
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	0.67	hr	NA	6.00924264322918	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	1.0	hr	NA	7.49935100265124	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	2.0	hr	NA	7.02914543569248	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	3.0	hr	NA	5.90771365915411	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	5.0	hr	NA	4.54417208362139	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	8.0	hr	NA	3.519250837225	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	12.0	hr	NA	3.07077359595344	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	24.0	hr	NA	2.56333037955615	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	36.0	hr	NA	2.16911018760437	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	48.0	hr	NA	2.0055810605253	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	72.0	hr	NA	1.51145488310609	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	96.0	hr	NA	1.21113135438881	NA	0.4209769982470583	0.08101706108685991	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	120.0	hr	NA	0.977118932635558	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_TAC10	144.0	hr	NA	0.754158830983832	NA	0.2479139920346921	0.04771107001236807	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	0.33	hr	NA	2.4690160766003	NA	NA	NA	ng/ml	no SE
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	0.67	hr	NA	6.26008842767914	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	1.0	hr	NA	7.27282496204977	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	2.0	hr	NA	6.81682246483856	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	3.0	hr	NA	5.82772694373693	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	5.0	hr	NA	4.27379491625228	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	8.0	hr	NA	3.32115536086311	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	12.0	hr	NA	2.97801754492597	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	24.0	hr	NA	2.59851260061236	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	36.0	hr	NA	2.08930068781849	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	48.0	hr	NA	1.92521613274233	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	72.0	hr	NA	1.48591814114577	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	96.0	hr	NA	1.18258079862532	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	120.0	hr	NA	0.934774034037068	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10	144.0	hr	NA	0.749036014600869	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	0.0	hr	NA	NA	NA	NA	NA	ng/ml	no SE
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	0.33	hr	NA	2.76290478369414	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	0.67	hr	NA	6.02975687104196	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	1.0	hr	NA	7.0772192541662	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	2.0	hr	NA	6.88687444464828	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	3.0	hr	NA	5.90771365915411	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	5.0	hr	NA	4.317713882417	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	8.0	hr	NA	3.29859556524181	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	12.0	hr	NA	2.81998164851812	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	24.0	hr	NA	2.48590220191398	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	36.0	hr	NA	2.11077105034508	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	48.0	hr	NA	1.91866622978927	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	72.0	hr	NA	1.46081285446556	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	96.0	hr	NA	1.14295785562972	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	120.0	hr	NA	0.885167928572871	NA	NA	NA	ng/ml	NA
-Tortorici2013	NA	all	27.0	RAP15, TAC10_4H	concentration	fujimycin	blood	LC MS/MS	fujimycin_RAP15_TAC10_4H	144.0	hr	NA	0.70446854836974	NA	NA	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	0.33	hr	NA	3.669	NA	4.67134102801326	0.8989999999999996	1.2731918855310058	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	0.67	hr	NA	35.97	NA	18.186533479473212	3.5	0.505602821225277	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	1.0	hr	NA	56.12	NA	18.965956342879238	3.6500000000000057	0.3379536055395445	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	2.0	hr	NA	49.55	NA	14.964918977395113	2.8800000000000026	0.30201652830262593	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	3.0	hr	NA	34.39	NA	12.574688862950058	2.4200000000000017	0.3656495743806356	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	5.0	hr	NA	20.42	NA	9.560920457780202	1.8399999999999999	0.46821353857885417	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	8.0	hr	NA	12.41	NA	4.520652607754766	0.8699999999999992	0.3642749885378538	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	12.0	hr	NA	9.42	NA	3.1696529778510425	0.6099999999999994	0.33648120783981345	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	24.0	hr	NA	6.527	NA	2.753960784034516	0.5300000000000002	0.421933627092771	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	36.0	hr	NA	4.683	NA	1.8862033294425096	0.36300000000000043	0.40277670925528714	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	48.0	hr	NA	3.98	NA	1.678357232534242	0.32299999999999995	0.4216977971191563	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	72.0	hr	NA	2.32	NA	1.0028574175823803	0.19300000000000006	0.43226612826826744	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	96.0	hr	NA	1.48	NA	1.03403433211862	0.19900000000000007	0.6986718460260947	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	120.0	hr	NA	0.9594	NA	0.46037910465180765	0.08860000000000001	0.4798614807711149	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10	144.0	hr	NA	0.5696	NA	0.39802527557932804	0.0766	0.6987803293176406	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	0.33	hr	NA	6.017	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	0.67	hr	NA	38.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	1.0	hr	NA	51.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	2.0	hr	NA	45.75	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	3.0	hr	NA	33.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	5.0	hr	NA	18.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	8.0	hr	NA	10.97	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	12.0	hr	NA	8.597	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	24.0	hr	NA	6.581	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	36.0	hr	NA	4.367	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	48.0	hr	NA	3.699	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	72.0	hr	NA	2.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	96.0	hr	NA	1.359	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	120.0	hr	NA	0.8597	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15	144.0	hr	NA	0.5501	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	0.33	hr	NA	7.642	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	0.67	hr	NA	36.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	1.0	hr	NA	50.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	2.0	hr	NA	47.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	3.0	hr	NA	35.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	5.0	hr	NA	18.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	8.0	hr	NA	10.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	12.0	hr	NA	8.006	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	24.0	hr	NA	6.158	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	36.0	hr	NA	4.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	48.0	hr	NA	3.693	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	72.0	hr	NA	2.139	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	96.0	hr	NA	1.319	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	120.0	hr	NA	0.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	concentration	sample mean	NA	fujimycin	blood	LC MS/MS	fujimycin_TAC10_RAP15_4H	144.0	hr	NA	0.4996	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA

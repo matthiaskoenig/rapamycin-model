@@ -1,73 +1,67 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	1.0	hr	NA	52.5401062232469	NA	17.691480508376	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	2.0	hr	NA	72.9412712977254	NA	23.5576080552378	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	3.0	hr	NA	88.6175988600251	NA	28.6205412052623	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	4.0	hr	NA	99.1726875890025	NA	30.6369136543198	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	5.0	hr	NA	87.6473208083079	NA	21.2145182554145	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	7.0	hr	NA	50.3148356304782	NA	14.4561643015955	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	9.0	hr	NA	33.3493441984172	NA	9.5821075908636	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	11.0	hr	NA	22.3313993926975	NA	7.212300318579	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	13.0	hr	NA	15.7415041624422	NA	4.2900766481198	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	16.0	hr	NA	9.90757173004352	NA	3.46963550403849	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120	25.0	hr	NA	3.68642029854932	NA	1.81400957612027	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	1.0	hr	NA	47.904052665917	NA	31.3089063912345	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	2.0	hr	NA	85.0820239253398	NA	33.0811219406352	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	3.0	hr	NA	92.3316310442828	NA	35.8998740819092	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	4.0	hr	NA	99.1726875890025	NA	41.4163894214735	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	5.0	hr	NA	87.6473208083079	NA	26.8100663987821	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	7.0	hr	NA	56.3296116249122	NA	15.7346483459361	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	9.0	hr	NA	36.5768236537347	NA	11.1875874134382	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	11.0	hr	NA	24.4925853014699	NA	6.5215852846247	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	13.0	hr	NA	17.2649338580248	NA	5.2807471351921	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	16.0	hr	NA	11.2062114373752	NA	4.5177031868058	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	diltiazem	plasma	LC MS/MS	diltiazem_DIL120_RAP10	25.0	hr	NA	4.30000868451839	NA	2.66590436270256	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	1.0	hr	NA	16.6431732137208	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	2.0	hr	NA	24.8268683247484	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	3.0	hr	NA	30.7881685480188	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	4.0	hr	NA	31.7391214900294	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	5.0	hr	NA	32.0546237413572	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	7.0	hr	NA	26.6274514668296	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	9.0	hr	NA	20.79870111767	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	11.0	hr	NA	16.5822937130985	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	13.0	hr	NA	13.2210662082752	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	16.0	hr	NA	9.22069802913073	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120	25.0	hr	NA	4.25609879446844	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	1.0	hr	NA	13.1434867327053	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	2.0	hr	NA	27.2295604730935	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	3.0	hr	NA	30.4737726490872	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	4.0	hr	NA	32.7316424545426	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	5.0	hr	NA	32.3853291765565	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	7.0	hr	NA	26.6274514668296	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	9.0	hr	NA	21.0132799428716	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	11.0	hr	NA	17.455789993424	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	13.0	hr	NA	13.9172888624974	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	16.0	hr	NA	9.2209843935171	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desmethyldiltiazem	plasma	LC MS/MS	desmethyldiltiazem_DIL120_RAP10	25.0	hr	NA	4.96450765138866	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	1.0	hr	NA	2.18081186551174	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	2.0	hr	NA	3.95365729871426	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	3.0	hr	NA	5.37749019346883	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	4.0	hr	NA	6.73729690049697	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	5.0	hr	NA	7.23647825940483	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	7.0	hr	NA	6.52580334002399	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	9.0	hr	NA	5.88501326097997	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	11.0	hr	NA	4.83870039220811	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	13.0	hr	NA	4.06105405214516	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	16.0	hr	NA	2.83227937179306	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120	25.0	hr	NA	1.37617020738324	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	1.0	hr	NA	1.83163297256656	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	2.0	hr	NA	3.95365729871426	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	3.0	hr	NA	5.16118109740732	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	4.0	hr	NA	6.46628969267082	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	5.0	hr	NA	6.94549937251618	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	7.0	hr	NA	6.45916456597227	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	9.0	hr	NA	5.70656211707319	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	11.0	hr	NA	4.83870039220811	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	13.0	hr	NA	3.89769849044774	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	16.0	hr	NA	2.92084819543696	NA	NA	NA	ng/ml	NA
-Bottiger2001	NA	all	18.0	DIL120, RAP10	concentration	desacetyldiltiazem	plasma	LC MS/MS	desacetyldiltiazem_DIL120_RAP10	25.0	hr	NA	1.62178869140793	NA	NA	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	1.0	hr	NA	2.174	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	2.0	hr	NA	3.891	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	3.0	hr	NA	5.417	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	4.0	hr	NA	6.779	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	5.0	hr	NA	7.305	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	7.0	hr	NA	6.461	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	9.0	hr	NA	5.932	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	11.0	hr	NA	4.791	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	13.0	hr	NA	4.082	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	16.0	hr	NA	2.824	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120	25.0	hr	NA	1.396	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	1.0	hr	NA	1.823	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	2.0	hr	NA	3.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	3.0	hr	NA	5.136	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	4.0	hr	NA	6.426	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	5.0	hr	NA	6.925	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	7.0	hr	NA	6.426	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	9.0	hr	NA	5.654	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	11.0	hr	NA	4.921	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	13.0	hr	NA	3.891	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	16.0	hr	NA	2.979	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desacetyldiltiazem	plasma	HPLC	desacetyldiltiazem_DIL120_RAP10	25.0	hr	NA	1.639	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	1.0	hr	NA	16.62	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	2.0	hr	NA	24.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	3.0	hr	NA	30.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	4.0	hr	NA	31.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	5.0	hr	NA	32.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	7.0	hr	NA	26.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	9.0	hr	NA	20.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	11.0	hr	NA	16.62	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	13.0	hr	NA	13.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	16.0	hr	NA	9.044	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120	25.0	hr	NA	4.329	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	1.0	hr	NA	13.14	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	2.0	hr	NA	27.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	3.0	hr	NA	30.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	4.0	hr	NA	33.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	5.0	hr	NA	32.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	7.0	hr	NA	26.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	9.0	hr	NA	20.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	11.0	hr	NA	17.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	13.0	hr	NA	14.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	16.0	hr	NA	9.044	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	desmethyldiltiazem	plasma	HPLC	desmethyldiltiazem_DIL120_RAP10	25.0	hr	NA	5.081	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	1.0	hr	NA	52.93	NA	18.21	4.292138161802344	0.3440392971849613	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	2.0	hr	NA	72.53	NA	23.009999999999998	5.423509011700819	0.31724803529573964	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	3.0	hr	NA	88.84	NA	28.990000000000002	6.833008528866006	0.32631697433588475	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	4.0	hr	NA	99.38	NA	30.61999999999999	7.217203213310693	0.3081102837593076	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	5.0	hr	NA	87.9	NA	21.66000000000001	5.105310960166876	0.24641638225255982	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	7.0	hr	NA	50.45	NA	14.410000000000004	3.3964695722993845	0.28562933597621415	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	9.0	hr	NA	33.27	NA	9.310000000000002	2.1943880442822534	0.27983168019236554	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	11.0	hr	NA	22.41	NA	7.27	1.7135554330754001	0.3244087460954931	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	13.0	hr	NA	15.76	NA	4.34	1.0229478101165388	0.2753807106598985	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	16.0	hr	NA	9.956	NA	3.4779999999999998	0.8197724616556041	0.3493370831659301	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120	25.0	hr	NA	3.728	NA	1.8460000000000003	0.43510637269012237	0.49517167381974253	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	1.0	hr	NA	48.08	NA	31.980000000000004	7.537758287448598	0.6651414309484194	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	2.0	hr	NA	84.22	NA	33.980000000000004	8.00916280823963	0.4034671099501307	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	3.0	hr	NA	93.71	NA	34.39	8.105800735001791	0.36698324618503897	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	4.0	hr	NA	97.8	NA	42.8	10.088056744928078	0.4376278118609407	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	5.0	hr	NA	88.37	NA	26.129999999999995	6.158900064134828	0.295688582097997	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	7.0	hr	NA	56.13	NA	16.4	3.86551707048646	0.29217887047924457	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	9.0	hr	NA	36.82	NA	11.259999999999998	2.654007452053508	0.30581205866376965	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	11.0	hr	NA	24.54	NA	6.580000000000002	1.5509208734024948	0.2681336593317034	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	13.0	hr	NA	17.44	NA	5.209999999999997	1.228008776660637	0.29873853211009155	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	16.0	hr	NA	11.26	NA	4.540000000000001	1.0700882621956422	0.40319715808170525	NA	NA	NA	NA	NA	ng/ml	NA
+Bottiger2001	all	NA	18	DIL120,RAP10_1H_AFTER	concentration	sample mean	NA	diltiazem	plasma	HPLC	diltiazem_DIL120_RAP10	25.0	hr	NA	4.399	NA	2.5999999999999996	0.6128258770283411	0.5910434189588541	NA	NA	NA	NA	NA	ng/ml	NA

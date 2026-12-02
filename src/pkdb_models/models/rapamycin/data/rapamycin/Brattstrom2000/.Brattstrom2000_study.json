@@ -1,0 +1,23 @@
+{
+  "study": "Brattstrom2000",
+  "collected": "2025-08-08",
+  "dating": "git",
+  "dating_commit": "bb41aa0e4a2cf5d14b6f35aa9dbbc579089ea2b9",
+  "updated": "2026-10-25",
+  "released": "2025-07-22",
+  "pkdb_id": "PKDB01003",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Brattstrom2000_Fig1.tsv": "65f524c5e6e917b3c712b26ceb3892f787fc90f4793654ebf2e162ce0c6db3c3",
+    ".Brattstrom2000_Fig2.tsv": "7b5efacc9a5d9176f01f26b675a6cbffe9987ca64a8832e634fbc34e20e17016",
+    ".Brattstrom2000_Fig3.tsv": "8f13a75ea3cde45d535c7228db17ac14f7175295a707598449c7ec7b2dbe8fbf",
+    ".Brattstrom2000_Tab3.tsv": "ef155ee0225e835abcaf00cfd0e58dc67c80c75b37f712c567589bce59eca06f",
+    ".Brattstrom2000_Tab4.tsv": "d4aa410e4a7470ed087240da6b0f67e90a4f111a3477f2c64e87e16edb8d6864",
+    ".Brattstrom2000_TabGroups.tsv": "a23068237396e50741be84922fe768ec13b6e9ffdb53166a1647fd1dda79e6b2",
+    ".Brattstrom2000_TabIndividuals.tsv": "ea2ae0c5b8c67880d6a708921c0a0698df63927a0b35dc1c6483889c6dac222f",
+    ".Brattstrom2000_TabInterventions.tsv": "f58c69ab18d1fe733be209d06e1900405e4054f7e0752e2e5dd1a80ab2f46b4f"
+  },
+  "versions": {}
+}

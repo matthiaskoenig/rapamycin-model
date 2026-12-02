@@ -1,9 +1,28 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Zimmerman2005	all	36	NA	species	36	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
-Zimmerman2005	all	36	NA	healthy	18	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
 Zimmerman2005	all	36	NA	healthy	18	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	all	36	NA	healthy	18	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	all	36	NA	overnight fast	36	NA	Y	NA	NA	NA	NA	NA	NA	NA	Fasted overnight for a minimum of 10 hours before sirolimus administration.
 Zimmerman2005	all	36	NA	sex	8	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
 Zimmerman2005	all	36	NA	sex	28	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Zimmerman2005	all	36	NA	overnight fast	36	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
-Zimmerman2005	all	36	NA	child-pugh score	13	NA	child-pugh class A	NA	NA	NA	NA	NA	NA	NA	NA
-Zimmerman2005	all	36	NA	child-pugh score	5	NA	child-pugh class B	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	all	36	NA	species	36	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI	18	all	child-pugh score	13	NA	child-pugh class A	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI	18	all	child-pugh score	5	NA	child-pugh class B	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI	18	all	disease	18	NA	liver disease	NA	NA	NA	NA	NA	NA	NA	Chronic liver disease, Child-Pugh grade A or B.
+Zimmerman2005	HI	18	all	healthy	18	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI	18	all	medical procedure	13	NA	liver biopsy	NA	NA	NA	NA	NA	NA	NA	Chronic liver disease was assessed by liver biopsy (13 subjects) and/or physical signs consistent with Child-Pugh classification; the distribution of the biopsies over the Child-Pugh grades is not reported.
+Zimmerman2005	HI	18	all	sex	4	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI	18	all	sex	14	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI	18	all	symptom	7	NA	ascites	NA	NA	NA	NA	NA	NA	NA	Ascites was observed by physical examination in 7 subjects with hepatic impairment (3 with Child-Pugh grade A, 4 with grade B impairment).
+Zimmerman2005	HI_A	13	HI	child-pugh score	13	NA	child-pugh class A	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI_A	13	HI	disease	13	NA	liver disease (mild)	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI_A	13	HI	medication	8	NA	N	NA	NA	NA	NA	NA	NA	NA	Only 5 subjects with hepatic impairment (all Child-Pugh grade A) received any concomitant therapy.
+Zimmerman2005	HI_A	13	HI	medication	5	NA	Y	NA	NA	NA	NA	NA	NA	NA	Only 5 subjects with hepatic impairment (all Child-Pugh grade A) received any concomitant therapy; none were agents known to interact with sirolimus.
+Zimmerman2005	HI_A	13	HI	symptom	3	NA	ascites	NA	NA	NA	NA	NA	NA	NA	Ascites was observed by physical examination in 7 subjects with hepatic impairment (3 with Child-Pugh grade A, 4 with grade B impairment).
+Zimmerman2005	HI_B	5	HI	child-pugh score	5	NA	child-pugh class B	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI_B	5	HI	disease	5	NA	liver disease (moderate)	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	HI_B	5	HI	medication	5	NA	N	NA	NA	NA	NA	NA	NA	NA	Only 5 subjects with hepatic impairment (all Child-Pugh grade A) received any concomitant therapy.
+Zimmerman2005	HI_B	5	HI	symptom	4	NA	ascites	NA	NA	NA	NA	NA	NA	NA	Ascites was observed by physical examination in 7 subjects with hepatic impairment (3 with Child-Pugh grade A, 4 with grade B impairment).
+Zimmerman2005	MC	18	all	healthy	18	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	MC	18	all	medication	18	NA	N	NA	NA	NA	NA	NA	NA	NA	Only 5 subjects with hepatic impairment (all Child-Pugh grade A) received any concomitant therapy.
+Zimmerman2005	MC	18	all	sex	4	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Zimmerman2005	MC	18	all	sex	14	NA	M	NA	NA	NA	NA	NA	NA	NA	NA

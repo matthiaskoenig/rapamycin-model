@@ -63,7 +63,7 @@ class Tortorici2013(RapamycinSimulationExperiment):
                     continue
                 dset = DataSet.from_df(df_label, self.ureg)
 
-                dset.unit_conversion("mean", 1 / self.Mr.rap)
+                dset.unit_conversion("mean", 1 / self.Mr["rap"])
                 dsets[label] = dset
 
         return dsets
@@ -104,7 +104,7 @@ class Tortorici2013(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -139,7 +139,7 @@ class Tortorici2013(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.names[intervention],
                 color=self.colors[intervention],
             )

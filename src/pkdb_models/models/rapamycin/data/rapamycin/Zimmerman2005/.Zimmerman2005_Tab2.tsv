@@ -1,31 +1,31 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Zimmerman2005	all	18.0	RAP15_H	cmax	rapamycin	blood	LC MS/MS	NA	NA	78.2	NA	NA	NA	18.3	NA	ng/ml	NA
-Zimmerman2005	all	18.0	RAP15_H	tmax	rapamycin	blood	LC MS/MS	NA	NA	0.82	NA	NA	NA	0.17	NA	hr	NA
-Zimmerman2005	all	18.0	RAP15_H	thalf	rapamycin	blood	LC MS/MS	NA	NA	78.9	NA	NA	NA	12.1	NA	hr	NA
-Zimmerman2005	all	18.0	RAP15_H	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	970.0	NA	NA	NA	272.0	NA	ng*hr/ml	NA
-Zimmerman2005	all	18.0	RAP15_H	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	215.0	NA	NA	NA	76.0	NA	ml/hr/kg	cl/f
-Zimmerman2005	all	18.0	RAP15_H	vd	rapamycin	blood	LC MS/MS	NA	NA	17.4	NA	NA	NA	5.9	NA	l/kg	NA
-Zimmerman2005	all	18.0	RAP15_H	mrt	rapamycin	blood	LC MS/MS	NA	NA	82.4	NA	NA	NA	13.2	NA	hr	NA
-Zimmerman2005	all	18.0	RAP15_H	cmax	rapamycin	plasma	LC MS/MS	NA	NA	0.82	NA	NA	NA	0.43	NA	ng/ml	NA
-Zimmerman2005	all	18.0	RAP15_H	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.04	NA	NA	NA	0.6	NA	hr	NA
-Zimmerman2005	all	18.0	RAP15_H	bp_ratio	rapamycin	plasma	LC MS/MS	NA	NA	117.0	NA	NA	NA	24.0	NA	dimensionless	NA
-Zimmerman2005	all	13.0	RAP15_A	cmax	rapamycin	blood	LC MS/MS	NA	NA	79.0	NA	NA	NA	25.2	NA	ng/ml	NA
-Zimmerman2005	all	13.0	RAP15_A	tmax	rapamycin	blood	LC MS/MS	NA	NA	0.87	NA	NA	NA	0.17	NA	hr	NA
-Zimmerman2005	all	13.0	RAP15_A	thalf	rapamycin	blood	LC MS/MS	NA	NA	98.6	NA	NA	NA	22.1	NA	hr	NA
-Zimmerman2005	all	13.0	RAP15_A	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1439.0	NA	NA	NA	489.0	NA	ng*hr/ml	NA
-Zimmerman2005	all	13.0	RAP15_A	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	147.0	NA	NA	NA	54.0	NA	ml/hr/kg	cl/f
-Zimmerman2005	all	13.0	RAP15_A	vd	rapamycin	blood	LC MS/MS	NA	NA	16.1	NA	NA	NA	5.3	NA	l/kg	NA
-Zimmerman2005	all	13.0	RAP15_A	mrt	rapamycin	blood	LC MS/MS	NA	NA	116.0	NA	NA	NA	31.0	NA	hr	NA
-Zimmerman2005	all	13.0	RAP15_A	cmax	rapamycin	plasma	LC MS/MS	NA	NA	0.69	NA	NA	NA	0.3	NA	ng/ml	NA
-Zimmerman2005	all	13.0	RAP15_A	tmax	rapamycin	plasma	LC MS/MS	NA	NA	0.87	NA	NA	NA	0.37	NA	hr	NA
-Zimmerman2005	all	13.0	RAP15_A	bp_ratio	rapamycin	plasma	LC MS/MS	NA	NA	152.0	NA	NA	NA	69.0	NA	dimensionless	NA
-Zimmerman2005	all	5.0	RAP15_B	cmax	rapamycin	blood	LC MS/MS	NA	NA	75.0	NA	NA	NA	18.7	NA	ng/ml	NA
-Zimmerman2005	all	5.0	RAP15_B	tmax	rapamycin	blood	LC MS/MS	NA	NA	0.74	NA	NA	NA	0.15	NA	hr	NA
-Zimmerman2005	all	5.0	RAP15_B	thalf	rapamycin	blood	LC MS/MS	NA	NA	149.0	NA	NA	NA	57.0	NA	hr	NA
-Zimmerman2005	all	5.0	RAP15_B	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1899.0	NA	NA	NA	840.0	NA	ng*hr/ml	NA
-Zimmerman2005	all	5.0	RAP15_B	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	137.0	NA	NA	NA	86.0	NA	ml/hr/kg	cl/f
-Zimmerman2005	all	5.0	RAP15_B	vd	rapamycin	blood	LC MS/MS	NA	NA	21.2	NA	NA	NA	7.3	NA	l/kg	NA
-Zimmerman2005	all	5.0	RAP15_B	mrt	rapamycin	blood	LC MS/MS	NA	NA	185.0	NA	NA	NA	78.0	NA	hr	NA
-Zimmerman2005	all	5.0	RAP15_B	cmax	rapamycin	plasma	LC MS/MS	NA	NA	0.35	NA	NA	NA	0.13	NA	ng/ml	NA
-Zimmerman2005	all	5.0	RAP15_B	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.0	NA	NA	NA	0.58	NA	hr	NA
-Zimmerman2005	all	5.0	RAP15_B	bp_ratio	rapamycin	plasma	LC MS/MS	NA	NA	226.0	NA	NA	NA	44.0	NA	dimensionless	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2005	HI_A	NA	13	RAP15	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP15_HI_A	NA	NA	NA	1439.0	NA	489.0	135.62419797706852	0.33981931897150797	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman2005	HI_A	NA	13	RAP15	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP15_HI_A	NA	NA	NA	152.0	NA	69.0	19.137156769770407	0.45394736842105265	NA	NA	NA	NA	NA	dimensionless	Whole blood to plasma ratio, average of the B/P values at individual time points up to 24 hours.
+Zimmerman2005	HI_A	NA	13	RAP15	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP15_HI_A	NA	NA	NA	79.0	NA	25.2	6.989222472437887	0.3189873417721519	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2005	HI_A	NA	13	RAP15	cmax	sample mean	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP15_HI_A	NA	NA	NA	0.69	NA	0.3	0.08320502943378437	0.4347826086956522	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2005	HI_A	NA	13	RAP15	mrt	sample mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP15_HI_A	NA	NA	NA	116.0	NA	31.0	8.597853041491051	0.2672413793103448	NA	NA	NA	NA	NA	hr	MRTpo, oral-dose mean residence time.
+Zimmerman2005	HI_A	NA	13	RAP15	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_HI_A	NA	NA	NA	147.0	NA	54.0	14.976905298081187	0.3673469387755102	NA	NA	NA	NA	NA	ml/hr/kg	CL/F, weight-normalized oral-dose clearance.
+Zimmerman2005	HI_A	NA	13	RAP15	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP15_HI_A	NA	NA	NA	98.6	NA	22.1	6.129437168288782	0.2241379310344828	NA	NA	NA	NA	NA	hr	Terminal half-life.
+Zimmerman2005	HI_A	NA	13	RAP15	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP15_HI_A	NA	NA	NA	0.87	NA	0.17	0.04714951667914448	0.19540229885057472	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2005	HI_A	NA	13	RAP15	tmax	sample mean	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP15_HI_A	NA	NA	NA	0.87	NA	0.37	0.1026195363016674	0.42528735632183906	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2005	HI_A	NA	13	RAP15	vd_ss	sample mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP15_HI_A	NA	NA	NA	16.1	NA	5.3	1.4699555199968573	0.3291925465838509	NA	NA	NA	NA	NA	l/kg	Vss/F, weight-normalized apparent oral-dose steady-state volume of distribution.
+Zimmerman2005	HI_B	NA	5	RAP15	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP15_HI_B	NA	NA	NA	1899.0	NA	840.0	375.65942021996466	0.4423380726698262	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman2005	HI_B	NA	5	RAP15	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP15_HI_B	NA	NA	NA	226.0	NA	44.0	19.677398201998148	0.19469026548672566	NA	NA	NA	NA	NA	dimensionless	Whole blood to plasma ratio, average of the B/P values at individual time points up to 24 hours.
+Zimmerman2005	HI_B	NA	5	RAP15	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP15_HI_B	NA	NA	NA	75.0	NA	18.7	8.362894235849213	0.24933333333333332	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2005	HI_B	NA	5	RAP15	cmax	sample mean	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP15_HI_B	NA	NA	NA	0.35	NA	0.13	0.05813776741499453	0.37142857142857144	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2005	HI_B	NA	5	RAP15	mrt	sample mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP15_HI_B	NA	NA	NA	185.0	NA	78.0	34.88266044899672	0.42162162162162165	NA	NA	NA	NA	NA	hr	MRTpo, oral-dose mean residence time.
+Zimmerman2005	HI_B	NA	5	RAP15	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_HI_B	NA	NA	NA	137.0	NA	86.0	38.46036921299638	0.6277372262773723	NA	NA	NA	NA	NA	ml/hr/kg	CL/F, weight-normalized oral-dose clearance.
+Zimmerman2005	HI_B	NA	5	RAP15	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP15_HI_B	NA	NA	NA	149.0	NA	57.0	25.4911749434976	0.3825503355704698	NA	NA	NA	NA	NA	hr	Terminal half-life.
+Zimmerman2005	HI_B	NA	5	RAP15	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP15_HI_B	NA	NA	NA	0.74	NA	0.15	0.06708203932499368	0.2027027027027027	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2005	HI_B	NA	5	RAP15	tmax	sample mean	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP15_HI_B	NA	NA	NA	1.0	NA	0.58	0.2593838853899756	0.58	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2005	HI_B	NA	5	RAP15	vd_ss	sample mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP15_HI_B	NA	NA	NA	21.2	NA	7.3	3.2646592471496927	0.3443396226415094	NA	NA	NA	NA	NA	l/kg	Vss/F, weight-normalized apparent oral-dose steady-state volume of distribution.
+Zimmerman2005	MC	NA	18	RAP15	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP15_MC	NA	NA	NA	970.0	NA	272.0	64.11101482758032	0.2804123711340206	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Zimmerman2005	MC	NA	18	RAP15	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP15_MC	NA	NA	NA	117.0	NA	24.0	5.656854249492381	0.20512820512820512	NA	NA	NA	NA	NA	dimensionless	Whole blood to plasma ratio, average of the B/P values at individual time points up to 24 hours.
+Zimmerman2005	MC	NA	18	RAP15	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP15_MC	NA	NA	NA	78.2	NA	18.3	4.31335136523794	0.2340153452685422	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2005	MC	NA	18	RAP15	cmax	sample mean	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP15_MC	NA	NA	NA	0.82	NA	0.43	0.10135197197007181	0.524390243902439	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2005	MC	NA	18	RAP15	mrt	sample mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP15_MC	NA	NA	NA	82.4	NA	13.2	3.111269837220809	0.16019417475728154	NA	NA	NA	NA	NA	hr	MRTpo, oral-dose mean residence time.
+Zimmerman2005	MC	NA	18	RAP15	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_MC	NA	NA	NA	215.0	NA	76.0	17.913371790059205	0.35348837209302325	NA	NA	NA	NA	NA	ml/hr/kg	CL/F, weight-normalized oral-dose clearance.
+Zimmerman2005	MC	NA	18	RAP15	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP15_MC	NA	NA	NA	78.9	NA	12.1	2.8519973507857417	0.15335868187579213	NA	NA	NA	NA	NA	hr	Terminal half-life.
+Zimmerman2005	MC	NA	18	RAP15	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP15_MC	NA	NA	NA	0.82	NA	0.17	0.0400693842672377	0.20731707317073172	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2005	MC	NA	18	RAP15	tmax	sample mean	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP15_MC	NA	NA	NA	1.04	NA	0.6	0.1414213562373095	0.5769230769230769	NA	NA	NA	NA	NA	hr	NA
+Zimmerman2005	MC	NA	18	RAP15	vd_ss	sample mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP15_MC	NA	NA	NA	17.4	NA	5.9	1.3906433363335438	0.339080459770115	NA	NA	NA	NA	NA	l/kg	Vss/F, weight-normalized apparent oral-dose steady-state volume of distribution.

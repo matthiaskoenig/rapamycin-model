@@ -1,0 +1,2 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Rogers2008	PRE_ALL	P8	1	dimensionless	MMF1000_D1,MMF1000_D2,RAP6,TAC4_D1,TAC4_D2	tmax			rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_MMF1000_D1_MMF1000_D2_RAP6_TAC4_D1_TAC4_D2_P8			2.0	hr				hr		hr					hr		dimensionless		

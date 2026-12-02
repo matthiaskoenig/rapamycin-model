@@ -1,46 +1,46 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.0	hr	NA	0.0399239609363618	NA	0.0847672968754062	NA	ng/ml	"""+SD"""
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.33	hr	NA	18.1888242698512	NA	12.3621704709842	NA	ng/ml	yellow hard to read or absent 
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	0.67	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	1.0	hr	NA	40.6205012135301	NA	NA	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	2.0	hr	NA	30.5627014338628	NA	NA	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	3.0	hr	NA	20.3518311784754	NA	11.161584503402398	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	5.0	hr	NA	12.3703313259646	NA	3.1012737638691004	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	8.0	hr	NA	7.59752822270789	NA	2.09932488094673	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	12.0	hr	NA	5.01124098049437	NA	1.4502648440017696	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	24.0	hr	NA	3.1465240368071	NA	1.03628256141051	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	48.0	hr	NA	2.14811598694747	NA	0.6499778347015996	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	72.0	hr	NA	1.51188519290354	NA	0.5392845193754001	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	96.0	hr	NA	1.20226649197411	NA	0.41234274189903997	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	120.0	hr	NA	0.955962985388676	NA	0.34098888033020414	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10	144.0	hr	NA	0.807963667886352	NA	0.255230217032528	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	0.0	hr	NA	0.0199958245511643	NA	0.06218608054538799	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	0.33	hr	NA	19.931934966127	NA	10.931300210274902	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	0.67	hr	NA	62.8940459948173	NA	14.186583629669506	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	1.0	hr	NA	90.6961541172356	NA	33.61257058726041	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	2.0	hr	NA	81.950712168164	NA	24.793272836604004	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	3.0	hr	NA	72.5485849304621	NA	17.27014152071621	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	5.0	hr	NA	45.4626832357481	NA	14.970842199027395	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	8.0	hr	NA	27.9210784797558	NA	9.574927756063303	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	12.0	hr	NA	18.2306824944461	NA	6.755608962455099	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	24.0	hr	NA	12.2913997288877	NA	3.719648036580999	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	48.0	hr	NA	8.13916284956743	NA	3.13007914070897	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	72.0	hr	NA	5.67054409163511	NA	2.0226645908090104	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	96.0	hr	NA	3.95091290348527	NA	1.4092777522069801	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	120.0	hr	NA	3.01619595681181	NA	1.3334384600922	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300	144.0	hr	NA	2.47272543332787	NA	1.1293886299923197	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	0.0	hr	NA	0.0300319149947233	NA	0.0628165459420059	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	0.33	hr	NA	19.8882340977736	NA	5.917128193720702	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	0.67	hr	NA	39.7333445776288	NA	NA	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	1.0	hr	NA	55.3746176227581	NA	21.7900009331234	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	2.0	hr	NA	49.1205216720176	NA	NA	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	3.0	hr	NA	39.4703826967095	NA	NA	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	5.0	hr	NA	25.6663688095936	NA	12.9920832387049	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	8.0	hr	NA	16.811672179337	NA	8.154817275339102	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	12.0	hr	NA	11.2497856177237	NA	5.339362424743401	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	24.0	hr	NA	6.31992895812433	NA	2.3026808546057103	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	48.0	hr	NA	4.27560206410277	NA	0.8979567162025797	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	72.0	hr	NA	3.039131395672	NA	1.2564237472352304	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	96.0	hr	NA	2.31845073806523	NA	0.9126006151256498	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	120.0	hr	NA	1.74378745345566	NA	0.6862370374776201	NA	ng/ml	NA
-Zimmerman2003	NA	all	21.0	RAP10, CSA300B	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP10_CSA300B	144.0	hr	NA	1.53196089326422	NA	0.7269976368372799	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	0.0	hr	NA	0.04024	NA	0.08126	0.01773238576057674	2.0193836978131214	NA	NA	NA	NA	NA	ng/ml	Predose sample, plotted at time 0; below the 0.1 ng/mL sensitivity of the assay.
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	0.33	hr	NA	18.47	NA	12.271999999999998	2.677969948976098	0.6644288034650785	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	0.67	hr	NA	39.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	1.0	hr	NA	42.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	2.0	hr	NA	30.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	3.0	hr	NA	20.32	NA	5.3100000000000005	1.1587369971531196	0.2613188976377953	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	5.0	hr	NA	12.29	NA	3.0249999999999986	0.6601091179638767	0.24613506916192016	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	8.0	hr	NA	7.533	NA	1.896	0.41374111988744156	0.25169255276782154	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	12.0	hr	NA	4.944	NA	1.3499999999999996	0.29459415181858967	0.2730582524271844	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	24.0	hr	NA	3.14	NA	0.94	0.20512481682183284	0.29936305732484075	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	48.0	hr	NA	2.11	NA	0.613	0.13376756671466333	0.290521327014218	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	72.0	hr	NA	1.497	NA	0.4980000000000001	0.10867250933752423	0.3326653306613227	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	96.0	hr	NA	1.193	NA	0.3973000000000001	0.08669796779075979	0.33302598491198665	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	120.0	hr	NA	0.9436	NA	0.3268	0.0713136065291223	0.3463331920305214	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10	144.0	hr	NA	0.7937	NA	0.2459	0.053659779209030534	0.30981479148292806	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	0.0	hr	NA	0.01997	NA	0.060840000000000005	0.013276376441957779	3.0465698547821733	NA	NA	NA	NA	NA	ng/ml	Predose sample, plotted at time 0; below the 0.1 ng/mL sensitivity of the assay.
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	0.33	hr	NA	19.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	0.67	hr	NA	61.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	1.0	hr	NA	87.69	NA	32.61	7.116085400595711	0.3718782073212453	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	2.0	hr	NA	80.28	NA	23.319999999999993	5.088841200303341	0.29048330842052805	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	3.0	hr	NA	72.01	NA	15.11	3.297272321465845	0.20983196778225244	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	5.0	hr	NA	45.05	NA	14.290000000000006	3.1183336514723328	0.31720310765815773	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	8.0	hr	NA	27.81	NA	8.570000000000004	1.8701273193224557	0.3081625314635025	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	12.0	hr	NA	18.25	NA	6.120000000000001	1.3354934882442737	0.3353424657534247	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	24.0	hr	NA	12.24	NA	3.4499999999999993	0.7528517213141735	0.28186274509803916	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	48.0	hr	NA	8.114	NA	3.096	0.6756025881706325	0.38156273108208033	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	72.0	hr	NA	5.565	NA	2.1229999999999993	0.4632765809710117	0.3814914645103323	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	96.0	hr	NA	3.922	NA	1.4229999999999996	0.3105240578058171	0.3628250892401835	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	120.0	hr	NA	2.979	NA	1.3369999999999997	0.2917573192455218	0.44880832494125533	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300	144.0	hr	NA	2.472	NA	1.013	0.22105472280906027	0.40978964401294493	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	0.0	hr	NA	0.03014	NA	0.060579999999999995	0.013219639790496418	2.009953550099535	NA	NA	NA	NA	NA	ng/ml	Predose sample, plotted at time 0; below the 0.1 ng/mL sensitivity of the assay.
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	0.33	hr	NA	8.417	NA	5.223000000000001	1.1397520407025885	0.6205298800047524	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	0.67	hr	NA	41.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	1.0	hr	NA	53.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	2.0	hr	NA	49.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	3.0	hr	NA	38.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	5.0	hr	NA	25.36	NA	15.740000000000002	3.4347495923145206	0.6206624605678235	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	8.0	hr	NA	16.19	NA	8.329999999999998	1.8177550256658161	0.5145151327980233	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	12.0	hr	NA	10.92	NA	5.279999999999999	1.1521904604460398	0.48351648351648346	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	24.0	hr	NA	6.221	NA	2.7609999999999992	0.6024995949415748	0.44381932165246735	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	48.0	hr	NA	4.181	NA	1.8760000000000003	0.4093767620827218	0.44869648409471424	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	72.0	hr	NA	2.966	NA	1.202	0.2622979040636628	0.40525960890087653	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	96.0	hr	NA	2.238	NA	0.9060000000000001	0.19770540855380914	0.4048257372654156	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	120.0	hr	NA	1.746	NA	0.6179999999999999	0.13485865616584328	0.35395189003436417	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2003	completers	NA	21	CSA300_4h_before,RAP10	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapa_RAP10_CSA300_4h_before	144.0	hr	NA	1.52	NA	0.6819999999999999	0.14882460114094678	0.44868421052631574	NA	NA	NA	NA	NA	ng/ml	NA

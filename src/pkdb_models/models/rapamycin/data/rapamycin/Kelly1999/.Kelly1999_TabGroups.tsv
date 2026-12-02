@@ -1,10 +1,17 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Kelly1999	all	21.0	NA	species	21.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	healthy	21.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	sex	13.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	sex	8.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	ethnicity	18.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	ethnicity	3.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	age	21.0	NA	NA	46.0	NA	13.8	NA	NA	NA	years	NA
-Kelly1999	all	21.0	NA	disease	5.0	NA	diabetes	NA	NA	NA	NA	NA	NA	NA	NA
-Kelly1999	all	21.0	NA	weight	21.0	NA	NA	75.8	NA	19.5	NA	NA	NA	kg	NA
+Kelly1999	all	21	NA	age	21.0	NA	NA	46.0	NA	13.8	NA	NA	NA	years	NA
+Kelly1999	all	21	NA	disease	5.0	NA	diabetes	NA	NA	NA	NA	NA	NA	NA	Table 1: % Diabetics 24% of 21
+Kelly1999	all	21	NA	ethnicity	18.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	Table 1: % White race 86% of 21
+Kelly1999	all	21	NA	ethnicity	3.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	Table 1: the race of the other 14% is not reported
+Kelly1999	all	21	NA	medical procedure	21.0	NA	kidney transplantation	NA	NA	NA	NA	NA	NA	NA	Stable renal allograft recipients; Table 1: posttransplant interval 23.6 ± 9.8 months, cadaveric/living donor 9/12
+Kelly1999	all	21	NA	medication	20.0	prednisone	N	NA	NA	NA	NA	NA	NA	NA	Table 1: % on steroids 4.7% (1 of 21)
+Kelly1999	all	21	NA	medication	1.0	prednisone	Y	NA	NA	NA	NA	NA	NA	NA	Table 1: % on steroids 4.7% (1 of 21); footnote b: one patient was treated with 5 mg/day
+Kelly1999	all	21	NA	sex	8.0	NA	F	NA	NA	NA	NA	NA	NA	NA	Table 1: % Male gender 62% of 21
+Kelly1999	all	21	NA	sex	13.0	NA	M	NA	NA	NA	NA	NA	NA	NA	Table 1: % Male gender 62% of 21
+Kelly1999	all	21	NA	time since medical procedure	21.0	NA	NA	23.6	NA	9.8	NA	NA	NA	month	Table 1: posttransplant interval (month), mean ± SD, time since kidney transplantation
+Kelly1999	all	21	NA	transplant donor	9.0	NA	deceased donor	NA	NA	NA	NA	NA	NA	NA	Table 1: cadaveric donor/living donor 9/12
+Kelly1999	all	21	NA	transplant donor	12.0	NA	living donor	NA	NA	NA	NA	NA	NA	NA	Table 1: cadaveric donor/living donor 9/12
+Kelly1999	all	21	NA	weight	21.0	NA	NA	75.8	NA	19.5	NA	NA	NA	kg	NA
+Kelly1999	all	21	NA	healthy	21.0	NA	N	NA	NA	NA	NA	NA	NA	NA	Renal allograft recipients
+Kelly1999	all	21	NA	species	21.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Kelly1999	completers	12	all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

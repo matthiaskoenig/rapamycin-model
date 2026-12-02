@@ -1,49 +1,57 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Leung2006	S1	NA	1.0	RAP40	cmax	rapamycin	blood	LC MS/MS	NA	NA	112.0	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S1	NA	1.0	RAP40	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S1	NA	1.0	RAP40	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	2581.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S1	NA	1.0	RAP40	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	3040.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S1	NA	1.0	RAP40	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	182.0	NA	NA	NA	NA	NA	ml/hr/kg	NA
-Leung2006	S1	NA	1.0	RAP40	vd	rapamycin	blood	LC MS/MS	NA	NA	13.2	NA	NA	NA	NA	NA	l/kg	NA
-Leung2006	S1	NA	1.0	RAP40	mrt	rapamycin	blood	LC MS/MS	NA	NA	72.4	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S1	NA	1.0	RAP40	thalf	rapamycin	blood	LC MS/MS	NA	NA	60.3	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S2	NA	1.0	RAP40	cmax	rapamycin	blood	LC MS/MS	NA	NA	138.0	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S2	NA	1.0	RAP40	tmax	rapamycin	blood	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S2	NA	1.0	RAP40	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	1369.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S2	NA	1.0	RAP40	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1553.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S2	NA	1.0	RAP40	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	391.0	NA	NA	NA	NA	NA	ml/hr/kg	NA
-Leung2006	S2	NA	1.0	RAP40	vd	rapamycin	blood	LC MS/MS	NA	NA	23.5	NA	NA	NA	NA	NA	l/kg	NA
-Leung2006	S2	NA	1.0	RAP40	mrt	rapamycin	blood	LC MS/MS	NA	NA	60.2	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S2	NA	1.0	RAP40	thalf	rapamycin	blood	LC MS/MS	NA	NA	54.8	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S3	NA	1.0	RAP40	cmax	rapamycin	blood	LC MS/MS	NA	NA	103.0	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S3	NA	1.0	RAP40	tmax	rapamycin	blood	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S3	NA	1.0	RAP40	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	1329.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S3	NA	1.0	RAP40	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1557.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S3	NA	1.0	RAP40	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	279.0	NA	NA	NA	NA	NA	ml/hr/kg	NA
-Leung2006	S3	NA	1.0	RAP40	vd	rapamycin	blood	LC MS/MS	NA	NA	19.7	NA	NA	NA	NA	NA	l/kg	NA
-Leung2006	S3	NA	1.0	RAP40	mrt	rapamycin	blood	LC MS/MS	NA	NA	70.8	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S3	NA	1.0	RAP40	thalf	rapamycin	blood	LC MS/MS	NA	NA	59.4	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S4	NA	1.0	RAP40	cmax	rapamycin	blood	LC MS/MS	NA	NA	175.0	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S4	NA	1.0	RAP40	tmax	rapamycin	blood	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S4	NA	1.0	RAP40	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	2019.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S4	NA	1.0	RAP40	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	2340.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S4	NA	1.0	RAP40	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	253.0	NA	NA	NA	NA	NA	ml/hr/kg	NA
-Leung2006	S4	NA	1.0	RAP40	vd	rapamycin	blood	LC MS/MS	NA	NA	16.2	NA	NA	NA	NA	NA	l/kg	NA
-Leung2006	S4	NA	1.0	RAP40	mrt	rapamycin	blood	LC MS/MS	NA	NA	64.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S4	NA	1.0	RAP40	thalf	rapamycin	blood	LC MS/MS	NA	NA	56.9	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S5	NA	1.0	RAP40	cmax	rapamycin	blood	LC MS/MS	NA	NA	160.0	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S5	NA	1.0	RAP40	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S5	NA	1.0	RAP40	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	2129.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S5	NA	1.0	RAP40	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	2323.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S5	NA	1.0	RAP40	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	261.0	NA	NA	NA	NA	NA	ml/hr/kg	NA
-Leung2006	S5	NA	1.0	RAP40	vd	rapamycin	blood	LC MS/MS	NA	NA	12.5	NA	NA	NA	NA	NA	l/kg	NA
-Leung2006	S5	NA	1.0	RAP40	mrt	rapamycin	blood	LC MS/MS	NA	NA	48.1	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S5	NA	1.0	RAP40	thalf	rapamycin	blood	LC MS/MS	NA	NA	49.6	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S6	NA	1.0	RAP40	cmax	rapamycin	blood	LC MS/MS	NA	NA	178.0	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S6	NA	1.0	RAP40	tmax	rapamycin	blood	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S6	NA	1.0	RAP40	auc_end	rapamycin	blood	LC MS/MS	144.0	hr	1879.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S6	NA	1.0	RAP40	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	2378.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S6	NA	1.0	RAP40	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	234.0	NA	NA	NA	NA	NA	ml/hr/kg	NA
-Leung2006	S6	NA	1.0	RAP40	vd	rapamycin	blood	LC MS/MS	NA	NA	20.3	NA	NA	NA	NA	NA	l/kg	NA
-Leung2006	S6	NA	1.0	RAP40	mrt	rapamycin	blood	LC MS/MS	NA	NA	86.9	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S6	NA	1.0	RAP40	thalf	rapamycin	blood	LC MS/MS	NA	NA	78.0	NA	NA	NA	NA	NA	hr	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leung2006	all	NA	6	RAP42	auc_end	sample mean	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_all	144.0	hr	NA	1884.0	NA	477.0	194.73443455126267	0.25	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	NA	6	RAP42	auc_inf	sample mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_all	NA	NA	NA	2199.0	NA	566.0	231.06853240254648	0.26	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	NA	6	RAP42	cmax	sample mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_all	NA	NA	NA	144.0	NA	32.0	13.063945294843618	0.22	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	NA	6	RAP42	mrt	sample mean	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_all	NA	NA	NA	67.1	NA	13.1	5.348052605076606	0.19	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	NA	6	RAP42	oral clearance	sample mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_all	NA	NA	NA	267.0	NA	69.0	28.169132042006552	0.26	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	NA	6	RAP42	thalf	sample mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_all	NA	NA	NA	59.8	NA	9.7	3.960008417499471	0.16	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	NA	6	RAP42	tmax	sample mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_all	NA	NA	NA	1.3	NA	0.5	0.20412414523193154	0.39	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	NA	6	RAP42	vd_ss	sample mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_all	NA	NA	NA	17.6	NA	4.3	1.755467648994611	0.25	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.
+Leung2006	all	S1	1	RAP42	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_S1	144.0	hr	2581.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S1	1	RAP42	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_S1	NA	NA	3040.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S1	1	RAP42	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_S1	NA	NA	112.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S1	1	RAP42	mrt	NA	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_S1	NA	NA	72.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S1	1	RAP42	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_S1	NA	NA	182.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	S1	1	RAP42	thalf	NA	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_S1	NA	NA	60.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S1	1	RAP42	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_S1	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S1	1	RAP42	vd_ss	NA	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_S1	NA	NA	13.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.
+Leung2006	all	S2	1	RAP42	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_S2	144.0	hr	1369.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S2	1	RAP42	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_S2	NA	NA	1553.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S2	1	RAP42	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_S2	NA	NA	138.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S2	1	RAP42	mrt	NA	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_S2	NA	NA	60.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S2	1	RAP42	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_S2	NA	NA	391.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	S2	1	RAP42	thalf	NA	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_S2	NA	NA	54.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S2	1	RAP42	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_S2	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S2	1	RAP42	vd_ss	NA	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_S2	NA	NA	23.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.
+Leung2006	all	S3	1	RAP42	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_S3	144.0	hr	1329.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S3	1	RAP42	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_S3	NA	NA	1557.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S3	1	RAP42	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_S3	NA	NA	103.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S3	1	RAP42	mrt	NA	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_S3	NA	NA	70.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S3	1	RAP42	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_S3	NA	NA	279.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	S3	1	RAP42	thalf	NA	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_S3	NA	NA	59.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S3	1	RAP42	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_S3	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S3	1	RAP42	vd_ss	NA	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_S3	NA	NA	19.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.
+Leung2006	all	S4	1	RAP42	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_S4	144.0	hr	2019.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S4	1	RAP42	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_S4	NA	NA	2340.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S4	1	RAP42	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_S4	NA	NA	175.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S4	1	RAP42	mrt	NA	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_S4	NA	NA	64.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S4	1	RAP42	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_S4	NA	NA	253.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	S4	1	RAP42	thalf	NA	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_S4	NA	NA	56.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S4	1	RAP42	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_S4	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S4	1	RAP42	vd_ss	NA	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_S4	NA	NA	16.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.
+Leung2006	all	S5	1	RAP42	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_S5	144.0	hr	2129.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S5	1	RAP42	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_S5	NA	NA	2323.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S5	1	RAP42	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_S5	NA	NA	160.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S5	1	RAP42	mrt	NA	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_S5	NA	NA	48.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S5	1	RAP42	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_S5	NA	NA	261.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	S5	1	RAP42	thalf	NA	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_S5	NA	NA	49.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S5	1	RAP42	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_S5	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S5	1	RAP42	vd_ss	NA	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_S5	NA	NA	12.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.
+Leung2006	all	S6	1	RAP42	auc_end	NA	NA	rapamycin	blood	LC MS/MS	auc_end_rapamycin_blood_RAP42_S6	144.0	hr	1879.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S6	1	RAP42	auc_inf	NA	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP42_S6	NA	NA	2378.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Leung2006	all	S6	1	RAP42	cmax	NA	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP42_S6	NA	NA	178.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S6	1	RAP42	mrt	NA	NA	rapamycin	blood	LC MS/MS	mrt_rapamycin_blood_RAP42_S6	NA	NA	86.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S6	1	RAP42	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP42_S6	NA	NA	234.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	CL/F = dose/AUC per kg body weight.
+Leung2006	all	S6	1	RAP42	thalf	NA	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP42_S6	NA	NA	78.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S6	1	RAP42	tmax	NA	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP42_S6	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S6	1	RAP42	vd_ss	NA	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP42_S6	NA	NA	20.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent oral-dose steady-state volume of distribution per kg body weight.

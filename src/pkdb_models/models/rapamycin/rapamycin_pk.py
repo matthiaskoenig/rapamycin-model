@@ -22,10 +22,10 @@ from typing import TYPE_CHECKING
 import numpy as np
 import pandas as pd
 from pkpdsim.pk import nca_frame, scan_nca
-from pkpdsim.scan import scan_dimensions, start_values
 from pkpdutils import Route
 from sbmlsim import Q
 from sbmlsim.result import ScanResult
+from sbmlsim.result.scan import scan_dimensions, start_values
 
 if TYPE_CHECKING:
     from pkdb_models.models.rapamycin.experiments.base_experiment import (
@@ -36,8 +36,8 @@ if TYPE_CHECKING:
 DOSE = "PODOSE_rap"
 #: the analytes -> their concentration and whether the dose is theirs
 ANALYTES: dict[str, tuple[str, bool]] = {
-    "rap": ("[Cveblood_rap]", True),
-    "rx": ("[Cve_rx]", False),
+    "rap": ("Carm_blood_rap", True),
+    "rap_m": ("Carm_blood_rap_m", False),
 }
 #: the limit of quantification relative to the maximal concentration
 LLOQ_FRACTION = 1e-4
@@ -69,7 +69,7 @@ def pk_parameters(
         # the dose in the substance unit of the concentration, which `cl_f`
         # and `vz_f` require
         dose = (
-            Q(start_values(res, DOSE).values, res.units[DOSE]) / experiment.Mr.rap
+            Q(start_values(res, DOSE).values, res.units[DOSE]) / experiment.Mr["rap"]
         ).to("mmole")
         result = scan_nca(
             res,

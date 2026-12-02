@@ -1,0 +1,14 @@
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	0.25	hr	1.1988992442231051e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	0.5	hr	2.915206647677532e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	0.75	hr	3.0278769233663817e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	1.0	hr	2.7642503559779074e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	2.0	hr	1.7130257449392175e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	3.0	hr	1.2448424634360343e-05	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	4.0	hr	9.331942931083313e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	5.0	hr	7.896764273765142e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	6.0	hr	6.481275567538228e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	8.0	hr	4.969524878198509e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	10.0	hr	3.7235885285907383e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	12.0	hr	2.9884970211838717e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		
+BasaDenes2019	RAP2	B3	1	dimensionless	FAM,fasted,RAP2	concentration			rapamycin	blood	LC MS/MS	rapamycin_B3	24.0	hr	1.7830344599303476e-06	mole/meter^3				ng/ml		ng/ml					ng/ml		dimensionless		

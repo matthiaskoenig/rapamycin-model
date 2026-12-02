@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml" title="../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml">rapamycin_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -253,11 +253,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">Fig1</span>
       <span class="exp">
-<a href="KorthBradley2012_Fig1.svg">svg</a>      </span>
+<a href="KorthBradley2012_Fig1.svg">svg</a><a href="KorthBradley2012_Fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="KorthBradley2012_Fig1.svg" alt="Fig1">
-    </figure>
+    <figure data-figure="Fig1">
+  <img loading="lazy" src="KorthBradley2012_Fig1.svg" alt="Fig1" width="1008" height="360">  <script type="application/json" data-figure-spec="Fig1">{"contract":"figure/1","width":1008.0,"height":360.0,"title":"KorthBradley2012","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":2,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","min":0.0,"max":12.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"5 mg Rapamune tablets","legend":"5 mg Rapamune tablets","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0370256,0.0563007,0.0736550464420701,0.0890663,0.104075,0.119085,0.132843,0.146624,0.161722,0.174933,0.203242,0.23155048884727938,0.259859,0.307988,0.361781,0.412743,0.578692,0.634037,0.685124,0.744725,0.800219,0.857916,0.88997,0.922024,0.947668,0.979722,1.01178,1.04383,1.07588,1.10794,1.13999,1.17846,1.21051,1.24898,1.28744,1.32591,1.36437,1.3836,1.40925,1.42848,1.45412,1.47335,1.499,1.53746,1.55669,1.58234,1.62721,1.67209,1.71696,1.76825,1.81954,1.87723,1.97981,2.0952,2.21067,2.51869,2.7112,2.87483,3.02884,3.13472,3.2406,3.34648,3.45236,3.55825,3.67375,3.78926,3.90476,4.13578,4.25128,4.37642,4.50155,4.62668,4.75181,4.88657,5.14176,5.27204,5.4168,5.54708,5.69183,5.83659,5.98135,6.12611,6.28543,6.4376,6.611499104887152,6.76366,6.93756,7.08973,7.26405,7.42815,7.59224,7.75634,7.95325,8.11734,8.31426,8.51117,8.69177,8.88907,9.08638,9.28368,9.48098,9.67828,9.87559,10.0729,10.2702,10.6648,10.8621,11.1087,11.306,11.5527,11.996584021066743,12.045909572368375,12.4405,12.8351,13.2559,13.6274,14.0732,14.519,14.9648,15.4106,15.9307,16.4155,16.8636,17.4238,17.984,18.5442,19.1044,19.6646,20.2248,20.8971,21.5693,22.2416,22.9138,23.6981,24.4824,25.3787,26.27502891237455,27.1714,29.076,31.3168,33.7817,35.5744,37.4791,39.6078,41.9607,47.3389,53.5582,60.4498,67.8457,75.4192,83.2538,90.9667,98.5558,106.5243,114.7082,123.2754,131.8426,141.0128,150.0],"y":[0.0,0.000529283,0.00392731,0.0128503,0.0283712,0.0527759,0.0884145,0.132461,0.18864,0.265066,0.345311,0.560617,0.835036,1.16596,1.84369,2.73693,3.6704964887481193,6.83083,7.81009,8.6496,9.54024,10.2789,10.9541,11.2892,11.5968,11.8237,12.0842,12.3202,12.5328,12.7233,12.8929,13.0429,13.1987,13.3097,13.4221,13.5135,13.5858,13.6407,13.6621,13.6847,13.6976,13.7095,13.7148,13.717269249042806,13.7118,13.7053,13.693,13.6622,13.6211,13.571,13.5042,13.4289,13.3357,13.1532,12.9303,12.6969,12.0637,11.6791,11.3648,11.0806,10.8918,10.7083,10.53,10.3566,10.188,10.0091,9.83531,9.66631,9.34177,9.18579,9.02123,8.86106,8.70507,8.5531,8.39373,8.103502321618402,7.96089,7.80662,7.67143,7.52513,7.38281,7.24434,7.1096,6.96547,6.83177,6.68354,6.5577,6.41816,6.29968,6.16796,6.04776,5.93113,5.81795,5.68653,5.58056,5.45751,5.33877,5.23354,5.12243,5.01522,4.91175,4.81189,4.715498181341186,4.62246,4.53264,4.44593,4.28138,4.20332,4.109501673746563,4.03733,3.95056,3.8035126371754124,3.7878662073495737,3.66741,3.5549,3.44303,3.35075,3.24741,3.15155,3.06255,2.97988,2.89074,2.81415,2.74842,2.67253,2.60295,2.53908,2.48034,2.42624,2.37633,2.32139,2.27127,2.22542,2.18335,2.13849,2.0976,2.05509,2.01645,1.98113,1.91504,1.84917,1.78715,1.74695,1.7076,1.66676,1.62456,1.53622,1.44348,1.34884,1.25479,1.16547,1.07983,1.00169,0.930338,0.860891,0.794967,0.731362,0.672849,0.615398,0.563858]},{"id":"e1","kind":"curve","label":"5 mg Rapamune tablets \u00b1 SD (n=26)","legend":"5 mg Rapamune tablets \u00b1 SD (n=26)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,5.0],"y":[2.667988372865104,8.114447621940688,10.239868453624533,10.208145754644177,8.49730778204843],"yerr":[2.3649647005813024,4.808017858257272,3.419158871359297,3.3633814020059654,2.370542447516635],"error_cap":3.0},{"id":"e2","kind":"curve","label":"5 mg nonshellac tablets","legend":"5 mg nonshellac tablets","axis":"y","style":{"color":"#ffb98c","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ffb98c","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0370256,0.0563007,0.0736550464420701,0.0890663,0.104075,0.119085,0.132843,0.146624,0.161722,0.174933,0.203242,0.23155048884727938,0.259859,0.307988,0.361781,0.412743,0.578692,0.634037,0.685124,0.744725,0.800219,0.857916,0.88997,0.922024,0.947668,0.979722,1.01178,1.04383,1.07588,1.10794,1.13999,1.17846,1.21051,1.24898,1.28744,1.32591,1.36437,1.3836,1.40925,1.42848,1.45412,1.47335,1.499,1.53746,1.55669,1.58234,1.62721,1.67209,1.71696,1.76825,1.81954,1.87723,1.97981,2.0952,2.21067,2.51869,2.7112,2.87483,3.02884,3.13472,3.2406,3.34648,3.45236,3.55825,3.67375,3.78926,3.90476,4.13578,4.25128,4.37642,4.50155,4.62668,4.75181,4.88657,5.14176,5.27204,5.4168,5.54708,5.69183,5.83659,5.98135,6.12611,6.28543,6.4376,6.611499104887152,6.76366,6.93756,7.08973,7.26405,7.42815,7.59224,7.75634,7.95325,8.11734,8.31426,8.51117,8.69177,8.88907,9.08638,9.28368,9.48098,9.67828,9.87559,10.0729,10.2702,10.6648,10.8621,11.1087,11.306,11.5527,11.996584021066743,12.045909572368375,12.4405,12.8351,13.2559,13.6274,14.0732,14.519,14.9648,15.4106,15.9307,16.4155,16.8636,17.4238,17.984,18.5442,19.1044,19.6646,20.2248,20.8971,21.5693,22.2416,22.9138,23.6981,24.4824,25.3787,26.27502891237455,27.1714,29.076,31.3168,33.7817,35.5744,37.4791,39.6078,41.9607,47.3389,53.5582,60.4498,67.8457,75.4192,83.2538,90.9667,98.5558,106.5243,114.7082,123.2754,131.8426,141.0128,150.0],"y":[0.0,0.000529283,0.00392731,0.0128503,0.0283712,0.0527759,0.0884145,0.132461,0.18864,0.265066,0.345311,0.560617,0.835036,1.16596,1.84369,2.73693,3.6704964887481193,6.83083,7.81009,8.6496,9.54024,10.2789,10.9541,11.2892,11.5968,11.8237,12.0842,12.3202,12.5328,12.7233,12.8929,13.0429,13.1987,13.3097,13.4221,13.5135,13.5858,13.6407,13.6621,13.6847,13.6976,13.7095,13.7148,13.717269249042806,13.7118,13.7053,13.693,13.6622,13.6211,13.571,13.5042,13.4289,13.3357,13.1532,12.9303,12.6969,12.0637,11.6791,11.3648,11.0806,10.8918,10.7083,10.53,10.3566,10.188,10.0091,9.83531,9.66631,9.34177,9.18579,9.02123,8.86106,8.70507,8.5531,8.39373,8.103502321618402,7.96089,7.80662,7.67143,7.52513,7.38281,7.24434,7.1096,6.96547,6.83177,6.68354,6.5577,6.41816,6.29968,6.16796,6.04776,5.93113,5.81795,5.68653,5.58056,5.45751,5.33877,5.23354,5.12243,5.01522,4.91175,4.81189,4.715498181341186,4.62246,4.53264,4.44593,4.28138,4.20332,4.109501673746563,4.03733,3.95056,3.8035126371754124,3.7878662073495737,3.66741,3.5549,3.44303,3.35075,3.24741,3.15155,3.06255,2.97988,2.89074,2.81415,2.74842,2.67253,2.60295,2.53908,2.48034,2.42624,2.37633,2.32139,2.27127,2.22542,2.18335,2.13849,2.0976,2.05509,2.01645,1.98113,1.91504,1.84917,1.78715,1.74695,1.7076,1.66676,1.62456,1.53622,1.44348,1.34884,1.25479,1.16547,1.07983,1.00169,0.930338,0.860891,0.794967,0.731362,0.672849,0.615398,0.563858]},{"id":"e3","kind":"curve","label":"5 mg nonshellac tablets \u00b1 SD (n=29)","legend":"5 mg nonshellac tablets \u00b1 SD (n=29)","axis":"y","style":{"color":"#ffb98c","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb98c","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,5.0],"y":[3.7137435530451115,9.075973566896993,11.327191308330523,10.510058338043425,8.695301179132722],"yerr":[2.927706385577863,4.211891480257893,2.921815628262821,2.4976811015795026,3.110319862344293],"error_cap":3.0},{"id":"e4","kind":"curve","label":"5 mg shellac tablets","legend":"5 mg shellac tablets","axis":"y","style":{"color":"#d28f66","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d28f66","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0370256,0.0563007,0.0736550464420701,0.0890663,0.104075,0.119085,0.132843,0.146624,0.161722,0.174933,0.203242,0.23155048884727938,0.259859,0.307988,0.361781,0.412743,0.578692,0.634037,0.685124,0.744725,0.800219,0.857916,0.88997,0.922024,0.947668,0.979722,1.01178,1.04383,1.07588,1.10794,1.13999,1.17846,1.21051,1.24898,1.28744,1.32591,1.36437,1.3836,1.40925,1.42848,1.45412,1.47335,1.499,1.53746,1.55669,1.58234,1.62721,1.67209,1.71696,1.76825,1.81954,1.87723,1.97981,2.0952,2.21067,2.51869,2.7112,2.87483,3.02884,3.13472,3.2406,3.34648,3.45236,3.55825,3.67375,3.78926,3.90476,4.13578,4.25128,4.37642,4.50155,4.62668,4.75181,4.88657,5.14176,5.27204,5.4168,5.54708,5.69183,5.83659,5.98135,6.12611,6.28543,6.4376,6.611499104887152,6.76366,6.93756,7.08973,7.26405,7.42815,7.59224,7.75634,7.95325,8.11734,8.31426,8.51117,8.69177,8.88907,9.08638,9.28368,9.48098,9.67828,9.87559,10.0729,10.2702,10.6648,10.8621,11.1087,11.306,11.5527,11.996584021066743,12.045909572368375,12.4405,12.8351,13.2559,13.6274,14.0732,14.519,14.9648,15.4106,15.9307,16.4155,16.8636,17.4238,17.984,18.5442,19.1044,19.6646,20.2248,20.8971,21.5693,22.2416,22.9138,23.6981,24.4824,25.3787,26.27502891237455,27.1714,29.076,31.3168,33.7817,35.5744,37.4791,39.6078,41.9607,47.3389,53.5582,60.4498,67.8457,75.4192,83.2538,90.9667,98.5558,106.5243,114.7082,123.2754,131.8426,141.0128,150.0],"y":[0.0,0.000529283,0.00392731,0.0128503,0.0283712,0.0527759,0.0884145,0.132461,0.18864,0.265066,0.345311,0.560617,0.835036,1.16596,1.84369,2.73693,3.6704964887481193,6.83083,7.81009,8.6496,9.54024,10.2789,10.9541,11.2892,11.5968,11.8237,12.0842,12.3202,12.5328,12.7233,12.8929,13.0429,13.1987,13.3097,13.4221,13.5135,13.5858,13.6407,13.6621,13.6847,13.6976,13.7095,13.7148,13.717269249042806,13.7118,13.7053,13.693,13.6622,13.6211,13.571,13.5042,13.4289,13.3357,13.1532,12.9303,12.6969,12.0637,11.6791,11.3648,11.0806,10.8918,10.7083,10.53,10.3566,10.188,10.0091,9.83531,9.66631,9.34177,9.18579,9.02123,8.86106,8.70507,8.5531,8.39373,8.103502321618402,7.96089,7.80662,7.67143,7.52513,7.38281,7.24434,7.1096,6.96547,6.83177,6.68354,6.5577,6.41816,6.29968,6.16796,6.04776,5.93113,5.81795,5.68653,5.58056,5.45751,5.33877,5.23354,5.12243,5.01522,4.91175,4.81189,4.715498181341186,4.62246,4.53264,4.44593,4.28138,4.20332,4.109501673746563,4.03733,3.95056,3.8035126371754124,3.7878662073495737,3.66741,3.5549,3.44303,3.35075,3.24741,3.15155,3.06255,2.97988,2.89074,2.81415,2.74842,2.67253,2.60295,2.53908,2.48034,2.42624,2.37633,2.32139,2.27127,2.22542,2.18335,2.13849,2.0976,2.05509,2.01645,1.98113,1.91504,1.84917,1.78715,1.74695,1.7076,1.66676,1.62456,1.53622,1.44348,1.34884,1.25479,1.16547,1.07983,1.00169,0.930338,0.860891,0.794967,0.731362,0.672849,0.615398,0.563858]},{"id":"e5","kind":"curve","label":"5 mg shellac tablets \u00b1 SD (n=25)","legend":"5 mg shellac tablets \u00b1 SD (n=25)","axis":"y","style":{"color":"#d28f66","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d28f66","edge":"#000000","edge_width":1.0}},"x":[0.5,1.0,2.0,3.0,5.0],"y":[4.195053468609132,10.283623900493989,12.515151690836266,10.84369362042303,8.724836105769604],"yerr":[2.8933289242428035,4.900610049379121,3.8668876170882034,3.0300646957098567,2.0510365720057733],"error_cap":3.0}]},{"id":"p1","row":0,"column":1,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"rapamycin blood","unit":"nM","scale":"log","min":0.2,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e6","kind":"curve","label":"5 mg Rapamune tablets","legend":"5 mg Rapamune tablets","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,2.16241e-14,0.00113452,0.0320805,0.0662175,0.122837,0.208903,0.330638,0.497805,0.604236,0.727696,0.870738,1.04383,1.13999,1.24898,1.36437,1.42848,1.499,1.59516,1.70414,1.95416,2.22992,3.40424,4.46305,5.15623,5.89449,6.63324,7.36251,8.69177,9.97424,10.6155,11.306,11.9473,12.6378,13.3302,13.9989,14.6676,15.3363,16.005049074188918,16.7516,17.5359,18.3202,19.1044,19.8887,20.78504752680911,21.6814,22.5777,23.5861,24.5944,25.6028,27.1714,28.964,30.8687,32.9975,35.3503,38.0393,41.1764,44.8737,52.2135,63.6435,150.0],"y":[0.0,4.014349718695632e-104,3.91878e-14,0.000255105,0.008108499393549915,0.0992928,0.610817,2.20505,5.30552,7.29096,9.29592,11.0915,12.5328,13.0429,13.4221,13.6407,13.6976,13.717269249042806,13.6853,13.5861,13.2005,12.6574,10.4349,8.90989,8.08748,7.32697,6.66534,6.09541,5.23354,4.57715,4.30132,4.03733,3.81929,3.6102,3.42411,3.2641,3.12115,2.99324,2.87861,2.76442,2.65813,2.56398,2.48034,2.4058,2.3302,2.26335,2.20394,2.14464,2.09205,2.04509,1.98113,1.91864,1.86151,1.80592,1.75179,1.69657,1.63833,1.57554,1.46287,1.30735,0.563858]},{"id":"e7","kind":"curve","label":"5 mg Rapamune tablets \u00b1 SD (n=26)","legend":"5 mg Rapamune tablets \u00b1 SD (n=26)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[6.8564785244438164,4.845915740792295,2.980839817981717,1.7469362162630466,1.3465738774075207,1.0294562762211352,0.8315722677540187,0.687726236170681],"yerr":[null,null,null,null,null,null,null,null],"error_cap":3.0},{"id":"e8","kind":"curve","label":"5 mg nonshellac tablets","legend":"5 mg nonshellac tablets","axis":"y","style":{"color":"#ffb98c","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ffb98c","edge":"#000000","edge_width":1.0}},"x":[0.0,2.16241e-14,0.00113452,0.0320805,0.0662175,0.122837,0.208903,0.330638,0.497805,0.604236,0.727696,0.870738,1.04383,1.13999,1.24898,1.36437,1.42848,1.499,1.59516,1.70414,1.95416,2.22992,3.40424,4.46305,5.15623,5.89449,6.63324,7.36251,8.69177,9.97424,10.6155,11.306,11.9473,12.6378,13.3302,13.9989,14.6676,15.3363,16.005049074188918,16.7516,17.5359,18.3202,19.1044,19.8887,20.78504752680911,21.6814,22.5777,23.5861,24.5944,25.6028,27.1714,28.964,30.8687,32.9975,35.3503,38.0393,41.1764,44.8737,52.2135,63.6435,150.0],"y":[0.0,4.014349718695632e-104,3.91878e-14,0.000255105,0.008108499393549915,0.0992928,0.610817,2.20505,5.30552,7.29096,9.29592,11.0915,12.5328,13.0429,13.4221,13.6407,13.6976,13.717269249042806,13.6853,13.5861,13.2005,12.6574,10.4349,8.90989,8.08748,7.32697,6.66534,6.09541,5.23354,4.57715,4.30132,4.03733,3.81929,3.6102,3.42411,3.2641,3.12115,2.99324,2.87861,2.76442,2.65813,2.56398,2.48034,2.4058,2.3302,2.26335,2.20394,2.14464,2.09205,2.04509,1.98113,1.91864,1.86151,1.80592,1.75179,1.69657,1.63833,1.57554,1.46287,1.30735,0.563858]},{"id":"e9","kind":"curve","label":"5 mg nonshellac tablets \u00b1 SD (n=29)","legend":"5 mg nonshellac tablets \u00b1 SD (n=29)","axis":"y","style":{"color":"#ffb98c","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffb98c","edge":"#000000","edge_width":1.0}},"x":[8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[6.65739124118779,4.562599222312565,2.8484795912016114,1.6933357938479625,1.2349974878904066,1.0074691641692335,0.8078349378273387,0.6781000378594005],"yerr":[null,null,null,null,null,null,null,null],"error_cap":3.0},{"id":"e10","kind":"curve","label":"5 mg shellac tablets","legend":"5 mg shellac tablets","axis":"y","style":{"color":"#d28f66","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d28f66","edge":"#000000","edge_width":1.0}},"x":[0.0,2.16241e-14,0.00113452,0.0320805,0.0662175,0.122837,0.208903,0.330638,0.497805,0.604236,0.727696,0.870738,1.04383,1.13999,1.24898,1.36437,1.42848,1.499,1.59516,1.70414,1.95416,2.22992,3.40424,4.46305,5.15623,5.89449,6.63324,7.36251,8.69177,9.97424,10.6155,11.306,11.9473,12.6378,13.3302,13.9989,14.6676,15.3363,16.005049074188918,16.7516,17.5359,18.3202,19.1044,19.8887,20.78504752680911,21.6814,22.5777,23.5861,24.5944,25.6028,27.1714,28.964,30.8687,32.9975,35.3503,38.0393,41.1764,44.8737,52.2135,63.6435,150.0],"y":[0.0,4.014349718695632e-104,3.91878e-14,0.000255105,0.008108499393549915,0.0992928,0.610817,2.20505,5.30552,7.29096,9.29592,11.0915,12.5328,13.0429,13.4221,13.6407,13.6976,13.717269249042806,13.6853,13.5861,13.2005,12.6574,10.4349,8.90989,8.08748,7.32697,6.66534,6.09541,5.23354,4.57715,4.30132,4.03733,3.81929,3.6102,3.42411,3.2641,3.12115,2.99324,2.87861,2.76442,2.65813,2.56398,2.48034,2.4058,2.3302,2.26335,2.20394,2.14464,2.09205,2.04509,1.98113,1.91864,1.86151,1.80592,1.75179,1.69657,1.63833,1.57554,1.46287,1.30735,0.563858]},{"id":"e11","kind":"curve","label":"5 mg shellac tablets \u00b1 SD (n=25)","legend":"5 mg shellac tablets \u00b1 SD (n=25)","axis":"y","style":{"color":"#d28f66","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d28f66","edge":"#000000","edge_width":1.0}},"x":[8.0,12.0,24.0,48.0,72.0,96.0,120.0,144.0],"y":[6.964773255445722,4.789033659862003,2.926145509394896,1.697711338534908,1.299536772022855,1.0394106403839367,0.8629668008828538,0.7093851823710616],"yerr":[null,null,null,null,null,null,null,null],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -265,9 +264,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py">korthbradley2012.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py">korthbradley2012.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study KorthBradley2012.&#34;&#34;&#34;
 
+import itertools
 from typing import ClassVar, override
 
 from pkpdsim.metadata import (
@@ -298,10 +298,10 @@ class KorthBradley2012(RapamycinSimulationExperiment):
     Healthy subjects (29 men, 1 woman; 14 black, 16 white; 79 kg) took a single
     dose of 5 mg sirolimus as 5 x 1 mg Rapamune tablets (reference) or as
     10 x 0.5 mg tablets of two prototypes (nonshellac, shellac) in a randomized
-    crossover after an overnight fast of at least 10 h (Fig1, 0-144 h, and
-    Fig2, 0-6 h, mean and SE). The formulations are bioequivalent and are
-    simulated alike. Fig1 is mapped, Fig2 (the early phase on a linear axis)
-    is plotted.
+    crossover after an overnight fast of at least 10 h (Fig1, 8-144 h, mean,
+    and Fig2, 0.5-5 h, mean and SE; the early markers of Fig1 overlap). The
+    formulations are bioequivalent and are simulated alike. Both figures are
+    mapped.
     &#34;&#34;&#34;
 
     interventions: ClassVar[list[str]] = [&#34;RAP_T5&#34;, &#34;RAP_NS5&#34;, &#34;RAP_S5&#34;]
@@ -327,7 +327,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith(&#34;rapamycin&#34;):
-                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.rap)
+                    dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr[&#34;rap&#34;])
 
                 dsets[label] = dset
 
@@ -346,7 +346,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
                     &#34;BW&#34;: Q(79, &#34;kg&#34;),
                     # dose
                     &#34;PODOSE_rap&#34;: Q(5, &#34;mg&#34;),
-                    &#34;GU__fed&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
+                    &#34;FED&#34;: Q(self.fasting_map[&#34;fasted&#34;], &#34;dimensionless&#34;),
                 },
             )
 
@@ -356,12 +356,17 @@ class KorthBradley2012(RapamycinSimulationExperiment):
     def fit_mappings(self) -&gt; dict[str, FitMapping]:
 
         mappings = {}
-        for intervention in self.interventions:
-            mappings[f&#34;fm_rap_{intervention}&#34;] = FitMapping(
+        # Fig1 has the data from 8 h, Fig2 the absorption (0.5 to 5 h), whose
+        # markers overlap in Fig1
+        for intervention, (key, dataset) in itertools.product(
+            self.interventions,
+            [(&#34;fm_rap&#34;, &#34;rapamycin&#34;), (&#34;fm_rap2&#34;, &#34;rapamycin2&#34;)],
+        ):
+            mappings[f&#34;{key}_{intervention}&#34;] = FitMapping(
                 self,
                 reference=FitData(
                     self,
-                    dataset=f&#34;rapamycin_{intervention}&#34;,
+                    dataset=f&#34;{dataset}_{intervention}&#34;,
                     xid=&#34;time&#34;,
                     yid=&#34;mean&#34;,
                     yid_sd=&#34;mean_sd&#34;,
@@ -371,7 +376,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
                     self,
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -411,7 +416,7 @@ class KorthBradley2012(RapamycinSimulationExperiment):
                 plot.add_data(
                     task=f&#34;task_rap_{intervention}&#34;,
                     xid=&#34;time&#34;,
-                    yid=&#34;[Cveblood_rap]&#34;,
+                    yid=&#34;Carm_blood_rap&#34;,
                     label=label,
                     color=color,
                 )
@@ -441,11 +446,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py" title="../../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py">korthbradley2012.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py" title="../../../src/pkdb_models/models/rapamycin/experiments/studies/korthbradley2012.py">korthbradley2012.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -559,14 +563,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

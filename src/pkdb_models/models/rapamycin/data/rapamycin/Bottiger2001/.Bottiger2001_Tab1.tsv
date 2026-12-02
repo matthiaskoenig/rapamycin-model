@@ -1,13 +1,13 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Bottiger2001	all	18.0	RAP10	cmax	rapamycin	blood	LC MS/MS	NA	NA	67.0	55.0	85.0	NA	NA	NA	ng/ml	NA
-Bottiger2001	all	18.0	RAP10	tmax	rapamycin	blood	LC MS/MS	NA	NA	0.76	0.65	0.88	NA	NA	NA	hr	NA
-Bottiger2001	all	18.0	RAP10	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	736.0	595.0	908.0	NA	NA	NA	ng*hr/ml	unclear if AUC end or inf
-Bottiger2001	all	18.0	RAP10	thalf	rapamycin	blood	LC MS/MS	NA	NA	79.0	65.0	95.0	NA	NA	NA	hr	NA
-Bottiger2001	all 	18.0	RAP10	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	179.0	139.0	229.0	NA	NA	NA	ml/hr/kg	CL/F
-Bottiger2001	all	18.0	RAP10	vd	rapamycin	blood	LC MS/MS	NA	NA	15.0	11.0	19.0	NA	NA	NA	l/kg	Vss/F
-Bottiger2001	all	18.0	RAP10, DIL120	cmax	rapamycin	blood	LC MS/MS	NA	NA	96.0	82.0	112.0	NA	NA	NA	ng/ml	NA
-Bottiger2001	all	18.0	RAP10, DIL120	tmax	rapamycin	blood	LC MS/MS	NA	NA	1.04	0.8	1.36	NA	NA	NA	hr	NA
-Bottiger2001	all	18.0	RAP10, DIL120	auc_inf	rapamycin	blood	LC MS/MS	NA	NA	1178.0	981.0	1415.0	NA	NA	NA	ng*hr/ml	unclear if AUC end or inf
-Bottiger2001	all	18.0	RAP10, DIL120	thalf	rapamycin	blood	LC MS/MS	NA	NA	67.0	55.0	80.0	NA	NA	NA	hr	NA
-Bottiger2001	all	18.0	RAP10, DIL120	oral-clearance	rapamycin	blood	LC MS/MS	NA	NA	112.0	91.0	134.0	NA	NA	NA	ml/hr/kg	CL/F
-Bottiger2001	all	18.0	RAP10, DIL120	vd	rapamycin	blood	LC MS/MS	NA	NA	8.0	6.8	9.4	NA	NA	NA	l/kg	Vss/F
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	auc_inf	geometric mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_DIL120_1H_BEFORE_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	777.0	2786.0	1178.0	NA	NA	ng*hr/ml	95% CI 981-1415 (Table I); min and max are the range of the individual values from the Results text
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	cmax	geometric mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_DIL120_1H_BEFORE_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	96.0	NA	NA	ng/ml	95% CI 82-112 (Table I)
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	oral clearance	geometric mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_DIL120_1H_BEFORE_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	112.0	NA	NA	ml/hr/kg	95% CI 91-134 (Table I); CL/F = dose/AUC (Methods)
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	thalf	geometric mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_DIL120_1H_BEFORE_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	39.0	167.0	67.0	NA	NA	hr	95% CI 55-80 (Table I); min and max are the range of the individual values from the Results text
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	tmax	geometric mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_DIL120_1H_BEFORE_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.04	NA	NA	hr	95% CI 0.80-1.36 (Table I)
+Bottiger2001	all	NA	18	DIL120_1H_BEFORE,RAP10	vd_ss	geometric mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_DIL120_1H_BEFORE_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	8.0	NA	NA	l/kg	95% CI 6.8-9.4 (Table I); Vss/F, apparent oral steady-state volume of distribution (CL/F x MRT, Methods)
+Bottiger2001	all	NA	18	RAP10	auc_inf	geometric mean	NA	rapamycin	blood	LC MS/MS	auc_inf_rapamycin_blood_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	317.0	1487.0	736.0	NA	NA	ng*hr/ml	95% CI 595-908 (Table I); min and max are the range of the individual values from the Results text
+Bottiger2001	all	NA	18	RAP10	cmax	geometric mean	NA	rapamycin	blood	LC MS/MS	cmax_rapamycin_blood_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	67.0	NA	NA	ng/ml	95% CI 55-85 (Table I)
+Bottiger2001	all	NA	18	RAP10	oral clearance	geometric mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	179.0	NA	NA	ml/hr/kg	95% CI 139-229 (Table I); CL/F = dose/AUC (Methods)
+Bottiger2001	all	NA	18	RAP10	thalf	geometric mean	NA	rapamycin	blood	LC MS/MS	thalf_rapamycin_blood_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	37.0	253.0	79.0	NA	NA	hr	95% CI 65-95 (Table I); min and max are the range of the individual values from the Results text
+Bottiger2001	all	NA	18	RAP10	tmax	geometric mean	NA	rapamycin	blood	LC MS/MS	tmax_rapamycin_blood_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.76	NA	NA	hr	95% CI 0.65-0.88 (Table I)
+Bottiger2001	all	NA	18	RAP10	vd_ss	geometric mean	NA	rapamycin	blood	LC MS/MS	vd_ss_rapamycin_blood_RAP10_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	15.0	NA	NA	l/kg	95% CI 11-19 (Table I); Vss/F, apparent oral steady-state volume of distribution (CL/F x MRT, Methods)

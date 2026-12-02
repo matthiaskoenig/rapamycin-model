@@ -1,0 +1,2 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2008	CONTROL	NA	9	RAP15	oral clearance	geometric mean	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_CONTROL_Text	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	292.0	NA	NA	ml/hr/kg	geometric mean CL/F of the healthy subjects of the current study (Discussion: 204 vs 292 mL/h/kg)

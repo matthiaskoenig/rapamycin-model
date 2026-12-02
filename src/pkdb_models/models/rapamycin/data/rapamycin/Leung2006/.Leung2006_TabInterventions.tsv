@@ -1,3 +1,2 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Leung2006	RAP40	0	NA	hr	oral	single dose	dosing	solution	rapamycin	40	mg	NA
-Leung2006	RAP42	0	NA	hr	oral	single dose	dosing	solution	rapamycin	42	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Leung2006	RAP42	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	42.0	mg	Nominal 40 mg, actual dose 42 mg of [14C]sirolimus (100 uCi) in 8 mL vehicle (ethanol 2%, polysorbate 80 1%, Phosal 50 PG), mixed with about 2 ounces of water and drunk as a solution after a fast of about 10 h.

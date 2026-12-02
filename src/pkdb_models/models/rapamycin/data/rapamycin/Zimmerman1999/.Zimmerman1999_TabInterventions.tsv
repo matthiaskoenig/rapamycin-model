@@ -1,3 +1,4 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Zimmerman1999	FASTED	0	NA	hr	oral	single dose	dosing	solution	rapamycin	15	mg	NA
-Zimmerman1999	FED	0	NA	hr	oral	single dose	dosing	solution	rapamycin	15	mg	fed
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Zimmerman1999	FASTED	NA	NA	NA	NA	NA	NA	NA	fasting	NA	NA	NA	NA	overnight fast continued until a standardized lunch 4 h after the dose
+Zimmerman1999	FED	NA	NA	NA	NA	NA	NA	NA	metabolic challenge	NA	NA	NA	NA	high-fat breakfast after an overnight fast (two eggs fried in butter, two pieces of bacon, two pieces of toast with butter, 4 ounces of hashed brown potatoes cooked in butter, 8 ounces of whole milk), eaten over 20 min; dose within 10 min of finishing the meal; standardized lunch 4 h after the dose
+Zimmerman1999	RAP15	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	15.0	mg	15 mg/3 mL nonaqueous oral solution of sirolimus with 240 mL water at about 8:00 a.m.; periods separated by a washout of at least 3 weeks

@@ -1,0 +1,23 @@
+{
+  "study": "Zimmerman2008",
+  "collected": "2025-09-08",
+  "dating": "git",
+  "dating_commit": "e05cca2f153df5b6f07c8b093f3e47a510581d4c",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01086",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Zimmerman2008_Fig1.tsv": "99b8c192701f65b62c81a637ac0a9c74caaf8b9e3e1521b5489b20190d598219",
+    ".Zimmerman2008_Fig2.tsv": "f8e133b09985bcdf1e84c0a93c9ce045266fa6bab0e3e47d38ee150ed614415a",
+    ".Zimmerman2008_Tab2.tsv": "dacecd5d156c302c0db5113d21a8d13ba2be5ec32f6351cd9c2cc23474b6e67f",
+    ".Zimmerman2008_Tab3.tsv": "a817c85afaffe810dce73c30beb6144880c6c7308ad50d5dea269dfafbd8458d",
+    ".Zimmerman2008_TabGroups.tsv": "e43b443813b2d51e1551c38bb35f9fee00f3de37e01398e5a37bb2203237c599",
+    ".Zimmerman2008_TabIndividuals.tsv": "7bd1e845980a4651998c269c9fb3a09e4fd0f0d74dd35d6613357648d1970c66",
+    ".Zimmerman2008_TabInterventions.tsv": "f1131105ecbd632caae6610285e0d658e6026185be0c45d31f2a677646bdbc1c",
+    ".Zimmerman2008_Text.tsv": "4811f7da65cc4d8774ae67c24c84ec07b7a8e6da02d739e89853712942a4135a"
+  },
+  "versions": {}
+}

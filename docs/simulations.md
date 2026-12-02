@@ -1,7 +1,6 @@
 # Simulations
 
 * [Simulation report](https://matthiaskoenig.github.io/rapamycin-model/simulations/index.html)
-* [Simulation report with the confidence interval](https://matthiaskoenig.github.io/rapamycin-model/simulations_uncertainty/index.html)
 
 | Experiment |
 | --- |

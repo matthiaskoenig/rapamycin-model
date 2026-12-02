@@ -1,8 +1,9 @@
 {
   "experiment_id": "DoseDependencyExperiment",
-  "base_path": "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -11,19 +12,19 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
         "Afeces_rap",
-        "Afeces_rx",
-        "Aurine_rx",
-        "[Cve_rx]",
-        "[Cveblood_rap]",
-        "[Cveplasma_rap]",
+        "Afeces_rap_m",
+        "Aurine_rap_m",
+        "Carm_blood_rap",
+        "Carm_blood_rap_m",
+        "Carm_rap",
         "time"
       ],
       "parameters": {}
@@ -13608,11 +13609,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_2__conc__Cveblood_rap": {
+    "task_rap_PO_2__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_2__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_PO_2__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_PO_2",
       "dataset": null,
@@ -13621,11 +13622,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_2__conc__Cveplasma_rap": {
+    "task_rap_PO_2__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_2__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_PO_2__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_PO_2",
       "dataset": null,
@@ -13634,11 +13635,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_2__conc__Cve_rx": {
+    "task_rap_PO_2__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_2__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_PO_2__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_PO_2",
       "dataset": null,
@@ -13647,11 +13648,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_2__Aurine_rx": {
+    "task_rap_PO_2__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_2__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_PO_2__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_PO_2",
       "dataset": null,
@@ -13673,11 +13674,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_2__Afeces_rx": {
+    "task_rap_PO_2__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_2__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_PO_2__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_PO_2",
       "dataset": null,
@@ -13699,11 +13700,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_5__conc__Cveblood_rap": {
+    "task_rap_PO_5__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_5__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_PO_5__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_PO_5",
       "dataset": null,
@@ -13712,11 +13713,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_5__conc__Cveplasma_rap": {
+    "task_rap_PO_5__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_5__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_PO_5__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_PO_5",
       "dataset": null,
@@ -13725,11 +13726,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_5__conc__Cve_rx": {
+    "task_rap_PO_5__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_5__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_PO_5__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_PO_5",
       "dataset": null,
@@ -13738,11 +13739,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_5__Aurine_rx": {
+    "task_rap_PO_5__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_5__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_PO_5__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_PO_5",
       "dataset": null,
@@ -13764,11 +13765,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_5__Afeces_rx": {
+    "task_rap_PO_5__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_5__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_PO_5__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_PO_5",
       "dataset": null,
@@ -13790,11 +13791,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_10__conc__Cveblood_rap": {
+    "task_rap_PO_10__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_10__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_PO_10__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_PO_10",
       "dataset": null,
@@ -13803,11 +13804,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_10__conc__Cveplasma_rap": {
+    "task_rap_PO_10__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_10__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_PO_10__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_PO_10",
       "dataset": null,
@@ -13816,11 +13817,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_10__conc__Cve_rx": {
+    "task_rap_PO_10__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_10__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_PO_10__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_PO_10",
       "dataset": null,
@@ -13829,11 +13830,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_10__Aurine_rx": {
+    "task_rap_PO_10__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_10__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_PO_10__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_PO_10",
       "dataset": null,
@@ -13855,11 +13856,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_10__Afeces_rx": {
+    "task_rap_PO_10__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_10__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_PO_10__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_PO_10",
       "dataset": null,
@@ -13881,11 +13882,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_15__conc__Cveblood_rap": {
+    "task_rap_PO_15__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_15__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_PO_15__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_PO_15",
       "dataset": null,
@@ -13894,11 +13895,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_15__conc__Cveplasma_rap": {
+    "task_rap_PO_15__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_15__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_PO_15__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_PO_15",
       "dataset": null,
@@ -13907,11 +13908,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_15__conc__Cve_rx": {
+    "task_rap_PO_15__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_15__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_PO_15__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_PO_15",
       "dataset": null,
@@ -13920,11 +13921,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_15__Aurine_rx": {
+    "task_rap_PO_15__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_15__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_PO_15__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_PO_15",
       "dataset": null,
@@ -13946,11 +13947,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_15__Afeces_rx": {
+    "task_rap_PO_15__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_15__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_PO_15__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_PO_15",
       "dataset": null,
@@ -13972,11 +13973,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_20__conc__Cveblood_rap": {
+    "task_rap_PO_20__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_20__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_PO_20__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_PO_20",
       "dataset": null,
@@ -13985,11 +13986,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_20__conc__Cveplasma_rap": {
+    "task_rap_PO_20__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_20__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_PO_20__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_PO_20",
       "dataset": null,
@@ -13998,11 +13999,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_20__conc__Cve_rx": {
+    "task_rap_PO_20__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_20__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_PO_20__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_PO_20",
       "dataset": null,
@@ -14011,11 +14012,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_20__Aurine_rx": {
+    "task_rap_PO_20__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_20__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_PO_20__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_PO_20",
       "dataset": null,
@@ -14037,11 +14038,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_20__Afeces_rx": {
+    "task_rap_PO_20__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_20__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_PO_20__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_PO_20",
       "dataset": null,
@@ -14063,11 +14064,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_40__conc__Cveblood_rap": {
+    "task_rap_PO_40__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_40__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_PO_40__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_PO_40",
       "dataset": null,
@@ -14076,11 +14077,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_40__conc__Cveplasma_rap": {
+    "task_rap_PO_40__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_PO_40__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_PO_40__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_PO_40",
       "dataset": null,
@@ -14089,11 +14090,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_40__conc__Cve_rx": {
+    "task_rap_PO_40__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_40__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_PO_40__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_PO_40",
       "dataset": null,
@@ -14102,11 +14103,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_40__Aurine_rx": {
+    "task_rap_PO_40__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_40__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_PO_40__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_PO_40",
       "dataset": null,
@@ -14128,11 +14129,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_PO_40__Afeces_rx": {
+    "task_rap_PO_40__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_PO_40__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_PO_40__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_PO_40",
       "dataset": null,
@@ -14154,11 +14155,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_2__conc__Cveblood_rap": {
+    "task_rap_IV_2__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_2__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_IV_2__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_IV_2",
       "dataset": null,
@@ -14167,11 +14168,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_2__conc__Cveplasma_rap": {
+    "task_rap_IV_2__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_2__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_IV_2__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_IV_2",
       "dataset": null,
@@ -14180,11 +14181,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_2__conc__Cve_rx": {
+    "task_rap_IV_2__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_2__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_IV_2__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_IV_2",
       "dataset": null,
@@ -14193,11 +14194,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_2__Aurine_rx": {
+    "task_rap_IV_2__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_2__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_IV_2__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_IV_2",
       "dataset": null,
@@ -14219,11 +14220,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_2__Afeces_rx": {
+    "task_rap_IV_2__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_2__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_IV_2__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_IV_2",
       "dataset": null,
@@ -14245,11 +14246,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_5__conc__Cveblood_rap": {
+    "task_rap_IV_5__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_5__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_IV_5__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_IV_5",
       "dataset": null,
@@ -14258,11 +14259,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_5__conc__Cveplasma_rap": {
+    "task_rap_IV_5__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_5__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_IV_5__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_IV_5",
       "dataset": null,
@@ -14271,11 +14272,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_5__conc__Cve_rx": {
+    "task_rap_IV_5__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_5__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_IV_5__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_IV_5",
       "dataset": null,
@@ -14284,11 +14285,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_5__Aurine_rx": {
+    "task_rap_IV_5__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_5__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_IV_5__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_IV_5",
       "dataset": null,
@@ -14310,11 +14311,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_5__Afeces_rx": {
+    "task_rap_IV_5__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_5__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_IV_5__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_IV_5",
       "dataset": null,
@@ -14336,11 +14337,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_10__conc__Cveblood_rap": {
+    "task_rap_IV_10__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_10__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_IV_10__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_IV_10",
       "dataset": null,
@@ -14349,11 +14350,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_10__conc__Cveplasma_rap": {
+    "task_rap_IV_10__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_10__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_IV_10__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_IV_10",
       "dataset": null,
@@ -14362,11 +14363,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_10__conc__Cve_rx": {
+    "task_rap_IV_10__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_10__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_IV_10__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_IV_10",
       "dataset": null,
@@ -14375,11 +14376,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_10__Aurine_rx": {
+    "task_rap_IV_10__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_10__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_IV_10__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_IV_10",
       "dataset": null,
@@ -14401,11 +14402,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_10__Afeces_rx": {
+    "task_rap_IV_10__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_10__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_IV_10__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_IV_10",
       "dataset": null,
@@ -14427,11 +14428,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_15__conc__Cveblood_rap": {
+    "task_rap_IV_15__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_15__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_IV_15__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_IV_15",
       "dataset": null,
@@ -14440,11 +14441,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_15__conc__Cveplasma_rap": {
+    "task_rap_IV_15__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_15__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_IV_15__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_IV_15",
       "dataset": null,
@@ -14453,11 +14454,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_15__conc__Cve_rx": {
+    "task_rap_IV_15__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_15__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_IV_15__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_IV_15",
       "dataset": null,
@@ -14466,11 +14467,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_15__Aurine_rx": {
+    "task_rap_IV_15__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_15__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_IV_15__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_IV_15",
       "dataset": null,
@@ -14492,11 +14493,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_15__Afeces_rx": {
+    "task_rap_IV_15__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_15__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_IV_15__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_IV_15",
       "dataset": null,
@@ -14518,11 +14519,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_20__conc__Cveblood_rap": {
+    "task_rap_IV_20__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_20__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_IV_20__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_IV_20",
       "dataset": null,
@@ -14531,11 +14532,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_20__conc__Cveplasma_rap": {
+    "task_rap_IV_20__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_20__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_IV_20__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_IV_20",
       "dataset": null,
@@ -14544,11 +14545,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_20__conc__Cve_rx": {
+    "task_rap_IV_20__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_20__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_IV_20__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_IV_20",
       "dataset": null,
@@ -14557,11 +14558,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_20__Aurine_rx": {
+    "task_rap_IV_20__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_20__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_IV_20__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_IV_20",
       "dataset": null,
@@ -14583,11 +14584,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_20__Afeces_rx": {
+    "task_rap_IV_20__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_20__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_IV_20__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_IV_20",
       "dataset": null,
@@ -14609,11 +14610,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_40__conc__Cveblood_rap": {
+    "task_rap_IV_40__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_40__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_IV_40__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_IV_40",
       "dataset": null,
@@ -14622,11 +14623,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_40__conc__Cveplasma_rap": {
+    "task_rap_IV_40__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_IV_40__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_IV_40__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_IV_40",
       "dataset": null,
@@ -14635,11 +14636,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_40__conc__Cve_rx": {
+    "task_rap_IV_40__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_40__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_IV_40__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_IV_40",
       "dataset": null,
@@ -14648,11 +14649,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_40__Aurine_rx": {
+    "task_rap_IV_40__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_40__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_IV_40__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_IV_40",
       "dataset": null,
@@ -14674,11 +14675,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_IV_40__Afeces_rx": {
+    "task_rap_IV_40__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_IV_40__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_IV_40__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_IV_40",
       "dataset": null,
@@ -14709,7 +14710,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot0_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -14740,7 +14741,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot0_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__conc__Cveblood_rap",
+                "y": "task_rap_PO_2__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -14766,13 +14767,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot0_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__conc__Cveblood_rap",
+                "y": "task_rap_PO_5__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -14798,13 +14801,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot0_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__conc__Cveblood_rap",
+                "y": "task_rap_PO_10__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -14830,13 +14835,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot0_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__conc__Cveblood_rap",
+                "y": "task_rap_PO_15__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -14862,13 +14869,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot0_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__conc__Cveblood_rap",
+                "y": "task_rap_PO_20__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -14894,13 +14903,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot0_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__conc__Cveblood_rap",
+                "y": "task_rap_PO_40__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -14926,11 +14937,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -14945,7 +14960,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot1_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -14976,7 +14991,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot1_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__conc__Cveplasma_rap",
+                "y": "task_rap_PO_2__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15002,13 +15017,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot1_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__conc__Cveplasma_rap",
+                "y": "task_rap_PO_5__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15034,13 +15051,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot1_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__conc__Cveplasma_rap",
+                "y": "task_rap_PO_10__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15066,13 +15085,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot1_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__conc__Cveplasma_rap",
+                "y": "task_rap_PO_15__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15098,13 +15119,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot1_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__conc__Cveplasma_rap",
+                "y": "task_rap_PO_20__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15130,13 +15153,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot1_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__conc__Cveplasma_rap",
+                "y": "task_rap_PO_40__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15162,11 +15187,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -15181,7 +15210,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot2_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -15212,7 +15241,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot2_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__conc__Cve_rx",
+                "y": "task_rap_PO_2__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15238,13 +15267,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot2_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__conc__Cve_rx",
+                "y": "task_rap_PO_5__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15270,13 +15301,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot2_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__conc__Cve_rx",
+                "y": "task_rap_PO_10__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15302,13 +15335,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot2_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__conc__Cve_rx",
+                "y": "task_rap_PO_15__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15334,13 +15369,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot2_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__conc__Cve_rx",
+                "y": "task_rap_PO_20__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15366,13 +15403,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot2_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__conc__Cve_rx",
+                "y": "task_rap_PO_40__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15398,11 +15437,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -15417,7 +15460,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot3_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -15448,7 +15491,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot3_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__conc__Cveblood_rap",
+                "y": "task_rap_PO_2__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15474,13 +15517,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot3_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__conc__Cveblood_rap",
+                "y": "task_rap_PO_5__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15506,13 +15551,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot3_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__conc__Cveblood_rap",
+                "y": "task_rap_PO_10__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15538,13 +15585,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot3_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__conc__Cveblood_rap",
+                "y": "task_rap_PO_15__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15570,13 +15619,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot3_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__conc__Cveblood_rap",
+                "y": "task_rap_PO_20__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15602,13 +15653,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot3_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__conc__Cveblood_rap",
+                "y": "task_rap_PO_40__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15634,11 +15687,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -15653,7 +15710,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot4_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -15684,7 +15741,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot4_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__conc__Cveplasma_rap",
+                "y": "task_rap_PO_2__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15710,13 +15767,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot4_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__conc__Cveplasma_rap",
+                "y": "task_rap_PO_5__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15742,13 +15801,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot4_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__conc__Cveplasma_rap",
+                "y": "task_rap_PO_10__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15774,13 +15835,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot4_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__conc__Cveplasma_rap",
+                "y": "task_rap_PO_15__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15806,13 +15869,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot4_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__conc__Cveplasma_rap",
+                "y": "task_rap_PO_20__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15838,13 +15903,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot4_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__conc__Cveplasma_rap",
+                "y": "task_rap_PO_40__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15870,11 +15937,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -15889,7 +15960,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot5_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -15920,7 +15991,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot5_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__conc__Cve_rx",
+                "y": "task_rap_PO_2__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15946,13 +16017,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot5_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__conc__Cve_rx",
+                "y": "task_rap_PO_5__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -15978,13 +16051,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot5_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__conc__Cve_rx",
+                "y": "task_rap_PO_10__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16010,13 +16085,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot5_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__conc__Cve_rx",
+                "y": "task_rap_PO_15__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16042,13 +16119,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot5_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__conc__Cve_rx",
+                "y": "task_rap_PO_20__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16074,13 +16153,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot5_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__conc__Cve_rx",
+                "y": "task_rap_PO_40__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16106,11 +16187,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -16125,7 +16210,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot6_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -16137,7 +16222,7 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot6_yaxis",
-              "name": "rapamycin metabolites \nurine [\u00b5mole]",
+              "name": "rapamycin metabolites \nurine [\u03bcmol]",
               "label": "rapamycin metabolites \nurine",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -16156,7 +16241,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot6_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__Aurine_rx",
+                "y": "task_rap_PO_2__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16182,13 +16267,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot6_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__Aurine_rx",
+                "y": "task_rap_PO_5__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16214,13 +16301,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot6_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__Aurine_rx",
+                "y": "task_rap_PO_10__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16246,13 +16335,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot6_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__Aurine_rx",
+                "y": "task_rap_PO_15__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16278,13 +16369,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot6_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__Aurine_rx",
+                "y": "task_rap_PO_20__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16310,13 +16403,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot6_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__Aurine_rx",
+                "y": "task_rap_PO_40__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16342,11 +16437,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -16361,7 +16460,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot7_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -16373,7 +16472,7 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot7_yaxis",
-              "name": "rapamycin feces [\u00b5mole]",
+              "name": "rapamycin feces [\u03bcmol]",
               "label": "rapamycin feces",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -16418,6 +16517,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -16450,6 +16551,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -16482,6 +16585,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -16514,6 +16619,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -16546,6 +16653,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -16578,11 +16687,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -16597,7 +16710,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot8_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -16609,7 +16722,7 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_rap_PO__plot8_yaxis",
-              "name": "rapamycin metabolites \nfeces [\u00b5mole]",
+              "name": "rapamycin metabolites \nfeces [\u03bcmol]",
               "label": "rapamycin metabolites \nfeces",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -16628,7 +16741,7 @@
                 "sid": "Fig_dose_dependency_rap_PO__plot8_curve0",
                 "name": "2 mg PO",
                 "x": "task_rap_PO_2__time",
-                "y": "task_rap_PO_2__Afeces_rx",
+                "y": "task_rap_PO_2__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16654,13 +16767,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot8_curve1",
                 "name": "5 mg PO",
                 "x": "task_rap_PO_5__time",
-                "y": "task_rap_PO_5__Afeces_rx",
+                "y": "task_rap_PO_5__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16686,13 +16801,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot8_curve2",
                 "name": "10 mg PO",
                 "x": "task_rap_PO_10__time",
-                "y": "task_rap_PO_10__Afeces_rx",
+                "y": "task_rap_PO_10__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16718,13 +16835,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot8_curve3",
                 "name": "15 mg PO",
                 "x": "task_rap_PO_15__time",
-                "y": "task_rap_PO_15__Afeces_rx",
+                "y": "task_rap_PO_15__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16750,13 +16869,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot8_curve4",
                 "name": "20 mg PO",
                 "x": "task_rap_PO_20__time",
-                "y": "task_rap_PO_20__Afeces_rx",
+                "y": "task_rap_PO_20__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16782,13 +16903,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_PO__plot8_curve5",
                 "name": "40 mg PO",
                 "x": "task_rap_PO_40__time",
-                "y": "task_rap_PO_40__Afeces_rx",
+                "y": "task_rap_PO_40__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16814,18 +16937,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig_dose_dependency_rap_IV": {
       "sid": "Fig_dose_dependency_rap_IV",
@@ -16847,7 +16975,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot0_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -16878,7 +17006,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot0_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__conc__Cveblood_rap",
+                "y": "task_rap_IV_2__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16904,13 +17032,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot0_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__conc__Cveblood_rap",
+                "y": "task_rap_IV_5__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16936,13 +17066,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot0_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__conc__Cveblood_rap",
+                "y": "task_rap_IV_10__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -16968,13 +17100,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot0_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__conc__Cveblood_rap",
+                "y": "task_rap_IV_15__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17000,13 +17134,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot0_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__conc__Cveblood_rap",
+                "y": "task_rap_IV_20__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17032,13 +17168,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot0_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__conc__Cveblood_rap",
+                "y": "task_rap_IV_40__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17064,11 +17202,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -17083,7 +17225,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot1_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -17114,7 +17256,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot1_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__conc__Cveplasma_rap",
+                "y": "task_rap_IV_2__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17140,13 +17282,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot1_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__conc__Cveplasma_rap",
+                "y": "task_rap_IV_5__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17172,13 +17316,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot1_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__conc__Cveplasma_rap",
+                "y": "task_rap_IV_10__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17204,13 +17350,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot1_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__conc__Cveplasma_rap",
+                "y": "task_rap_IV_15__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17236,13 +17384,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot1_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__conc__Cveplasma_rap",
+                "y": "task_rap_IV_20__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17268,13 +17418,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot1_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__conc__Cveplasma_rap",
+                "y": "task_rap_IV_40__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17300,11 +17452,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -17319,7 +17475,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot2_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -17350,7 +17506,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot2_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__conc__Cve_rx",
+                "y": "task_rap_IV_2__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17376,13 +17532,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot2_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__conc__Cve_rx",
+                "y": "task_rap_IV_5__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17408,13 +17566,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot2_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__conc__Cve_rx",
+                "y": "task_rap_IV_10__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17440,13 +17600,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot2_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__conc__Cve_rx",
+                "y": "task_rap_IV_15__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17472,13 +17634,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot2_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__conc__Cve_rx",
+                "y": "task_rap_IV_20__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17504,13 +17668,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot2_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__conc__Cve_rx",
+                "y": "task_rap_IV_40__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17536,11 +17702,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -17555,7 +17725,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot3_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -17586,7 +17756,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot3_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__conc__Cveblood_rap",
+                "y": "task_rap_IV_2__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17612,13 +17782,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot3_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__conc__Cveblood_rap",
+                "y": "task_rap_IV_5__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17644,13 +17816,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot3_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__conc__Cveblood_rap",
+                "y": "task_rap_IV_10__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17676,13 +17850,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot3_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__conc__Cveblood_rap",
+                "y": "task_rap_IV_15__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17708,13 +17884,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot3_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__conc__Cveblood_rap",
+                "y": "task_rap_IV_20__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17740,13 +17918,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot3_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__conc__Cveblood_rap",
+                "y": "task_rap_IV_40__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17772,11 +17952,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -17791,7 +17975,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot4_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -17822,7 +18006,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot4_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__conc__Cveplasma_rap",
+                "y": "task_rap_IV_2__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17848,13 +18032,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot4_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__conc__Cveplasma_rap",
+                "y": "task_rap_IV_5__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17880,13 +18066,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot4_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__conc__Cveplasma_rap",
+                "y": "task_rap_IV_10__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17912,13 +18100,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot4_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__conc__Cveplasma_rap",
+                "y": "task_rap_IV_15__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17944,13 +18134,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot4_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__conc__Cveplasma_rap",
+                "y": "task_rap_IV_20__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -17976,13 +18168,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot4_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__conc__Cveplasma_rap",
+                "y": "task_rap_IV_40__Carm_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18008,11 +18202,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -18027,7 +18225,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot5_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -18058,7 +18256,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot5_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__conc__Cve_rx",
+                "y": "task_rap_IV_2__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18084,13 +18282,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot5_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__conc__Cve_rx",
+                "y": "task_rap_IV_5__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18116,13 +18316,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot5_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__conc__Cve_rx",
+                "y": "task_rap_IV_10__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18148,13 +18350,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot5_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__conc__Cve_rx",
+                "y": "task_rap_IV_15__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18180,13 +18384,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot5_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__conc__Cve_rx",
+                "y": "task_rap_IV_20__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18212,13 +18418,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot5_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__conc__Cve_rx",
+                "y": "task_rap_IV_40__Carm_blood_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18244,11 +18452,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
@@ -18263,7 +18475,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot6_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -18275,7 +18487,7 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot6_yaxis",
-              "name": "rapamycin metabolites \nurine [\u00b5mole]",
+              "name": "rapamycin metabolites \nurine [\u03bcmol]",
               "label": "rapamycin metabolites \nurine",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -18294,7 +18506,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot6_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__Aurine_rx",
+                "y": "task_rap_IV_2__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18320,13 +18532,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot6_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__Aurine_rx",
+                "y": "task_rap_IV_5__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18352,13 +18566,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot6_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__Aurine_rx",
+                "y": "task_rap_IV_10__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18384,13 +18600,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot6_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__Aurine_rx",
+                "y": "task_rap_IV_15__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18416,13 +18634,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot6_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__Aurine_rx",
+                "y": "task_rap_IV_20__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18448,13 +18668,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot6_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__Aurine_rx",
+                "y": "task_rap_IV_40__Aurine_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18480,11 +18702,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -18499,7 +18725,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot7_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -18511,7 +18737,7 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot7_yaxis",
-              "name": "rapamycin feces [\u00b5mole]",
+              "name": "rapamycin feces [\u03bcmol]",
               "label": "rapamycin feces",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -18556,6 +18782,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -18588,6 +18816,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -18620,6 +18850,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -18652,6 +18884,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -18684,6 +18918,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -18716,11 +18952,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -18735,7 +18975,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot8_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -18747,7 +18987,7 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_rap_IV__plot8_yaxis",
-              "name": "rapamycin metabolites \nfeces [\u00b5mole]",
+              "name": "rapamycin metabolites \nfeces [\u03bcmol]",
               "label": "rapamycin metabolites \nfeces",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -18766,7 +19006,7 @@
                 "sid": "Fig_dose_dependency_rap_IV__plot8_curve0",
                 "name": "2 mg IV",
                 "x": "task_rap_IV_2__time",
-                "y": "task_rap_IV_2__Afeces_rx",
+                "y": "task_rap_IV_2__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18792,13 +19032,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot8_curve1",
                 "name": "5 mg IV",
                 "x": "task_rap_IV_5__time",
-                "y": "task_rap_IV_5__Afeces_rx",
+                "y": "task_rap_IV_5__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18824,13 +19066,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot8_curve2",
                 "name": "10 mg IV",
                 "x": "task_rap_IV_10__time",
-                "y": "task_rap_IV_10__Afeces_rx",
+                "y": "task_rap_IV_10__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18856,13 +19100,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot8_curve3",
                 "name": "15 mg IV",
                 "x": "task_rap_IV_15__time",
-                "y": "task_rap_IV_15__Afeces_rx",
+                "y": "task_rap_IV_15__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18888,13 +19134,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot8_curve4",
                 "name": "20 mg IV",
                 "x": "task_rap_IV_20__time",
-                "y": "task_rap_IV_20__Afeces_rx",
+                "y": "task_rap_IV_20__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18920,13 +19168,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_dose_dependency_rap_IV__plot8_curve5",
                 "name": "40 mg IV",
                 "x": "task_rap_IV_40__time",
-                "y": "task_rap_IV_40__Afeces_rx",
+                "y": "task_rap_IV_40__Afeces_rap_m",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -18952,18 +19202,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

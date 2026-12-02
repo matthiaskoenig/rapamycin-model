@@ -46,19 +46,10 @@ class Bottiger2001(RapamycinSimulationExperiment):
         "RAP10": "10 mg",
         "RAP10_DIL120": "10 mg 1 h after diltiazem 120 mg",
     }
-    #: the residual activity of CYP3A4, CYP3A5 and P-glycoprotein of the gut wall
-    #: under diltiazem; the liver is not inhibited (half-life not prolonged,
-    #: 79 h alone and 67 h with diltiazem). Diltiazem (and N-desmethyldiltiazem)
-    #: is a mechanism based inhibitor of CYP3A4 and an inhibitor of
-    #: P-glycoprotein; the AUC ratio of sirolimus was 1.60 (90 % CI 1.35-1.90).
-    #: Relative to the near complete inhibition of the first pass by
-    #: cyclosporine taken together with sirolimus (AUC ratio 3.30, residual
-    #: activity 10 %, Zimmerman2003) the effect is 0.39 on a log scale
-    #: (ln 1.60 / ln 3.30), a residual activity of 0.1^0.39 = 40 %. The value is
-    #: not fitted.
-    f_gut_diltiazem: ClassVar[dict[str, float]] = {
-        "RAP10": 1.0,
-        "RAP10_DIL120": 0.4,
+    #: the perpetrator of an arm, the activities of `INTERACTIONS`
+    perpetrators: ClassVar[dict[str, str | None]] = {
+        "RAP10": None,
+        "RAP10_DIL120": "diltiazem",
     }
 
     @override
@@ -71,7 +62,7 @@ class Bottiger2001(RapamycinSimulationExperiment):
                 dset = DataSet.from_df(df_label, self.ureg)
 
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[label] = dset
 
@@ -81,25 +72,22 @@ class Bottiger2001(RapamycinSimulationExperiment):
     def simulations(self) -> dict[str, Simulation]:
         simulations = {}
         for intervention in self.interventions:
-            f_gut = self.f_gut_diltiazem[intervention]
+            perpetrator = self.perpetrators[intervention]
+            # the genotypes are not reported, the reference *3/*3 of the model
+            changes = (
+                self.default_changes()
+                if perpetrator is None
+                else self.interaction_changes(perpetrator)
+            )
             simulations[f"rap_{intervention}"] = Simulation(
                 time_unit="hr",
                 end=150,
                 preinit_changes={
-                    **self.default_changes(),
+                    **changes,
                     # mean of 12 men (82 kg) and 6 women (64 kg)
                     "BW": Q((82 * 12 + 64 * 6) / 18, "kg"),
                     "PODOSE_rap": Q(10, "mg"),
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
-                    # gut CYP3A4, CYP3A5 (genotype not reported, reference *3/*3)
-                    # and P-glycoprotein (inhibition by diltiazem)
-                    "GU__f_cyp3a4": Q(
-                        self.cyp3a4_activity["*1/*1"] * f_gut, "dimensionless"
-                    ),
-                    "GU__f_cyp3a5": Q(
-                        self.cyp3a5_activity["*3/*3"] * f_gut, "dimensionless"
-                    ),
-                    "GU__f_pg": Q(f_gut, "dimensionless"),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                 },
             )
         return simulations
@@ -124,7 +112,7 @@ class Bottiger2001(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -163,7 +151,7 @@ class Bottiger2001(RapamycinSimulationExperiment):
                 plot.add_data(
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                     label=self.labels_intervention[intervention],
                     color=self.colors[intervention],
                 )

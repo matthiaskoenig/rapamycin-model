@@ -1,0 +1,27 @@
+{
+  "study": "Zimmerman1997",
+  "collected": "2025-09-09",
+  "dating": "git",
+  "dating_commit": "a364440bcc4f67cb00b406ed69dbf7dc6a431140",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01083",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Zimmerman1997_Fig1.tsv": "ef1e371d8fcf872137e711d0521013dad421e89adc8f8e7c5eaf26d69b8fe06b",
+    ".Zimmerman1997_Fig2.tsv": "34cedfaed1df23a34e773cfea14d79439b300518344fecbcb1f4b4b5e3875f34",
+    ".Zimmerman1997_Fig3.tsv": "3803dc6f3d2f0aa854ad21b90255229cd36e30b22b094ffdda16325e0c36c1e4",
+    ".Zimmerman1997_Fig4.tsv": "74940984e32e86eb3c11caa7d9d38943aff35982854ea03d70c4fc8127e36bb4",
+    ".Zimmerman1997_Fig6.tsv": "8b337689f63280d3ce15070b9bc536cd1e697d4eb0510ad61243837443d73367",
+    ".Zimmerman1997_Fig6Scatter.tsv": "7c2abc68ff23486fa33fb68bbfc0f478484f4143b94dd5bb340b97a1a37fa5ac",
+    ".Zimmerman1997_Tab2.tsv": "b656bb8e3cd4ddb8a3d369703df6f6834bf581a790e8e6fef9078c7aa61ff716",
+    ".Zimmerman1997_Tab3.tsv": "f1b9c1f46d9a39e45064a225824bad51206fa55c309d73bb8f7a51577c34aee7",
+    ".Zimmerman1997_TabGroups.tsv": "ef92b1abeb3572d9c9d9a5907cbbb45fa0d17d49faa20bca1ab474de3e344d1c",
+    ".Zimmerman1997_TabIndividuals.tsv": "11032d4e5a602ef58244dd4a0972665503389ab630d6768272c4479c2c7d8020",
+    ".Zimmerman1997_TabInterventions.tsv": "80fdef152fa64e945d5b91101a39f12fe9d4e9c99266e5e98e32d06f68ca34f1",
+    ".Zimmerman1997_Text.tsv": "a7dda5088b5b31905f32f01a2facddb0f5dbab2ed9450488125641b6c5823004"
+  },
+  "versions": {}
+}

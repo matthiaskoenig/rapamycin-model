@@ -1,0 +1,22 @@
+{
+  "study": "Kelly1999",
+  "collected": "2025-09-08",
+  "dating": "git",
+  "dating_commit": "e05cca2f153df5b6f07c8b093f3e47a510581d4c",
+  "updated": "2026-10-25",
+  "released": "2025-09-25",
+  "pkdb_id": "PKDB01079",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kelly1999_Fig1.tsv": "b437b4347abead509e9890fda579e6ddeb9018e3cab8920dd4e55413e9b045dc",
+    ".Kelly1999_Tab2.tsv": "9072ac8eb3ba5aecbc6b8f9f08a8eb94b908d8ce2a6b269a576c97c4198ede10",
+    ".Kelly1999_Tab3.tsv": "528074fa5a37f31a11c03c9bc7969a1fdf1dfbcdf3ba8312b39eee865e8c3451",
+    ".Kelly1999_Tab4.tsv": "6948d59ad550e67ad707155ad86a91a1175c27f9899d26ffa4786db753a024f6",
+    ".Kelly1999_TabGroups.tsv": "0cf58ac7446e54bcea50e4dc45ec9517582f9de72592f2d8588f5d33eed01a4d",
+    ".Kelly1999_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Kelly1999_TabInterventions.tsv": "5a3f350fb9cd1e41aeb5edda15f2944032f45162855fd9fc257aed529718f0b4"
+  },
+  "versions": {}
+}

@@ -1,4 +1,9 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Renders2007	TAC	S-14T1R14	NA	hr	oral	single dose	dosing	NR	fujimycin	6.13	mg	"""+/- 2.79mg"" - how to approach that (markedly different dose between groups, assuming 14 days treatment"
-Renders2007	RAP1_3	S-14T1R14	NA	day	oral	multiple dose	dosing	NR	rapamycin	6.5	mg	6.5 +- 4.5 mg in CYP3A5 expressors, assuming 14 days treatment
-Renders2007	RAP3_3	S-14T1R14	NA	day	oral	multiple dose	dosing	NR	rapamycin	2.31	mg	2.31 +- 1.06 mg in CYP3A5 non-expressors, assuming 14 days treatment
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Renders2007	RAP	0.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	rapamycin	2.9	mg	Dose of the 10 patients with a pharmacokinetic profile (Results). Time 0 is the dose before the concentration-time profile, taken at steady state (Methods); dosing interval not reported.
+Renders2007	RAPcohort	NA	NA	NA	NA	NA	oral	multiple dose	qualitative dosing	NR	rapamycin	NA	mg	Maintenance treatment; daily dose adjusted by the treating physician to the steady-state trough concentration, range 1-8 mg (Methods). Dosing interval not reported.
+Renders2007	RAPcohort_CYP3A5_1_3	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	rapamycin	6.5	mg	Mean dosage of the 4 CYP3A5 expressors (Results). Dosing interval not reported.
+Renders2007	RAPcohort_CYP3A5_3_3	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	rapamycin	2.31	mg	Mean dosage of the 16 CYP3A5 non-expressors (Results). Dosing interval not reported.
+Renders2007	TAC	0.0	NA	hr	NA	NA	oral	multiple dose	dosing	NR	fujimycin	6.13	mg	Individually trough-adjusted dose of the 16 patients with a pharmacokinetic profile (Results). Time 0 is the dose before the concentration-time profile, taken at steady state (Methods); dosing interval not reported.
+Renders2007	TACcohort	NA	NA	NA	NA	NA	oral	multiple dose	qualitative dosing	NR	fujimycin	NA	mg	Maintenance treatment; daily dose adjusted by the treating physician to the steady-state trough concentration, range 1-40 mg (Methods). Dosing interval not reported.
+Renders2007	TACcohort_CYP3A5_3_3	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	fujimycin	5.19	mg	Mean dose of the 116 CYP3A5*3/*3 carriers (Results). Dosing interval not reported.
+Renders2007	TACcohort_CYP3A5exp	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	fujimycin	10.67	mg	Mean dose of the 18 CYP3A5 expressors (Results). Dosing interval not reported.

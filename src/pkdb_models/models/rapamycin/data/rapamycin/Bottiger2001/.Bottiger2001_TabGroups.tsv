@@ -1,13 +1,18 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Bottiger2001	all	18.0	NA	species	18.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	Just as info:
-Bottiger2001	all	18.0	NA	healthy	18.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
-Bottiger2001	all	18.0	NA	sex	12.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Bottiger2001	all	18.0	NA	sex	6.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Bottiger2001	all	18.0	NA	age	18.0	NA	NA	30.4	NA	NA	NA	20.0	43.0	years	NA
-Bottiger2001	all	18.0	NA	weight	18.0	NA	NA	76.0	NA	NA	NA	55.0	92.8	kg	weighed mean of men and women
-Bottiger2001	all	18.0	NA	overnight fast	18.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
-Bottiger2001	all	18.0	NA	blood pressure diastolic	18.0	NA	NA	NA	NA	NA	NA	NA	60.0	mmHg	NA
-Bottiger2001	M	12.0	all	sex	12.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Bottiger2001	F	6.0	all	sex	6.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Bottiger2001	M	12.0	all	weight	12.0	NA	NA	82.0	NA	NA	NA	55.0	92.8	kg	NA
-Bottiger2001	F	6.0	all	weight	6.0	NA	NA	64.0	NA	NA	NA	55.0	92.8	kg	NA
+Bottiger2001	all	18	NA	abstinence alcohol	18	NA	NA	NA	NA	NA	NA	2.0	NA	day	Alcohol, grapefruit and grapefruit juice prohibited 2 days before and throughout the study (Methods).
+Bottiger2001	all	18	NA	abstinence medication	18	NA	NA	NA	NA	NA	NA	14.0	NA	day	No prescription drugs within 1 month and no over-the-counter drugs within 2 weeks before or during the study (Methods).
+Bottiger2001	all	18	NA	age	18	NA	NA	30.4	NA	NA	NA	20.0	43.0	years	NA
+Bottiger2001	all	18	NA	blood pressure diastolic	18	NA	NA	NA	NA	NA	NA	60.0	NA	mmHg	Subjects with low blood pressure (<60 mmHg diastolic) were excluded (Methods).
+Bottiger2001	all	18	NA	healthy	18	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Bottiger2001	all	18	NA	medication	6	NA	Y	NA	NA	NA	NA	NA	NA	NA	Six subjects received single doses of acetaminophen, ibuprofen piconol or levocabastine eye drops during the study (Results).
+Bottiger2001	all	18	NA	overnight fast	18	NA	Y	NA	NA	NA	NA	NA	NA	NA	Fasted from 10:00 PM until at least 4 h after the study drug administration (Methods).
+Bottiger2001	all	18	NA	sex	6	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Bottiger2001	all	18	NA	sex	12	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Bottiger2001	all	18	NA	smoking	18	NA	N	NA	NA	NA	NA	NA	NA	NA	No nicotine-containing products within 3 months of the study (Methods).
+Bottiger2001	all	18	NA	species	18	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Bottiger2001	all	18	NA	weight	18	NA	NA	NA	NA	NA	NA	55.0	92.8	kg	Range 55.0-92.8 kg (Methods); the paper gives the mean weight only per sex.
+Bottiger2001	F	6	all	oral contraceptives	1	NA	Y	NA	NA	NA	NA	NA	NA	NA	One woman took combined oral contraceptives with 30 ug ethinyl estradiol (Results).
+Bottiger2001	F	6	all	sex	6	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Bottiger2001	F	6	all	weight	6	NA	NA	64.0	NA	NA	NA	NA	NA	kg	Mean weight of the women (64 kg) and men (82 kg) (Methods); the range 55.0-92.8 kg is given only for all subjects.
+Bottiger2001	M	12	all	sex	12	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Bottiger2001	M	12	all	weight	12	NA	NA	82.0	NA	NA	NA	NA	NA	kg	Mean weight of the women (64 kg) and men (82 kg) (Methods); the range 55.0-92.8 kg is given only for all subjects.

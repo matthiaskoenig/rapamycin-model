@@ -1,0 +1,10 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2008	GRADE_C	GRADE_C_1	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_1	NA	NA	53.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_2	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_2	NA	NA	67.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_3	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_3	NA	NA	74.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_4	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_4	NA	NA	74.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_5	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_5	NA	NA	81.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_6	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_6	NA	NA	96.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_7	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_7	NA	NA	96.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_8	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_8	NA	NA	145.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA
+Zimmerman2008	GRADE_C	GRADE_C_9	1	RAP15	oral clearance	NA	NA	rapamycin	blood	LC MS/MS	oral_clearance_rapamycin_blood_RAP15_GRADE_C_9	NA	NA	194.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/hr/kg	NA

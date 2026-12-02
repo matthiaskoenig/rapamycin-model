@@ -35,8 +35,7 @@ species = {
         (BQB.IS, "chebi/CHEBI:9168"),
         (BQB.IS, "ncit/C1212"),
     ],
-    "rx": [  # rapamycin metabolite
-    ],
-    "raptot": [  # rapamycin total metabolites
-    ],
+    # the lumped metabolites of rapamycin (demethylated and hydroxylated
+    # species in rapamycin equivalents), which no identifier names
+    "rap_m": [],
 }

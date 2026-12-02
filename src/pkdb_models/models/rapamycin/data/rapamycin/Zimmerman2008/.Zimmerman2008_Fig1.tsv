@@ -1,33 +1,33 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.33	hr	NA	36.9528220066036	NA	NA	6.73645751658511	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.67	hr	NA	70.4349468450385	NA	NA	6.1531362180328	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	1.0	hr	NA	67.5703745304688	NA	NA	4.0787472636227	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	2.0	hr	NA	44.1327522493219	NA	NA	3.45527011158769	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	3.0	hr	NA	31.8707798042103	NA	NA	2.4952477984686	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	5.0	hr	NA	21.0132375885988	NA	NA	1.8356983153405	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	8.0	hr	NA	13.0791401651113	NA	NA	1.6396479289146	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	12.0	hr	NA	8.6641050205308	NA	NA	1.507873731012	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	24.0	hr	NA	5.50144829486554	NA	NA	0.53973756084539	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	48.0	hr	NA	3.7362446312459	NA	NA	0.4218199848558	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	72.0	hr	NA	2.74936425514762	NA	NA	0.31040172765206	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	96.0	hr	NA	2.1342980449273	NA	NA	0.24091386573933	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	120.0	hr	NA	1.70173038844091	NA	NA	0.16697239570567	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	144.0	hr	NA	1.26910776407335	NA	NA	0.14326753600483	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	216.0	hr	NA	0.765394114018671	NA	NA	0.0864125787920941	ng/ml	NA
-Zimmerman2008	NA	CONTROL	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	312.0	hr	NA	0.317720391732028	NA	NA	0.035866944439643	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.33	hr	NA	23.9087406497261	NA	NA	5.0775781685154	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.67	hr	NA	53.881949307434	NA	NA	8.2423467634203	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	1.0	hr	NA	53.0054498715612	NA	NA	9.1403001713902	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	2.0	hr	NA	35.7982085137278	NA	NA	4.4522085025476	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	3.0	hr	NA	25.422616353296	NA	NA	2.9234611968035	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	5.0	hr	NA	19.1647140206663	NA	NA	3.3047778911829	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	8.0	hr	NA	14.9544479073986	NA	NA	2.2875888287746	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	12.0	hr	NA	12.1030166942216	NA	NA	1.5475819234633	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	24.0	hr	NA	9.5180036894828	NA	NA	1.5079670735864	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	48.0	hr	NA	7.6911684845919	NA	NA	1.45999251654091	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	72.0	hr	NA	6.91642640916793	NA	NA	1.42377233871711	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	96.0	hr	NA	5.81759192761166	NA	NA	1.10440564433309	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	120.0	hr	NA	5.09359140016728	NA	NA	0.80705226035265	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	144.0	hr	NA	4.76801058311411	NA	NA	0.75541081937091	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	216.0	hr	NA	3.70727704909982	NA	NA	0.53031903595132	ng/ml	NA
-Zimmerman2008	NA	GRADE_C	9.0	RAP15	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	312.0	hr	NA	2.6270264422063	NA	NA	0.33591118124785	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.0139	day	NA	36.19	NA	21.690000000000012	7.230000000000004	0.5993368333793869	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.0278	day	NA	69.1	NA	18.900000000000034	6.300000000000011	0.2735166425470338	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.0417	day	NA	66.15	NA	13.679999999999964	4.559999999999988	0.2068027210884348	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.0833	day	NA	43.31	NA	11.819999999999993	3.9399999999999977	0.2729161856384205	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.125	day	NA	31.1	NA	8.760000000000005	2.9200000000000017	0.28167202572347283	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.2083	day	NA	20.47	NA	6.27	2.09	0.3063019052271617	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.3333	day	NA	12.76	NA	4.26	1.42	0.3338557993730407	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	0.5	day	NA	8.529	NA	2.910000000000002	0.9700000000000006	0.34118888498065447	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	1.0	day	NA	5.457	NA	1.7670000000000012	0.5890000000000004	0.3238042880703686	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	2.0	day	NA	3.694	NA	1.3859999999999992	0.46199999999999974	0.37520303194369226	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	3.0	day	NA	2.721	NA	1.0229999999999992	0.34099999999999975	0.37596471885336247	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	4.0	day	NA	2.111	NA	0.7919999999999994	0.2639999999999998	0.37517764092846956	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	5.0	day	NA	1.662	NA	0.6120000000000005	0.20400000000000018	0.3682310469314083	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	6.0	day	NA	1.25	NA	0.5130000000000001	0.17100000000000004	0.4104000000000001	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	9.0	day	NA	0.7599	NA	0.2588999999999998	0.08629999999999993	0.3407027240426369	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	CONTROL	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_CONTROL	13.0	day	NA	0.3102	NA	0.13020000000000015	0.04340000000000005	0.41972920696325006	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.0139	day	NA	23.62	NA	22.409999999999997	7.469999999999999	0.9487722269263335	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.0278	day	NA	53.44	NA	23.400000000000013	7.800000000000004	0.43787425149700626	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.0417	day	NA	52.76	NA	22.17	7.390000000000001	0.42020470053070513	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.0833	day	NA	35.26	NA	14.820000000000014	4.940000000000005	0.4203062960862171	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.125	day	NA	25.26	NA	11.489999999999995	3.8299999999999983	0.4548693586698335	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.2083	day	NA	19.14	NA	9.059999999999999	3.0199999999999996	0.47335423197492155	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.3333	day	NA	14.69	NA	7.109999999999998	2.369999999999999	0.4840027229407759	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	0.5	day	NA	12.06	NA	5.279999999999999	1.7599999999999998	0.4378109452736318	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	1.0	day	NA	9.547	NA	4.779	1.593	0.5005760972033099	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	2.0	day	NA	7.715	NA	4.202999999999999	1.4009999999999998	0.5447828904731042	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	3.0	day	NA	6.944	NA	4.041000000000001	1.3470000000000004	0.5819412442396316	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	4.0	day	NA	5.832	NA	3.1800000000000015	1.0600000000000005	0.5452674897119344	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	5.0	day	NA	5.064	NA	2.442	0.8140000000000001	0.4822274881516588	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	6.0	day	NA	4.725	NA	2.4060000000000015	0.8020000000000005	0.5092063492063496	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	9.0	day	NA	3.693	NA	1.6800000000000002	0.56	0.4549147034930951	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman2008	GRADE_C	NA	9	RAP15	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP15_GRADE_C	13.0	day	NA	2.591	NA	1.137	0.379	0.4388267078348128	NA	NA	NA	NA	NA	ng/ml	NA

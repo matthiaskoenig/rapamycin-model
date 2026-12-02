@@ -1,0 +1,23 @@
+{
+  "study": "Tortorici2013",
+  "collected": "2025-08-13",
+  "dating": "git",
+  "dating_commit": "fb18a033f7de3d4514b8918138b9521541dd1d05",
+  "updated": "2026-10-25",
+  "released": "2025-07-22",
+  "pkdb_id": "PKDB01005",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Tortorici2013_Fig1.tsv": "4186693fae48553ce7ca49aca61eb35b9b2fa6c969274d62b66069b100527b8e",
+    ".Tortorici2013_Fig2.tsv": "74e210a33fc65fef4f99e2df3f3883d920f7be3dc2b0fc37577da665ed63a606",
+    ".Tortorici2013_Tab1.tsv": "c6c38222802b0432cc04102dbbe4d95f283854bf2b45e8fe01383bcb737516ab",
+    ".Tortorici2013_Tab2.tsv": "703ef53f0aa81c49b05b83246fd064d30c84233c34bb6e2b1f15c28ef11fc909",
+    ".Tortorici2013_TabGroups.tsv": "c372d66560b2e7ec14e039496cca64d69cacb26a2d7a2d29aca7f5aa71387610",
+    ".Tortorici2013_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Tortorici2013_TabInterventions.tsv": "d64c53649c225c65838c04dce031b928f8ced0a7f779c6e5c6b4547dc8fd691b",
+    ".Tortorici2013_Text.tsv": "73c281c01f7f0f481e4f0d25b19d5b62681f7c268d769d24b4c59ea1b0b6766f"
+  },
+  "versions": {}
+}

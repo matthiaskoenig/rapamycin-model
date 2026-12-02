@@ -31,6 +31,9 @@ class Zimmerman2008(RapamycinSimulationExperiment):
     matched healthy controls took 15 mg of the oral solution after an overnight
     fast of at least 10 h. Fig1 shows the mean and the standard error (n=9,
     "Mean ± SE"). Child-Pugh C is simulated as severe cirrhosis.
+
+    4 of the 18 subjects were women, so the study runs on the male build of
+    the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["RAP15"]
@@ -54,7 +57,8 @@ class Zimmerman2008(RapamycinSimulationExperiment):
         "CONTROL": 167,
         "GRADE_C": 169,
     }
-    f_cirrhosis: ClassVar[dict[str, float]] = {
+    #: the Child-Pugh severity of the group (`CP_severity`)
+    cp_severity: ClassVar[dict[str, float]] = {
         "CONTROL": RapamycinSimulationExperiment.cirrhosis_map["Control"],
         "GRADE_C": RapamycinSimulationExperiment.cirrhosis_map["Severe cirrhosis"],
     }
@@ -70,7 +74,7 @@ class Zimmerman2008(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[self.to_sid(label)] = dset
 
@@ -92,9 +96,9 @@ class Zimmerman2008(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(15, "mg"),
                     # fasted
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                     # hepatic impairment
-                    "f_cirrhosis": Q(self.f_cirrhosis[group], "dimensionless"),
+                    "CP_severity": Q(self.cp_severity[group], "dimensionless"),
                 },
             )
 
@@ -120,7 +124,7 @@ class Zimmerman2008(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_RAP15_{group}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -154,7 +158,7 @@ class Zimmerman2008(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_RAP15_{group}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.labels_group[group],
                 color=self.colors[group],
             )

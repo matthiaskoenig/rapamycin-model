@@ -1,11 +1,13 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Renders2007	RAP3_3	7.0	RAP3_3	auc_end	rapamycin	blood	LC MS/MS	12.0	hr	163.4	NA	NA	NA	81.5	NA	ng/ml*hr	assay in blood, and numerical values seem for blood
-Renders2007	RAP3_3	7.0	RAP3_3	thalf	rapamycin	blood	LC MS/MS	NA	NA	21.6	NA	NA	NA	10.2	NA	hr	assay in blood, and numerical values seem for blood
-Renders2007	RAP3_3	7.0	RAP3_3	tmax	rapamycin	blood	LC MS/MS	NA	NA	1.4	NA	NA	NA	0.5	NA	hr	assay in blood, and numerical values seem for blood
-Renders2007	RAP3_3	7.0	RAP3_3	cmax	rapamycin	blood	LC MS/MS	NA	NA	12.3	NA	NA	NA	4.8	NA	ng/ml	assay in blood, and numerical values seem for blood
-Renders2007	RAP3_3	7.0	RAP3_3	clearance	rapamycin	blood	LC MS/MS	NA	NA	13.6	NA	NA	NA	6.1	NA	ml/h	assay in blood, and numerical values seem for blood
-Renders2007	RAP1_3	3.0	RAP1_3	auc_end	rapamycin	blood	LC MS/MS	12.0	hr	95.2	NA	NA	NA	28.6	NA	ng/ml*hr	assay in blood, and numerical values seem for blood
-Renders2007	RAP1_3	3.0	RAP1_3	thalf	rapamycin	blood	LC MS/MS	NA	NA	28.2	NA	NA	NA	17.1	NA	hr	assay in blood, and numerical values seem for blood
-Renders2007	RAP1_3	3.0	RAP1_3	tmax	rapamycin	blood	LC MS/MS	NA	NA	2.7	NA	NA	NA	0.4	NA	hr	assay in blood, and numerical values seem for blood
-Renders2007	RAP1_3	3.0	RAP1_3	cmax	rapamycin	blood	LC MS/MS	NA	NA	8.9	NA	NA	NA	4.1	NA	ng/ml	assay in blood, and numerical values seem for blood
-Renders2007	RAP1_3	3.0	RAP1_3	clearance	rapamycin	blood	LC MS/MS	NA	NA	17.92	NA	NA	NA	1.6	NA	ml/h	assay in blood, and numerical values seem for blood
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Renders2007	RAP1_3	NA	3	RAP	auc_end	sample mean	NA	rapamycin	blood	LC/MS	auc_end_rapamycin_blood_RAP_RAP1_3	24.0	hr	NA	95.2	NA	28.6	16.5122176988233	0.3004201680672269	NA	NA	NA	NA	NA	hr*ng/ml	AUC0-24 as in Table 3 and the text; the caption of Figure 4 swaps the genotypes (CYP3A5*1/*3 = 163.4) and labels the *3/*3 value AUC0-12.
+Renders2007	RAP1_3	NA	3	RAP	auc_per_dose	sample mean	NA	rapamycin	blood	LC/MS	auc_per_dose_rapamycin_blood_RAP_RAP1_3	24.0	hr	NA	56.3	NA	5.3	3.0599564267050168	0.0941385435168739	NA	NA	NA	NA	NA	hr*ng/ml/mg	NA
+Renders2007	RAP1_3	NA	3	RAP	cmax	sample mean	NA	rapamycin	blood	LC/MS	cmax_rapamycin_blood_RAP_RAP1_3	NA	NA	NA	8.9	NA	4.1	2.3671361036774656	0.46067415730337075	NA	NA	NA	NA	NA	ng/ml	NA
+Renders2007	RAP1_3	NA	3	RAP	oral clearance	sample mean	NA	rapamycin	blood	LC/MS	oral_clearance_rapamycin_blood_RAP_RAP1_3	NA	NA	NA	17.92	NA	1.6	0.9237604307034013	0.08928571428571429	NA	NA	NA	NA	NA	l/hr	Printed unit ml/h; curated as l/h: clearance equals about 1/(dose-adjusted AUC) in l/h, and ml/h would be a 1000-fold too low oral clearance.
+Renders2007	RAP1_3	NA	3	RAP	thalf	sample mean	NA	rapamycin	blood	LC/MS	thalf_rapamycin_blood_RAP_RAP1_3	NA	NA	NA	28.2	NA	17.1	9.872689603142602	0.6063829787234043	NA	NA	NA	NA	NA	hr	NA
+Renders2007	RAP1_3	NA	3	RAP	tmax	sample mean	NA	rapamycin	blood	LC/MS	tmax_rapamycin_blood_RAP_RAP1_3_Tab3	NA	NA	NA	2.7	NA	0.4	0.23094010767585033	0.14814814814814814	NA	NA	NA	NA	NA	hr	NA
+Renders2007	RAP3_3	NA	7	RAP	auc_end	sample mean	NA	rapamycin	blood	LC/MS	auc_end_rapamycin_blood_RAP_RAP3_3	24.0	hr	NA	163.4	NA	81.5	30.804104550252017	0.49877600979192166	NA	NA	NA	NA	NA	hr*ng/ml	AUC0-24 as in Table 3 and the text; the caption of Figure 4 swaps the genotypes (CYP3A5*1/*3 = 163.4) and labels the *3/*3 value AUC0-12.
+Renders2007	RAP3_3	NA	7	RAP	auc_per_dose	sample mean	NA	rapamycin	blood	LC/MS	auc_per_dose_rapamycin_blood_RAP_RAP3_3	24.0	hr	NA	117.8	NA	81.8	30.917493892154784	0.6943972835314092	NA	NA	NA	NA	NA	hr*ng/ml/mg	NA
+Renders2007	RAP3_3	NA	7	RAP	cmax	sample mean	NA	rapamycin	blood	LC/MS	cmax_rapamycin_blood_RAP_RAP3_3	NA	NA	NA	12.3	NA	4.8	1.8142294704442905	0.39024390243902435	NA	NA	NA	NA	NA	ng/ml	NA
+Renders2007	RAP3_3	NA	7	RAP	oral clearance	sample mean	NA	rapamycin	blood	LC/MS	oral_clearance_rapamycin_blood_RAP_RAP3_3	NA	NA	NA	13.6	NA	6.1	2.3055832853562856	0.44852941176470584	NA	NA	NA	NA	NA	l/hr	Printed unit ml/h; curated as l/h: clearance equals about 1/(dose-adjusted AUC) in l/h, and ml/h would be a 1000-fold too low oral clearance.
+Renders2007	RAP3_3	NA	7	RAP	thalf	sample mean	NA	rapamycin	blood	LC/MS	thalf_rapamycin_blood_RAP_RAP3_3	NA	NA	NA	21.6	NA	10.2	3.855237624694117	0.47222222222222215	NA	NA	NA	NA	NA	hr	NA
+Renders2007	RAP3_3	NA	7	RAP	tmax	sample mean	NA	rapamycin	blood	LC/MS	tmax_rapamycin_blood_RAP_RAP3_3_Tab3	NA	NA	NA	1.4	NA	0.5	0.1889822365046136	0.35714285714285715	NA	NA	NA	NA	NA	hr	NA

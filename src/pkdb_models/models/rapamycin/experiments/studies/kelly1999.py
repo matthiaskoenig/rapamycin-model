@@ -40,20 +40,23 @@ class Kelly1999(RapamycinSimulationExperiment):
     than 5 half-lives); the profile is the one of the last dose (time 0). The
     model has no difference between the solution and the tablet, both are
     simulated alike.
+
+    8 of the 21 recipients were women, so the study runs on the male build
+    of the model (D18).
     """
 
     #: the liquid profile and the tablet profiles at 2, 4 and 8 weeks
     interventions: ClassVar[list[str]] = [
-        "RAP_L, CSA",
-        "RAP_T2, CSA",
-        "RAP_T4, CSA",
-        "RAP_T8, CSA",
+        "RAP_L_CSA",
+        "RAP_T2_CSA",
+        "RAP_T4_CSA",
+        "RAP_T8_CSA",
     ]
     formulations: ClassVar[dict[str, str]] = {
-        "RAP_L, CSA": "L",
-        "RAP_T2, CSA": "T",
-        "RAP_T4, CSA": "T",
-        "RAP_T8, CSA": "T",
+        "RAP_L_CSA": "L",
+        "RAP_T2_CSA": "T",
+        "RAP_T4_CSA": "T",
+        "RAP_T8_CSA": "T",
     }
     colors: ClassVar[dict[str, str]] = {
         "L": "black",
@@ -65,22 +68,17 @@ class Kelly1999(RapamycinSimulationExperiment):
     }
     #: the panels of the figure: the liquid profile and the tablet of the week
     panels: ClassVar[dict[str, str]] = {
-        "week 2": "RAP_T2, CSA",
-        "week 4": "RAP_T4, CSA",
-        "week 8": "RAP_T8, CSA",
+        "week 2": "RAP_T2_CSA",
+        "week 4": "RAP_T4_CSA",
+        "week 8": "RAP_T8_CSA",
     }
     dose = 3.6  # [mg/day]
     n_days = 56  # once daily doses until steady state
 
-    #: the residual activity of CYP3A4, CYP3A5 and P-glycoprotein of the gut wall
-    #: under cyclosporine. The morning dose of cyclosporine (about 120 mg of the
-    #: 240.5 mg/day) was taken together with sirolimus: the gut wall is exposed
-    #: to its luminal concentration, far above the inhibitory constants of
-    #: cyclosporine for CYP3A4 and P-glycoprotein, as with 300 mg cyclosporine
-    #: taken together with sirolimus in Zimmerman2003 (AUC ratio 3.30, half-life
-    #: unchanged), a residual activity of 10 %. The liver is not inhibited. The
-    #: value is not fitted.
-    f_gut_cyclosporine: ClassVar[float] = 0.1
+    #: the perpetrator of every arm (`INTERACTIONS`): the morning dose of
+    #: cyclosporine (about 120 mg of the 240.5 mg/day) was taken together with
+    #: sirolimus, as the 300 mg of Zimmerman2003
+    perpetrator: ClassVar[str] = "cyclosporine"
 
     @override
     def datasets(self) -> dict[str, DataSet]:
@@ -93,9 +91,9 @@ class Kelly1999(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
-                dsets[self.to_sid(label)] = dset
+                dsets[label] = dset
 
         return dsets
 
@@ -112,20 +110,10 @@ class Kelly1999(RapamycinSimulationExperiment):
                 # every 10 min
                 time_shift=-24 * (self.n_days - 1),
                 preinit_changes={
-                    **self.default_changes(),
+                    # the genotypes are not reported, the reference *3/*3
+                    **self.interaction_changes(self.perpetrator),
                     "BW": Q(75.8, "kg"),
-                    "GU__fed": Q(self.fasting_map["not reported"], "dimensionless"),
-                    # gut CYP3A4, CYP3A5 (genotype not reported, reference *3/*3)
-                    # and P-glycoprotein (inhibition by cyclosporine)
-                    "GU__f_cyp3a4": Q(
-                        self.cyp3a4_activity["*1/*1"] * self.f_gut_cyclosporine,
-                        "dimensionless",
-                    ),
-                    "GU__f_cyp3a5": Q(
-                        self.cyp3a5_activity["*3/*3"] * self.f_gut_cyclosporine,
-                        "dimensionless",
-                    ),
-                    "GU__f_pg": Q(self.f_gut_cyclosporine, "dimensionless"),
+                    "FED": Q(self.fasting_map["not reported"], "dimensionless"),
                 },
                 changes=[
                     self.add_doses(dose_times, {"PODOSE_rap": Q(self.dose, "mg")})
@@ -140,11 +128,11 @@ class Kelly1999(RapamycinSimulationExperiment):
 
         for intervention in self.interventions:
             formulation = self.formulations[intervention]
-            mappings[self.to_sid(f"fm_rap_{intervention}")] = FitMapping(
+            mappings[f"fm_rap_{intervention}"] = FitMapping(
                 self,
                 reference=FitData(
                     self,
-                    dataset=self.to_sid(f"rapamycin_{intervention}"),
+                    dataset=f"rapamycin_{intervention}",
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
@@ -154,7 +142,7 @@ class Kelly1999(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{formulation}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -185,20 +173,20 @@ class Kelly1999(RapamycinSimulationExperiment):
         for kp, (title, tablet) in enumerate(self.panels.items()):
             plots[kp].set_title(title)
             plots[kp].set_yaxis(self.label_rap_blood, unit=self.unit_rap)
-            for intervention in ["RAP_L, CSA", tablet]:
+            for intervention in ["RAP_L_CSA", tablet]:
                 formulation = self.formulations[intervention]
                 # simulation (the same for both formulations, the tablet dashed)
                 plots[kp].add_data(
                     task=f"task_rap_{formulation}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                     label=self.labels_formulation[formulation],
                     color=self.colors[formulation],
                     linestyle="solid" if formulation == "L" else "dashed",
                 )
                 # data
                 plots[kp].add_data(
-                    dataset=self.to_sid(f"rapamycin_{intervention}"),
+                    dataset=f"rapamycin_{intervention}",
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",

@@ -1,146 +1,74 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.0	day	NA	NA	NA	NA	NA	ng/ml	redone
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.027778	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.041667	day	NA	8.1129322151196	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.083333	day	NA	5.44400022136719	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.125	day	NA	4.57246360462112	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.208333	day	NA	3.41157580650895	NA	0.62538414578473	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.333333	day	NA	2.60977046693584	NA	0.7181840463068	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	0.5	day	NA	1.47100329723101	NA	0.42839682613007	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	1.0	day	NA	2.69473154925855	NA	0.26440643890628	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	1.5	day	NA	3.19090107365646	NA	0.18414582365149	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	3.5	day	NA	4.02964984389762	NA	1.57788174986908	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	5.5	day	NA	5.48415736874446	NA	1.29477067275637	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	8.5	day	NA	5.23828871198737	NA	0.658868898425649	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	12.5	day	NA	4.94809516412997	NA	0.87100754140097	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.013889	day	NA	5.67918444013868	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.027778	day	NA	7.02062882439945	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.041667	day	NA	5.8963354965137	NA	0.53773162175493	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.083333	day	NA	7.66135105186154	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.125	day	NA	9.12246411417081	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.208333	day	NA	6.27692395024502	NA	0.96771487641458	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.333333	day	NA	5.47346352823241	NA	1.08480794580805	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	13.5	day	NA	4.77313304164006	NA	0.33864288254267	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	14.0	day	NA	4.16402685469568	NA	0.267979290386069	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	15.0	day	NA	2.9779986862321	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	16.0	day	NA	1.81099605014668	NA	0.25324128692179	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	17.0	day	NA	1.29505901427805	NA	0.49585039437828	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	18.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP05	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP05	19.0	day	NA	0.999417799727956	NA	0.331955365276624	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.027778	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.041667	day	NA	11.9412210669652	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.083333	day	NA	7.71894036163971	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.125	day	NA	6.28386621853774	NA	3.0809577512209	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.208333	day	NA	4.74715591514842	NA	1.04806291575311	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.333333	day	NA	2.52967881335977	NA	1.10166866133812	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	0.5	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	1.0	day	NA	5.45083544408754	NA	1.90158885812435	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	1.5	day	NA	5.91503752183328	NA	2.52371967853701	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	3.5	day	NA	8.89416741323675	NA	3.10283622185825	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	5.5	day	NA	9.91513381516882	NA	4.40830554228288	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	8.5	day	NA	9.29541791375393	NA	4.13317871473297	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	12.5	day	NA	9.34553922443988	NA	3.82218070580072	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.027778	day	NA	11.6325320671854	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.041667	day	NA	15.887535008024	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.083333	day	NA	14.0264487632927	NA	3.4194463104659	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.125	day	NA	12.7746767067965	NA	3.8224981765485	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.208333	day	NA	10.5969343649963	NA	2.9161756932733	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.333333	day	NA	8.73581010544545	NA	2.13031399838045	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	13.5	day	NA	8.00810080657315	NA	2.92858773107635	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	14.0	day	NA	6.64650601645615	NA	2.95477456395902	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	15.0	day	NA	4.24859652426103	NA	2.12266692144986	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	16.0	day	NA	2.87244071395333	NA	1.43524611278781	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	17.0	day	NA	1.93002194467235	NA	1.13138996303641	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	18.0	day	NA	1.49677412624218	NA	0.93721918746447	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP1_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP1_5	19.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.027778	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.041667	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.083333	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.125	day	NA	16.2087515066966	NA	3.0912065495817	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.208333	day	NA	12.9519624321204	NA	1.538474940579	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.333333	day	NA	7.72147744351096	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	0.5	day	NA	7.0776295819477	NA	3.4704522902828	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	1.0	day	NA	15.8284726051216	NA	16.3872598232897	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	1.5	day	NA	16.9626117055308	NA	16.5039227150264	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	3.5	day	NA	15.2989221479556	NA	10.5277388971077	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	5.5	day	NA	19.5621507389444	NA	9.2308873790982	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	8.5	day	NA	16.8062401926263	NA	2.9577928038065	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	12.5	day	NA	19.0215691284328	NA	5.6931990596581	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.013889	day	NA	20.5138115481434	NA	2.4360095804357	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.027778	day	NA	33.7792650397035	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.041667	day	NA	32.1369076503175	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.083333	day	NA	36.1790691474333	NA	2.0878818657528	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.125	day	NA	28.9079604008145	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.208333	day	NA	27.5040905549141	NA	7.3519416074165	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.333333	day	NA	22.3939862741019	NA	11.1873912110515	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	13.5	day	NA	19.8967389213364	NA	11.6635827768152	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	14.0	day	NA	14.6696049174003	NA	4.8724908243029	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	15.0	day	NA	12.033138334852	NA	4.1974187090218	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	16.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	17.0	day	NA	8.09606420883843	NA	5.65707162808977	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	18.0	day	NA	4.51194237807204	NA	1.61210329502738	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP2_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2_5	19.0	day	NA	3.49910975325221	NA	1.74805455450822	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.027778	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.041667	day	NA	27.7033851443091	NA	6.1162706954545	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.083333	day	NA	21.7255482607202	NA	7.9451015445547	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.125	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.208333	day	NA	16.0098289345164	NA	3.656822528772	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.333333	day	NA	11.5795972758696	NA	2.55650892895	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	0.5	day	NA	9.36958139067848	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	1.0	day	NA	11.0947627890628	NA	4.0573897567053	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	1.5	day	NA	20.8376829120141	NA	29.9789150809659	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	3.5	day	NA	32.7311975961191	NA	14.5510001594035	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	5.5	day	NA	48.6051117155731	NA	13.3793686222446	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	8.5	day	NA	55.9769189054782	NA	5.486933383272	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	12.5	day	NA	56.9865258160354	NA	19.9286682507721	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.027778	day	NA	111.108657286111	NA	25.37844987397	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.041667	day	NA	70.4890592307917	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.083333	day	NA	95.0800069906133	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.125	day	NA	80.3579249957505	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.208333	day	NA	42.2882662893293	NA	95.9318563469917	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.333333	day	NA	48.5117833924163	NA	14.91953698838	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	13.5	day	NA	44.7474197627812	NA	18.3010011882885	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	14.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	15.0	day	NA	27.2291113412677	NA	8.1507921494718	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	16.0	day	NA	20.3415092939817	NA	5.2771528402223	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	17.0	day	NA	14.5472592604723	NA	5.8228324353702	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	18.0	day	NA	11.2813799005226	NA	3.8401725370039	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	3.0	RAP3_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP3_5	19.0	day	NA	8.91385216399546	NA	2.88657655129864	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.0	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.013889	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.027778	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.041667	day	NA	51.3527882353583	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.083333	day	NA	93.4327238653362	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.125	day	NA	NA	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.208333	day	NA	96.4052782206954	NA	47.2628804091406	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.333333	day	NA	64.7002520567123	NA	20.4119881234429	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	0.5	day	NA	50.4329462694254	NA	29.0645589343479	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	1.0	day	NA	53.7122865576677	NA	8.6703711998005	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	1.5	day	NA	58.6510051383249	NA	14.2982708246303	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	3.5	day	NA	87.6427244395767	NA	19.3526956208713	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	5.5	day	NA	104.641358061839	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	8.5	day	NA	96.8884282663155	NA	17.7608502300165	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	12.5	day	NA	108.975112027234	NA	19.980341756852	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.013889	day	NA	129.032528549532	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.027778	day	NA	140.804191452144	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.041667	day	NA	172.975765856238	NA	29.178486171574	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.083333	day	NA	212.491697796739	NA	12.262824138589	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.125	day	NA	147.110994511971	NA	24.794932669254	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.208333	day	NA	128.265126665044	NA	37.344455203852	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.333333	day	NA	116.102700446244	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	13.5	day	NA	104.465397166394	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	14.0	day	NA	65.4963271317688	NA	20.6682864657548	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	15.0	day	NA	56.8238866657159	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	16.0	day	NA	40.1329602287102	NA	15.7131127311614	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	17.0	day	NA	28.3438263924842	NA	5.1967768372396	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	18.0	day	NA	17.4533672343003	NA	NA	NA	ng/ml	NA
-Zimmerman1997	NA	RAP05_6_5	2.0	RAP6_5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP6_5	19.0	day	NA	12.2498035934452	NA	1.8006909938877	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	0.5	day	NA	1.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	1.0	day	NA	2.708	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	1.5	day	NA	3.164	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	3.5	day	NA	4.02	NA	1.58	0.9122134253196088	0.3930348258706468	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	5.5	day	NA	5.424	NA	1.3449999999999998	0.7765361120600466	0.24797197640117988	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	8.5	day	NA	5.149	NA	0.6790000000000003	0.3920208327797561	0.13187026607108182	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	12.5	day	NA	4.869	NA	0.8890000000000002	0.5132643893095775	0.1825836927500514	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	13.3333	day	NA	5.402	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	13.5	day	NA	4.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	14.0	day	NA	4.085	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	15.0	day	NA	2.921	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	16.0	day	NA	1.773	NA	0.24200000000000021	0.13971876514388956	0.1364918217710097	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	17.0	day	NA	1.263	NA	0.496	0.2863657335180544	0.3927157561361837	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D0_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP05	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D0_5	19.0	day	NA	0.9705	NA	0.3364999999999999	0.19427836558230904	0.3467284904688304	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	0.2083	day	NA	4.773	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Overlapping markers in the dense part of the profile; low confidence.
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	0.3333	day	NA	2.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Overlapping markers in the dense part of the profile; low confidence.
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	1.0	day	NA	5.402	NA	1.9589999999999996	1.1310291773424768	0.3626434653831913	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	1.5	day	NA	5.921	NA	2.5949999999999998	1.4982239485470787	0.4382705624049991	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	3.5	day	NA	8.898	NA	3.062000000000001	1.767846524258635	0.34412227466846496	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	5.5	day	NA	9.871	NA	4.328999999999999	2.4993493153218895	0.4385573903353256	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	8.5	day	NA	9.15	NA	4.1899999999999995	2.4190976279045318	0.4579234972677595	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	12.5	day	NA	9.15	NA	3.799999999999999	2.1939310229205775	0.4153005464480873	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	13.5	day	NA	7.831	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	14.0	day	NA	6.491	NA	2.937000000000001	1.6956777406099317	0.4524726544446158	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	15.0	day	NA	4.184	NA	2.0649999999999995	1.192228305876577	0.4935468451242828	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	16.0	day	NA	2.818	NA	1.4330000000000003	0.827342935748734	0.5085166784953868	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	17.0	day	NA	1.89	NA	1.102	0.6362399966469677	0.5830687830687832	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D1_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP1_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D1_5	18.0	day	NA	1.458	NA	0.925	0.5340489990004039	0.6344307270233197	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	0.2083	day	NA	12.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Overlapping markers in the dense part of the profile; low confidence.
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	0.3333	day	NA	7.846	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Overlapping markers in the dense part of the profile; low confidence.
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	0.5	day	NA	7.187	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	1.0	day	NA	16.1	NA	16.019999999999996	9.249151312417803	0.9950310559006208	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	1.5	day	NA	17.23	NA	16.19	9.347300858180043	0.9396401625072548	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	3.5	day	NA	15.41	NA	10.32	5.958254778036938	0.6696950032446464	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	5.5	day	NA	19.58	NA	9.080000000000002	5.242340444241803	0.463738508682329	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	8.5	day	NA	16.62	NA	3.0299999999999976	1.7493713156445647	0.18231046931407927	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	12.5	day	NA	18.96	NA	5.419999999999998	3.129238459007771	0.2858649789029535	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	13.2083	day	NA	27.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	13.3333	day	NA	22.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	13.5	day	NA	19.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	14.0	day	NA	14.63	NA	4.67	2.6962257571155526	0.3192071086807929	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	15.0	day	NA	11.98	NA	4.02	2.3209480821422956	0.33555926544240394	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	17.0	day	NA	7.909	NA	5.511	3.181777333504028	0.6968011126564674	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	18.0	day	NA	4.469	NA	1.548	0.8937382167055408	0.3463862161557395	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D2_5A	NA	3	CYCLOSPORINE,PREDNISONE,RAP2_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D2_5A	19.0	day	NA	3.447	NA	1.6819999999999995	0.9711031527769503	0.4879605454017985	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	1.0	day	NA	11.02	NA	2.5700000000000003	1.4837901918173384	0.23321234119782216	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	1.5	day	NA	20.54	NA	27.14	15.669286305806445	1.3213242453748784	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	3.5	day	NA	32.5	NA	14.71	8.492822459779395	0.45261538461538464	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	5.5	day	NA	47.87	NA	13.940000000000005	8.048262752503387	0.2912053478170045	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	8.5	day	NA	55.05	NA	7.010000000000005	4.04722538701928	0.1273387829246141	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	12.5	day	NA	55.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	13.5	day	NA	44.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	15.0	day	NA	26.52	NA	8.27	4.774686726198205	0.3118401206636501	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	16.0	day	NA	19.89	NA	5.23	3.0195419078617434	0.2629462041226747	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	17.0	day	NA	14.28	NA	5.730000000000002	3.308217042456557	0.40126050420168086	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	18.0	day	NA	10.89	NA	3.879999999999999	2.2401190444557475	0.35629017447199257	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D3_5	NA	3	CYCLOSPORINE,PREDNISONE,RAP3_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D3_5	19.0	day	NA	8.705	NA	2.8949999999999996	1.6714290293039664	0.33256748994830554	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	0.2083	day	NA	95.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Overlapping markers in the dense part of the profile; low confidence.
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	0.3333	day	NA	63.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Overlapping markers in the dense part of the profile; low confidence.
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	0.5	day	NA	49.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	1.0	day	NA	53.01	NA	9.550000000000004	6.7528697603315315	0.1801546877947558	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	1.5	day	NA	57.87	NA	15.080000000000005	10.663170260293139	0.2605840677380336	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	3.5	day	NA	86.27	NA	19.730000000000004	13.951216792810584	0.22870059116726563	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	5.5	day	NA	103.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	8.5	day	NA	94.94	NA	18.260000000000005	12.91176982446636	0.1923319991573626	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	12.5	day	NA	106.2	NA	20.89999999999999	14.778531726798835	0.19679849340866282	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	13.5	day	NA	101.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	14.0	day	NA	63.95	NA	20.28	14.340125522463184	0.31712275215011726	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	15.0	day	NA	55.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	16.0	day	NA	38.51	NA	16.54	11.695546160825495	0.42949883147234486	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	17.0	day	NA	27.32	NA	5.640000000000001	3.9880822458921283	0.20644216691068815	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	18.0	day	NA	16.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zimmerman1997	D6_5	NA	2	CYCLOSPORINE,PREDNISONE,RAP6_5	concentration	sample mean	NA	rapamycin	blood	HPLC-ESI-MS	blood_D6_5	19.0	day	NA	11.86	NA	1.83	1.294005409571382	0.1543001686340641	NA	NA	NA	NA	NA	ng/ml	NA

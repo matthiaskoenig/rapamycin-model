@@ -1,5 +1,6 @@
 """Template definition."""
 
+from pkpdsim.templates import creators as pkpdsim_creators
 from pkpdsim.templates import terms_of_use
 from sbmlutils.factory import (
     Creator,
@@ -45,11 +46,5 @@ creators = [
         email="monika.jesionek@student.uj.edu.pl",
         organization="Faculty of Pharmacy, Jagiellonian University Medical College, Krakow, Poland",
     ),
-    Creator(
-        familyName="König",
-        givenName="Matthias",
-        email="koenigmx@hu-berlin.de",
-        organization="Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering",
-        site="https://livermetabolism.com",
-    ),
+    *pkpdsim_creators,
 ]

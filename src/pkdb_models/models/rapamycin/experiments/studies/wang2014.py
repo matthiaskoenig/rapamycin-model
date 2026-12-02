@@ -36,12 +36,20 @@ class Wang2014(RapamycinSimulationExperiment):
     Cyclosporine (low doses, mostly 4 to 6 h apart) shows no effect on
     rapamycin (dose normalised Cmax 15.9 vs 18.3 ng/ml, AUCtau 231 vs 246
     ng*h/ml, CL/F 11.1 vs 9.6 L/h), so no interaction is simulated.
+
+    3 of the 24 recipients were women, so the study runs on the male build
+    of the model (D18).
     """
 
     interventions: ClassVar[list[str]] = ["RAP", "RAP_CSA"]
     names: ClassVar[dict[str, str]] = {
         "RAP": "without cyclosporine",
         "RAP_CSA": "with cyclosporine",
+    }
+    #: the labels of the groups in the data
+    dataset_ids: ClassVar[dict[str, str]] = {
+        "RAP": "rapamycin_without_csa",
+        "RAP_CSA": "rapamycin_with_csa",
     }
     colors: ClassVar[dict[str, str]] = {
         "RAP": "black",
@@ -67,7 +75,7 @@ class Wang2014(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[label] = dset
 
@@ -109,7 +117,7 @@ class Wang2014(RapamycinSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=f"rapamycin_{intervention}",
+                    dataset=self.dataset_ids[intervention],
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
@@ -119,7 +127,7 @@ class Wang2014(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -157,13 +165,13 @@ class Wang2014(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=f"{self.names[intervention]} ({self.doses[intervention]:g} mg)",
                 color=self.colors[intervention],
             )
             # data
             plots[0].add_data(
-                dataset=f"rapamycin_{intervention}",
+                dataset=self.dataset_ids[intervention],
                 xid="time",
                 yid="mean",
                 yid_sd="mean_sd",

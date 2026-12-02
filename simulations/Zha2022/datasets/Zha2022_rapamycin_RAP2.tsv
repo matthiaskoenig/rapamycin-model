@@ -1,34 +1,22 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	mean_sd	mean_se	comments	mean_unit	value_unit	count_unit
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	0.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	0.5	hr		1.7160782163457003e-06		5.159644939782988e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	1.0	hr		4.012384280621107e-06		1.036615193130269e-06			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	1.5	hr		5.462793514503781e-06		1.061224003090447e-06			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	2.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	2.5	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	3.0	hr		6.954025191459505e-06					mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	4.0	hr		6.1907819526264036e-06					mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	6.0	hr		4.812771803051132e-06		6.895061407690062e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	8.0	hr		3.58119195159721e-06		5.750582254906762e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	10.0	hr		2.845680110157947e-06		4.795623708939314e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	12.0	hr		2.2861194319400646e-06		3.6016842919493033e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	16.0	hr		1.8365880403907733e-06		3.0516322302966755e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	24.0	hr		1.308056938738261e-06		2.1989965027835134e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	48.0	hr		8.350220893353339e-07		1.309834471676235e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	72.0	hr		6.491539836535501e-07		1.0425542822832172e-07			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	96.0	hr		5.330516348550671e-07		9.502943307696449e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	120.0	hr		4.1439932748921944e-07		7.772511966783927e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	144.0	hr		3.633847888923987e-07		7.35738978681985e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	168.0	hr		3.1174947425143344e-07		7.068144957449685e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	192.0	hr		2.645393958102344e-07		5.710665404633855e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	216.0	hr		2.2447862054516987e-07		4.831278608618521e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	240.0	hr		1.7451177954818343e-07		4.744345804170944e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	264.0	hr		1.4487740499890338e-07		5.089496595941955e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	288.0	hr		1.163894176421196e-07		4.602726607482181e-08			mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	312.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	336.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	360.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	384.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	408.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	432.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	456.0	hr							mole/meter^3	pg/ml	dimensionless
-Zha2022		all	11.0	RAP2	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP2	480.0	hr							mole/meter^3	pg/ml	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	0.5	hr		pg/ml	1.7108379725957446e-06			mole/meter^3		pg/ml					pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	1.0	hr		pg/ml	3.974088461918376e-06			mole/meter^3		pg/ml					pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	1.5	hr		pg/ml	5.397234371347445e-06			mole/meter^3		pg/ml					pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	4.0	hr		pg/ml	6.13013810641084e-06			mole/meter^3		pg/ml					pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	6.0	hr		pg/ml	4.864511805711814e-06			mole/meter^3		pg/ml					pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	8.0	hr		pg/ml	3.6043549358714697e-06			mole/meter^3		pg/ml					pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	10.0	hr		pg/ml	2.8495734773733467e-06	9.473054247237308e-07	2.856233323342615e-07	mole/meter^3		pg/ml	0.3324376199616123				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	12.0	hr		pg/ml	2.2818465542421506e-06	6.957116052243566e-07	2.0976494152955001e-07	mole/meter^3		pg/ml	0.30488974113135187				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	16.0	hr		pg/ml	1.8333532238302224e-06	5.885107603941883e-07	1.774426706649338e-07	mole/meter^3		pg/ml	0.32100238663484487				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	24.0	hr		pg/ml	1.3126634060836917e-06	4.29897265492409e-07	1.2961890254892005e-07	mole/meter^3		pg/ml	0.3275				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	48.0	hr		pg/ml	8.429486839400772e-07	2.6515800802890563e-07	7.99481475263568e-08	mole/meter^3		pg/ml	0.3145600830521671				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	72.0	hr		pg/ml	6.475806136679544e-07	2.000717808105893e-07	6.032391164426839e-08	mole/meter^3		pg/ml	0.30895270270270264				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	96.0	hr		pg/ml	5.368793330882299e-07	1.90117416647788e-07	5.732255792112547e-08	mole/meter^3		pg/ml	0.3541157294213529				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	120.0	hr		pg/ml	4.138171387678838e-07	1.5161262340266634e-07	4.5712925937100045e-08	mole/meter^3		pg/ml	0.36637589214908794				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	144.0	hr		pg/ml	3.637171521023562e-07	1.448305291379006e-07	4.3668047576277386e-08	mole/meter^3		pg/ml	0.39819548872180444				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	168.0	hr		pg/ml	3.0760079149227833e-07	1.3465738774075206e-07	4.060073003504342e-08	mole/meter^3		pg/ml	0.43776671408250367				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	192.0	hr		pg/ml	2.642828990915166e-07	1.1288905292319749e-07	3.403733013498359e-08	mole/meter^3		pg/ml	0.4271523178807948				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	216.0	hr		pg/ml	2.2610627169791584e-07	9.735586928454046e-08	2.9353899050518792e-08	mole/meter^3		pg/ml	0.4305757135945815				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	240.0	hr		pg/ml	1.7819405737586114e-07	9.768403513606135e-08	2.945284477765537e-08	mole/meter^3		pg/ml	0.5481890730509513				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	264.0	hr		pg/ml	1.4373664296616422e-07	9.954364162801327e-08	3.001353723142933e-08	mole/meter^3		pg/ml	0.6925418569254186				pg/ml		dimensionless		
+Zha2022	RAPA		11	dimensionless	RAP2	concentration	sample mean		rapamycin	blood	LC MS/MS	rapamycin_RAP2	288.0	hr		pg/ml	1.180303179303586e-07	9.298032459759482e-08	2.803462268869772e-08	mole/meter^3		pg/ml	0.7877664504170527				pg/ml		dimensionless		

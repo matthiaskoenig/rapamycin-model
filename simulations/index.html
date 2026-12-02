@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,14 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
   /* the figures of an experiment are thumbnails of one height, a click opens
      a figure in full size */
   #experiments figure img { height: 220px; object-fit: contain; }
-  #experiments figure a.interactive { display: flex; align-items: center; justify-content: center; height: 220px; border: 1px dashed var(--line); border-radius: 8px; }
   .chip[data-kind="passed"][aria-pressed="true"] { background: var(--training); }
   .chip[data-kind="failed"][aria-pressed="true"] { background: var(--outlier); }
 </style>
@@ -223,16 +225,16 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     </header>
     <div class="grid">
       <figure>
-        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1C.svg" alt="Fig1C">
-        <figcaption>Fig1C</figcaption>
+        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_individuals.svg" alt="Fig1_individuals">
+        <figcaption>Fig1_individuals</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1A_dose.svg" alt="Fig1A_dose">
-        <figcaption>Fig1A_dose</figcaption>
+        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_dose.svg" alt="Fig1_dose">
+        <figcaption>Fig1_dose</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1A_food.svg" alt="Fig1A_food">
-        <figcaption>Fig1A_food</figcaption>
+        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_food.svg" alt="Fig1_food">
+        <figcaption>Fig1_food</figcaption>
       </figure>
     </div>
   </div>
@@ -299,8 +301,8 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
         <figcaption>Fig1</figcaption>
       </figure>
       <figure>
-        <img loading="lazy" src="Leelahavanichkul2005/Leelahavanichkul2005_Tab3A.svg" alt="Tab3A">
-        <figcaption>Tab3A</figcaption>
+        <img loading="lazy" src="Leelahavanichkul2005/Leelahavanichkul2005_Tab3.svg" alt="Tab3">
+        <figcaption>Tab3</figcaption>
       </figure>
     </div>
   </div>
@@ -558,9 +560,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 </main>
 
 <footer>
-<br>created by sbmlsim 0.13.0</footer>
+<br>created by sbmlsim 0.64.0</footer>
 
-<div id="lightbox"><img alt=""></div>
+<div id="lightbox"></div>
 
 <script>
 (function () {
@@ -675,14 +677,31 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

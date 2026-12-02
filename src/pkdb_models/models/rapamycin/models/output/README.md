@@ -3,20 +3,29 @@
 [![GitHub Action](https://github.com/matthiaskoenig/rapamycin-model/actions/workflows/docker.yml/badge.svg)](https://github.com/matthiaskoenig/rapamycin-model/actions/workflows/docker.yml)
 
 # rapamycin model
-This repository provides the rapamycin physiologically based pharmacokinetic (PBPK) model.
+This repository provides the rapamycin (sirolimus) physiologically based pharmacokinetic (PBPK)
+model: the oral and intravenous administration of rapamycin with the effects of food (`FED`,
+`f_dis_fed_rap`, `f_fabs_fed_rap`), its metabolism by CYP3A4 and CYP3A5 in the permeability-limited
+gut wall with the efflux by ABCB1 and in the liver, its distribution in whole blood (the uptake into
+the erythrocytes, `Kbc_rap`) and in the tissues with a slow pool, the excretion of its metabolites
+into the bile and the urine, and the effects of the CYP3A4 and CYP3A5 genotypes (`g_cyp3a5`), of
+renal impairment (`f_renal_function`), of liver cirrhosis (`CP_severity`) and of the inhibitors and
+inducers of CYP3A and ABCB1 (`GU__f_cyp3a4`, `LI__f_cyp3a4`, `GU__f_abcb1`).
 
-The model is distributed as [SBML](http://sbml.org) format available from [`rapamycin_body_flat.xml`](./models/rapamycin_body_flat.xml) with 
-corresponding [SBML4humans model report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Frapamycin-model%2Fmain%2Fmodels%2Frapamycin_body_flat.xml) and [model equations](./models/rapamycin_body_flat.md).
+The model is built with the PBPK library `pkpdsim.pbpk` of
+[pkpdsim](https://matthiaskoenig.github.io/pkpdsim/) from the definition
+`models/definition.py` of the model folder. It is distributed in
+[SBML](http://sbml.org) format available from [`rapamycin_body_flat.xml`](./models/rapamycin_body_flat.xml) with
+corresponding [SBML4humans model report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Frapamycin-model%2Fmain%2Fmodels%2Frapamycin_body_flat.xml), [model equations](./models/rapamycin_body_flat.md) and [antimony](./models/rapamycin_body_flat.ant).
 
 The COMBINE archive is available from [`rapamycin_model.omex`](./rapamycin_model.omex).
 
-![model overview](./figures/rapamycin_model.png)
+### Models
+* **whole-body** comp model [`rapamycin_body.xml`](./models/rapamycin_body.xml): one submodel per organ; the flattened model [`rapamycin_body_flat.xml`](./models/rapamycin_body_flat.xml) is the one which is simulated.
 
-### Comp submodels
-* **liver** submodel [`rapamycin_liver.xml`](./models/rapamycin_liver.xml) with [SBML4humans report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Frapamycin-model%2Fmain%2Fmodels%2Frapamycin_liver.xml) and [equations](./models/rapamycin_liver.md).
-* **kidney** submodel [`rapamycin_kidney.xml`](./models/rapamycin_kidney.xml) with [SBML4humans report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Frapamycin-model%2Fmain%2Fmodels%2Frapamycin_kidney.xml) and [equations](./models/rapamycin_kidney.md).
-* **intestine** submodel [`rapamycin_intestine.xml`](./models/rapamycin_intestine.xml) with [SBML4humans report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Frapamycin-model%2Fmain%2Fmodels%2Frapamycin_intestine.xml) and [equations](./models/rapamycin_intestine.md).
-* **whole-body** submodel [`rapamycin_body.xml`](./models/rapamycin_body.xml) with [SBML4humans report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Frapamycin-model%2Fmain%2Fmodels%2Frapamycin_body.xml) and [equations](./models/rapamycin_body.md).
+The figure of the model [`rapamycin_body.svg`](./models/rapamycin_body.svg) shows its organs, the routes, the substances and their processes.
+
+![rapamycin model](./models/rapamycin_body.svg)
 
 ## How to cite
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17091694.svg)](https://doi.org/10.5281/zenodo.17091694)

@@ -80,7 +80,7 @@ class Brattstrom2000(RapamycinSimulationExperiment):
 
                 # unit conversion
                 if label.startswith("rapamycin_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.rap)
+                    dset.unit_conversion("mean", 1 / self.Mr["rap"])
 
                 dsets[label] = dset
 
@@ -100,7 +100,7 @@ class Brattstrom2000(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(self.doses[intervention], "mg/m^2")
                     * Q(self.bsas[intervention], "m^2"),
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                 },
             )
 
@@ -126,7 +126,7 @@ class Brattstrom2000(RapamycinSimulationExperiment):
                     self,
                     task=f"task_rap_{intervention}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.BLOOD,
@@ -171,7 +171,7 @@ class Brattstrom2000(RapamycinSimulationExperiment):
             plots[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.dose_label(intervention),
                 color=self.colors[intervention],
             )
@@ -189,7 +189,7 @@ class Brattstrom2000(RapamycinSimulationExperiment):
             plots_12[0].add_data(
                 task=f"task_rap_{intervention}",
                 xid="time",
-                yid="[Cveblood_rap]",
+                yid="Carm_blood_rap",
                 label=self.dose_label(intervention),
                 color=self.colors[intervention],
             )

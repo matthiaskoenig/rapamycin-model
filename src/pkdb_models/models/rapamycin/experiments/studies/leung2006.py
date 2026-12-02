@@ -43,12 +43,12 @@ class Leung2006(RapamycinSimulationExperiment):
     #: observables of rapamycin (Fig2) and of the total radioactivity (Fig1)
     sids: ClassVar[dict[str, dict[str, str]]] = {
         "rap": {
-            "blood": "[Cveblood_rap]",
-            "plasma": "[Cveplasma_rap]",
+            "blood": "Carm_blood_rap",
+            "plasma": "Carm_rap",
         },
         "raptot": {
-            "blood": "[Cveblood_raptot]",
-            "plasma": "[Cveplasma_raptot]",
+            "blood": "Carm_blood_raptot",
+            "plasma": "Carm_raptot",
         },
     }
     fig_ids: ClassVar[dict[str, str]] = {
@@ -72,7 +72,7 @@ class Leung2006(RapamycinSimulationExperiment):
                 ]
                 dset = DataSet.from_df(df_sub.copy(), self.ureg)
                 # the total radioactivity is in rapamycin equivalents
-                dset.unit_conversion("mean", 1 / self.Mr.rap)
+                dset.unit_conversion("mean", 1 / self.Mr["rap"])
                 dsets[f"{fig_id}_{substance}_{tissue}"] = dset
 
         return dsets

@@ -2,13 +2,12 @@
 
 from typing import ClassVar, override
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Simulation
 from sbmlsim.units import Quantity
 
@@ -32,6 +31,9 @@ class Zimmerman2005(RapamycinSimulationExperiment):
     for the controls (79.9 kg, Zimmerman2008), the groups were matched within
     10 % of the weight. Child-Pugh A and B are simulated as mild and moderate
     cirrhosis.
+
+    8 of the 36 subjects were women, so the study runs on the male build of
+    the model (D18).
     """
 
     groups: ClassVar[list[str]] = ["H", "A", "B"]
@@ -58,14 +60,20 @@ class Zimmerman2005(RapamycinSimulationExperiment):
         "cmax": ("cmax", "ng/ml", "Cmax"),
         "auc": ("auc_inf", "ng*hr/ml", "AUCinf"),
         "thalf": ("thalf", "hr", "Half-life"),
-        "clf": ("oral-clearance", "ml/hr/kg", "CL/F"),
+        "clf": ("oral clearance", "ml/hr/kg", "CL/F"),
+    }
+    #: the groups of the data: the matched controls and Child-Pugh A and B
+    data_groups: ClassVar[dict[str, str]] = {
+        "MC": "H",
+        "HI_A": "A",
+        "HI_B": "B",
     }
 
     def pk_table(self) -> pd.DataFrame:
         """Get the parameters of whole blood of Table II, a row per group and parameter."""
         df = self.load_dataframe("Tab2")
         df = df[df.tissue == "blood"].copy()
-        df["group"] = df.intervention.str.removeprefix("RAP15_")
+        df["group"] = df.group.map(self.data_groups)
         return df
 
     @override
@@ -86,7 +94,7 @@ class Zimmerman2005(RapamycinSimulationExperiment):
                 }
             )
             dset = DataSet.from_df(df_cmax, self.ureg)
-            dset.unit_conversion("mean", 1 / self.Mr.rap)
+            dset.unit_conversion("mean", 1 / self.Mr["rap"])
             dsets[f"cmax_RAP15_{group}"] = dset
 
         return dsets
@@ -106,9 +114,9 @@ class Zimmerman2005(RapamycinSimulationExperiment):
                     # dose
                     "PODOSE_rap": Q(self.dose, "mg"),
                     # fasted
-                    "GU__fed": Q(self.fasting_map["fasted"], "dimensionless"),
+                    "FED": Q(self.fasting_map["fasted"], "dimensionless"),
                     # hepatic impairment
-                    "f_cirrhosis": Q(
+                    "CP_severity": Q(
                         self.cirrhosis_map[self.cirrhosis_classes[group]],
                         "dimensionless",
                     ),
@@ -139,7 +147,7 @@ class Zimmerman2005(RapamycinSimulationExperiment):
                 plot.add_data(
                     task=f"task_rap_RAP15_{group}",
                     xid="time",
-                    yid="[Cveblood_rap]",
+                    yid="Carm_blood_rap",
                     label=self.labels_group[group],
                     color=self.colors[group],
                 )
@@ -157,8 +165,8 @@ class Zimmerman2005(RapamycinSimulationExperiment):
         return self.figures_by_sid(fig)
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
-        return self._figure_mpl_pharmacokinetics()
+    def charts(self) -> dict[str, Chart]:
+        return self._figure_pharmacokinetics()
 
     def _simulated_pk(self, group: str) -> dict[str, np.ndarray]:
         """Get the simulated parameters of whole blood of a group in the units of the data.
@@ -175,41 +183,59 @@ class Zimmerman2005(RapamycinSimulationExperiment):
             return Q(pk[key].to_numpy(dtype=float), str(pk[f"{key}_unit"].iloc[0]))
 
         return {
-            "cmax": (quantity("cmax") * self.Mr.rap).to("ng/ml").magnitude,
-            "auc": (quantity("auc_inf_obs") * self.Mr.rap).to("ng*hr/ml").magnitude,
+            "cmax": (quantity("cmax") * self.Mr["rap"]).to("ng/ml").magnitude,
+            "auc": (quantity("auc_inf_obs") * self.Mr["rap"]).to("ng*hr/ml").magnitude,
             "thalf": quantity("thalf").to("hr").magnitude,
             "clf": (quantity("cl_f") / Q(self.bodyweight, "kg"))
             .to("ml/hr/kg")
             .magnitude,
         }
 
-    def _figure_mpl_pharmacokinetics(self) -> dict[str, FigureMPL]:
-        """Compare the simulated and the reported parameters per group."""
+    def _figure_pharmacokinetics(self) -> dict[str, Chart]:
+        """Compare the simulated and the reported parameters per group, a chart."""
         df = self.pk_table()
         simulated = {group: self._simulated_pk(group) for group in self.groups}
 
-        f, axes = plt.subplots(
-            nrows=1,
-            ncols=len(self.pk_keys),
-            figsize=(6 * len(self.pk_keys), 6),
-            dpi=150,
-            layout="constrained",
+        chart = Chart(
+            6 * 72 * len(self.pk_keys),
+            6 * 72,
+            title=f"{self.__class__.__name__} (15 mg, Table II)",
+            columns=len(self.pk_keys),
+            fonts={
+                "title": self.suptitle_font_size,
+                "title_weight": "normal",
+                "label": self.font["size"],
+                "label_weight": self.font["weight"],
+                "tick": self.tick_font_size,
+                "legend": self.legend_font_size + 3,
+            },
         )
-        x = np.arange(len(self.groups))
-        for ax, (key, (measurement, unit, label)) in zip(
-            axes, self.pk_keys.items(), strict=True
-        ):
+        x_axis = ChartAxis(
+            label_visible=False,
+            min=-0.5,
+            max=len(self.groups) - 0.5,
+            ticks=list(range(len(self.groups))),
+            tick_labels=[
+                self.labels_group[g].removeprefix("15 mg ") for g in self.groups
+            ],
+        )
+        for k_key, (key, (measurement, unit, label)) in enumerate(self.pk_keys.items()):
+            plot = chart.plot(
+                0, k_key, x=x_axis, y=ChartAxis(label=label, unit=unit, min=0)
+            )
             df_key = df[df.measurement_type == measurement].set_index("group")
             for k, group in enumerate(self.groups):
-                ax.errorbar(
-                    x=k - 0.1,
-                    y=df_key.loc[group, "mean"],
-                    yerr=df_key.loc[group, "sd"],
+                plot.curve(
+                    [k - 0.1],
+                    [df_key.loc[group, "mean"]],
+                    yerr=[df_key.loc[group, "sd"]],
+                    error_cap=4,
+                    error_width=1.5,
+                    line="none",
+                    marker="square",
+                    size=10,
+                    marker_edge="black",
                     color=self.colors[group],
-                    marker="s",
-                    markersize=10,
-                    markeredgecolor="black",
-                    capsize=4,
                     label="data (mean ± SD)" if k == 0 else None,
                 )
                 sim = simulated[group][key]
@@ -219,32 +245,21 @@ class Zimmerman2005(RapamycinSimulationExperiment):
                     if self.uncertainty is not None
                     else (median, median)
                 )
-                ax.errorbar(
-                    x=k + 0.1,
-                    y=median,
-                    yerr=[[median - low], [high - median]],
+                plot.curve(
+                    [k + 0.1],
+                    [median],
+                    yerr=([median - low], [high - median]),
+                    error_cap=4,
+                    error_width=1.5,
+                    line="none",
+                    marker="circle",
+                    size=10,
+                    marker_edge="black",
                     color=self.colors[group],
-                    marker="o",
-                    markersize=10,
-                    markeredgecolor="black",
-                    capsize=4,
-                    linestyle="none",
                     label="simulation" if k == 0 else None,
                 )
-            ax.set_xticks(
-                x, [self.labels_group[g].removeprefix("15 mg ") for g in self.groups]
-            )
-            ax.set_ylabel(f"{label} [{unit}]", fontdict=self.font)
-            ax.set_ylim(bottom=0)
-            ax.tick_params(labelsize=self.tick_font_size)
-            ax.set_xlim(-0.5, len(self.groups) - 0.5)
-            ax.legend(fontsize=self.legend_font_size + 3)
 
-        f.suptitle(
-            f"{self.__class__.__name__} (15 mg, Table II)",
-            fontsize=self.suptitle_font_size,
-        )
-        return {"Tab2_pk": f}
+        return {"Tab2_pk": chart}
 
 
 if __name__ == "__main__":

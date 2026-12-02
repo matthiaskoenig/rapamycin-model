@@ -1,2 +1,2 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Leelahavanichkul2005	RAP6	0	NA	hr	oral	single dose	dosing	solution	rapamycin	6	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Leelahavanichkul2005	RAP6	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	6.0	mg	Oral nonaqueous sirolimus solution (1 mg/ml), stirred and given with 240 ml orange juice after an overnight fast, followed by water from the same glass; fasting continued for 4 hours after the dose. Mean dose 3.6 mg/m^2 (Table 5).

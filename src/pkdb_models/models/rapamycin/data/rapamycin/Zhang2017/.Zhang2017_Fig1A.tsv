@@ -1,52 +1,43 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	value	mean	mean_pm	sd	se	unit	comments
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	0.5	hr	NA	5.98	NA	4.73	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	1.0	hr	NA	12.1807567248004	NA	9.2592432751996	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	1.5	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	2.0	hr	NA	14.5788404940302	NA	4.3158567774936	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	2.5	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	3.0	hr	NA	15.5064002878844	NA	3.3882969836394	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	4.0	hr	NA	13.0452132786695	NA	4.5076726342711	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	6.0	hr	NA	13.0141436080659	NA	4.5387423048747	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	8.0	hr	NA	12.2796848693595	NA	5.6266627253917	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	12.0	hr	NA	9.78787800897068	NA	4.12404092071602	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	24.0	hr	NA	5.98892801603927	NA	2.26982097186701	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	48.0	hr	NA	3.63386626225758	NA	1.21483375959079	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	72.0	hr	NA	2.62145124599982	NA	0.63938618925831	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	96.0	hr	NA	1.99273220321557	NA	0.4156010230179	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	120.0	hr	NA	1.42795177935714	NA	0.47953964194374	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1	18.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	144.0	hr	NA	1.24680306905371	NA	0.38363171355499	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	0.5	hr	NA	4.1500652952172	NA	NA	NA	ng/ml	rest unclear
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	1.0	hr	NA	8.14640747785531	NA	2.553059950219989	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	1.5	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	2.0	hr	NA	11.9431646010672	NA	3.840757317419799	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	2.5	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	3.0	hr	NA	11.477481004054	NA	2.863828056166099	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	4.0	hr	NA	10.3678371610824	NA	2.1978007756885987	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	6.0	hr	NA	9.41409055793317	NA	2.33109548167093	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	8.0	hr	NA	8.79335759502257	NA	2.35320714113333	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	12.0	hr	NA	6.7748152170343	NA	2.0424836601307206	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	24.0	hr	NA	4.58228018466872	NA	1.11278938499001	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	48.0	hr	NA	2.70586825145905	NA	0.6359069931490997	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	72.0	hr	NA	2.00610451375947	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	96.0	hr	NA	1.55055077890161	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	120.0	hr	NA	1.40576514998979	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1_1G	10.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	144.0	hr	NA	1.1278186899259	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	0.0	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	0.5	hr	NA	3.39517487741825	NA	1.94269113041765	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	1.0	hr	NA	6.83665051362714	NA	0.388441538706131	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	1.5	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	2.0	hr	NA	8.85356779992602	NA	1.23951358454678	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	2.5	hr	NA	NA	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	3.0	hr	NA	8.40999586237524	NA	0.70306598351233	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	4.0	hr	NA	6.93038148852627	NA	0.8510348583878	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	6.0	hr	NA	6.61676110494691	NA	0.88803637396988	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	8.0	hr	NA	5.10055427749717	NA	1.90557805247703	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	12.0	hr	NA	5.02837343152248	NA	1.79453631827795	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	24.0	hr	NA	3.33162152050391	NA	1.20254925641754	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	48.0	hr	NA	2.36171696909288	NA	0.46255613222882	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	72.0	hr	NA	1.61385869862716	NA	0.37001515582079	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	96.0	hr	NA	1.30998142769355	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	120.0	hr	NA	0.95063907083966	NA	NA	NA	ng/ml	NA
-Zhang2017	NA	CYP3A4_1G_1G	3.0	RAP5	concentration	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	144.0	hr	NA	1.01681414317966	NA	NA	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	0.5	hr	NA	5.982	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	1.0	hr	NA	12.182	NA	9.307999999999998	2.1939166397614613	0.7640781480873418	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	2.0	hr	NA	14.578	NA	4.420999999999999	1.0420396932085756	0.30326519412813824	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	3.0	hr	NA	15.508	NA	6.574999999999999	1.5497423621005166	0.42397472272375547	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	4.0	hr	NA	13.046	NA	4.554000000000002	1.0733880938411797	0.34907251264755496	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	6.0	hr	NA	13.012	NA	5.204000000000001	1.2265945630982646	0.3999385182908085	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	8.0	hr	NA	12.282	NA	5.672999999999998	1.3371389232237612	0.46189545676599886	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	12.0	hr	NA	9.787	NA	4.159999999999998	0.9805214032453456	0.42505364258710515	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	24.0	hr	NA	5.987	NA	2.2669999999999995	0.5343370243166343	0.3786537497912142	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	48.0	hr	NA	3.634	NA	1.2280000000000002	0.28944237576569354	0.33791964777105127	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	72.0	hr	NA	2.623	NA	0.6499999999999999	0.15320646925708528	0.2478078536027449	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	96.0	hr	NA	1.992	NA	0.4039999999999999	0.09522371319978838	0.20281124497991965	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	120.0	hr	NA	1.428	NA	0.484	0.11407989403142968	0.3389355742296919	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1	NA	18	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1	144.0	hr	NA	1.248	NA	0.31699999999999995	0.07471761654537852	0.25400641025641024	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	0.5	hr	NA	4.151	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	1.0	hr	NA	8.145	NA	2.5999999999999996	0.8221921916437784	0.31921424186617553	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	2.0	hr	NA	11.945	NA	3.898999999999999	1.2329720596996507	0.3264127249895353	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	3.0	hr	NA	11.475	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	4.0	hr	NA	10.37	NA	2.2490000000000006	0.7111962457718687	0.2168756027000965	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	6.0	hr	NA	9.412	NA	2.3999999999999986	0.7589466384404105	0.25499362515937085	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	8.0	hr	NA	8.795	NA	2.4239999999999995	0.7665361048248149	0.2756111426947129	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	12.0	hr	NA	6.774	NA	2.0729999999999995	0.6555401589529049	0.3060230292294065	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	24.0	hr	NA	4.583	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	48.0	hr	NA	2.704	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	72.0	hr	NA	2.007	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	96.0	hr	NA	1.551	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	120.0	hr	NA	1.404	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1_1G	NA	10	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1_1G	144.0	hr	NA	1.129	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	0.5	hr	NA	3.397	NA	1.964	1.133915928688425	0.5781571975272299	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	1.0	hr	NA	6.836	NA	0.4219999999999997	0.24364181359802192	0.06173200702165004	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	2.0	hr	NA	8.852	NA	1.251999999999999	0.7228425370254109	0.141436963398102	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	3.0	hr	NA	8.411	NA	0.745000000000001	0.4301259505462718	0.08857448579241482	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	4.0	hr	NA	6.931	NA	0.8730000000000002	0.5040267850025435	0.12595585052661956	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	6.0	hr	NA	6.618	NA	0.9249999999999998	0.5340489990004038	0.13977032336053186	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	8.0	hr	NA	5.1	NA	1.9210000000000003	1.1090898671132714	0.37666666666666676	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	12.0	hr	NA	5.028	NA	1.8030000000000008	1.0409625353488958	0.35859188544152765	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	24.0	hr	NA	3.33	NA	1.2240000000000002	0.7066767294881021	0.36756756756756764	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	48.0	hr	NA	2.362	NA	0.484	0.2794375302877789	0.20491109229466553	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	72.0	hr	NA	1.613	NA	0.3320000000000001	0.1916802893709558	0.20582765034097958	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	96.0	hr	NA	1.309	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	120.0	hr	NA	0.949	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2017	CYP3A4_1G_1G	NA	3	RAP5	concentration	sample mean	NA	rapamycin	blood	LC MS/MS	rapamycin_RAP5_CYP3A4_1G_1G	144.0	hr	NA	1.015	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA

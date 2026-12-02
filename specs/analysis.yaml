@@ -1,0 +1,16 @@
+# The analyses of the release as a workflow of simrun, the same analyses
+# as the specs beside this file; run them on this machine with
+#
+#   uv run --group simrun simrun submit specs/analysis.yaml --source model=. --local
+#
+# see docs/running.md.
+name: rapamycin
+tasks:
+  - id: factory
+    type: sbmlsim.factory
+    settings:
+      project: pkdb_models.models.rapamycin:MODEL
+  - id: simulate
+    type: sbmlsim.simulate
+    settings:
+      project: pkdb_models.models.rapamycin:MODEL

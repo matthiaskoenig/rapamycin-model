@@ -1,0 +1,24 @@
+{
+  "study": "Leung2006",
+  "collected": "2025-07-30",
+  "dating": "git",
+  "dating_commit": "c7432414b9563276f6dc04d9b157aa28466bba85",
+  "updated": "2026-10-25",
+  "released": "2025-08-28",
+  "pkdb_id": "PKDB01073",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Leung2006_Fig1.tsv": "26210f049a096bf962777ccff08aff02feb0c8b832f5dd1b5c9ad0fd4129b63f",
+    ".Leung2006_Fig2.tsv": "8b71d690e590f786ede8ae584df499054a4cb7404a61d593f4eefeb965a69beb",
+    ".Leung2006_Tab1.tsv": "b9d1f29dd393a96ba227e704e4127e9daa83a691fc32751bc75f00b0622273b2",
+    ".Leung2006_Tab2.tsv": "6a3664380a0b230ec23086fd3d5d2d2eb71643649fb1b86ad4bcaf8a108cd260",
+    ".Leung2006_Tab3.tsv": "0964daf055862638358bb1e13854afc0c78970f5603c767ca0b44f32506b518a",
+    ".Leung2006_TabGroups.tsv": "ceb5a46aff7a2b2c83b2aed99610de8e1d573f6a3b764b6fc0f0e2ab09e8b1a2",
+    ".Leung2006_TabIndividuals.tsv": "5f4d3e29cafd37fc84a36cf0d1b0724bc1bb1e187aafc4f142889890d60104cc",
+    ".Leung2006_TabInterventions.tsv": "f3e72e504694c5b196f3ee59488a1d2feacdb59f46de851d2fd565891ee0c71f",
+    ".Leung2006_Text.tsv": "a440d4a748378ade6e50e7f205e5cae14302186afb03008ec9be2c4b95604a16"
+  },
+  "versions": {}
+}

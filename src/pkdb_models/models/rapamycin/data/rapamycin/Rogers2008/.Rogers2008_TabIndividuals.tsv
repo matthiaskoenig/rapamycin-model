@@ -1,0 +1,37 @@
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+Rogers2008	P5	PRE_ALL	age	1	NA	NA	36.6	years	NA
+Rogers2008	P5	PRE_ALL	bmi	1	NA	NA	32.0	kg/m^2	NA
+Rogers2008	P5	PRE_ALL	body surface area	1	NA	NA	2.1	m^2	NA
+Rogers2008	P5	PRE_ALL	time since medical procedure	1	NA	NA	1.81	year	Time since bypass (roux-en-y gastric bypass), Table 1.
+Rogers2008	P5	PRE_ALL	weight	1	NA	NA	99.0	kg	NA
+Rogers2008	P6	PRE_ALL	age	1	NA	NA	54.2	years	NA
+Rogers2008	P6	PRE_ALL	bmi	1	NA	NA	33.1	kg/m^2	NA
+Rogers2008	P6	PRE_ALL	body surface area	1	NA	NA	2.0	m^2	NA
+Rogers2008	P6	PRE_ALL	time since medical procedure	1	NA	NA	0.92	year	Time since bypass (roux-en-y gastric bypass), Table 1.
+Rogers2008	P6	PRE_ALL	weight	1	NA	NA	93.0	kg	NA
+Rogers2008	P7	PRE_ALL	age	1	NA	NA	46.3	years	NA
+Rogers2008	P7	PRE_ALL	bmi	1	NA	NA	27.9	kg/m^2	NA
+Rogers2008	P7	PRE_ALL	body surface area	1	NA	NA	2.1	m^2	NA
+Rogers2008	P7	PRE_ALL	time since medical procedure	1	NA	NA	3.5	year	Time since bypass (roux-en-y gastric bypass), Table 1.
+Rogers2008	P7	PRE_ALL	weight	1	NA	NA	92.2	kg	NA
+Rogers2008	P7	PRE_ALL	ethnicity	1	NA	caucasian	NA	NA	Discussion: patient number 7, a Caucasian male.
+Rogers2008	P7	PRE_ALL	sex	1	NA	M	NA	NA	Discussion: patient number 7, a Caucasian male.
+Rogers2008	P8	PRE_ALL	age	1	NA	NA	34.8	years	NA
+Rogers2008	P8	PRE_ALL	bmi	1	NA	NA	31.5	kg/m^2	NA
+Rogers2008	P8	PRE_ALL	body surface area	1	NA	NA	2.0	m^2	NA
+Rogers2008	P8	PRE_ALL	time since medical procedure	1	NA	NA	0.16	year	Time since bypass (roux-en-y gastric bypass), Table 1.
+Rogers2008	P8	PRE_ALL	weight	1	NA	NA	91.0	kg	NA
+Rogers2008	PST2	PST_ALL	age	1	NA	NA	47.6	years	NA
+Rogers2008	PST2	PST_ALL	bmi	1	NA	NA	22.6	kg/m^2	NA
+Rogers2008	PST2	PST_ALL	body surface area	1	NA	NA	1.6	m^2	NA
+Rogers2008	PST2	PST_ALL	concentration	1	creatinine	NA	1.0	mg/dl	Scr (serum creatinine), Table 1.
+Rogers2008	PST2	PST_ALL	gfr	1	NA	NA	65.0	ml/min	CrCl (creatinine clearance), Table 1.
+Rogers2008	PST2	PST_ALL	time since medical procedure	1	NA	NA	2.94	year	Time since bypass (roux-en-y gastric bypass), Table 1.
+Rogers2008	PST2	PST_ALL	weight	1	NA	NA	60.0	kg	NA
+Rogers2008	PST3	PST_ALL	age	1	NA	NA	45.6	years	NA
+Rogers2008	PST3	PST_ALL	bmi	1	NA	NA	51.0	kg/m^2	NA
+Rogers2008	PST3	PST_ALL	body surface area	1	NA	NA	2.4	m^2	NA
+Rogers2008	PST3	PST_ALL	concentration	1	creatinine	NA	2.6	mg/dl	Scr (serum creatinine), Table 1.
+Rogers2008	PST3	PST_ALL	gfr	1	NA	NA	70.0	ml/min	CrCl (creatinine clearance), Table 1.
+Rogers2008	PST3	PST_ALL	time since medical procedure	1	NA	NA	7.41	year	Time since bypass (roux-en-y gastric bypass), Table 1.
+Rogers2008	PST3	PST_ALL	weight	1	NA	NA	138.6	kg	NA

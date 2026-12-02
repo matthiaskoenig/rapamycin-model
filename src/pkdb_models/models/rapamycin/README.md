@@ -1,14 +1,14 @@
 # Rapamycin
 
-Physiologically based pharmacokinetic (PBPK) model of the mTOR inhibitor rapamycin (sirolimus): its oral absorption (dissolution, fraction absorbed, metabolism by CYP3A4/5 in the gut wall and efflux by P-glycoprotein), its distribution in whole blood (bound in the erythrocytes, the plasma is the blood over the blood to plasma ratio) and in the tissues (with a slow binding which gives the terminal half-life of about 60 hr), its hepatic metabolism by CYP3A4/5 and the excretion of its metabolites with the bile, the feces and the urine. The model describes the effects of the CYP3A4 and CYP3A5 genotypes (CYP3A5 *3/*3 is the reference), of food, of hepatic and renal impairment and of coadministered inhibitors and inducers of CYP3A and P-glycoprotein such as cyclosporine, ritonavir and rifampin.
+Physiologically based pharmacokinetic (PBPK) model of the mTOR inhibitor rapamycin (sirolimus): its oral absorption (dissolution, fraction absorbed, metabolism by CYP3A4/5 in the permeability-limited gut wall and efflux by ABCB1), its distribution in whole blood (taken up by the erythrocytes, the blood to plasma ratio of 142) and in the tissues (with a slow binding which gives the terminal half-life of about 60 hr), its hepatic metabolism by CYP3A4/5 and the excretion of its metabolites with the bile, the feces and the urine. The model describes the effects of the CYP3A4 and CYP3A5 genotypes (CYP3A5 *3/*3 is the reference), of food, of hepatic and renal impairment and of coadministered inhibitors and inducers of CYP3A and P-glycoprotein such as cyclosporine, ritonavir and rifampin.
 
 The published version of the model is [rapamycin-model](https://github.com/matthiaskoenig/rapamycin-model) ([doi:10.5281/zenodo.17091694](https://doi.org/10.5281/zenodo.17091694)).
 
 ## Structure
 
 - `__init__.py`: the paths of the model and its model object `MODEL` with its release metadata and its adopted fits, which the commands below run (pkpdsim).
-- `models/`: the tissue models (`model_intestine.py`, `model_liver.py`, `model_kidney.py`) and the whole-body model (`model_body.py`). `models/factory.py` creates the SBML models, the flattened whole-body model which is simulated, the ODEs and the COMBINE archive in `models/output/`; the fitted values come from the adopted fits (`models/fits.py`, `models/output/fits/`).
-- `experiments/`: the simulation experiments of the clinical studies (`studies/`), the dose dependency (`misc/`) and the parameter scans of dose, food, hepatic and renal function, CYP3A4 and CYP3A5 activity and P-glycoprotein (`scans/`). The fit mappings are described with the vocabulary of `pkpdsim.metadata`.
+- `models/`: the model definition on the PBPK library `pkpdsim.pbpk` (`models/definition.py`: the substances, the chemistry of the liver and the gut wall, the slow pool, the routes and the permeability-limited mucosa) and the values which are solved on the built model (`models/solve.py`). `models/factory.py` builds it with the library and writes the comp model, the flattened whole-body model which is simulated, the ODEs, the figure and the COMBINE archive into `models/output/`; the fitted values come from the adopted fits (`models/output/fits/`).
+- `experiments/`: the simulation experiments of the clinical studies (`studies/`), the dose dependency (`misc/`) and the parameter scans of dose, food, hepatic and renal function, CYP3A4 activity, the CYP3A5 genotype and ABCB1 (`scans/`). The fit mappings are described with the vocabulary of `pkpdsim.metadata`.
 - `fitting/`: the fit problem of the pharmacokinetics (`PK`), its parameters and the selection of the training, validation and outlier data.
 - `sensitivity/`: the sensitivity analysis of the pharmacokinetics.
 - `rapamycin_pk.py`: the pharmacokinetic parameters of the scans, the non-compartmental analysis of `pkpdutils`.
@@ -33,7 +33,7 @@ run_report pkdb_models.models.rapamycin --subset=PK results/fit/PK_<fit id>/para
 run_identifiability pkdb_models.models.rapamycin --subset=PK results/fit/PK_<fit id>/parameters.json
 
 # sensitivity analysis (local by default)
-python -m pkdb_models.models.rapamycin.sensitivity.sensitivity_analysis
+run_sensitivity pkdb_models.models.rapamycin
 ```
 
 The results are written into `results/` of the model.

@@ -1,25 +1,29 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Leung2006	S1	NA	1.0	RAP42	cmax	rapamycin	plasma	LC MS/MS	NA	NA	1.64	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S1	NA	1.0	RAP42	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S1	NA	1.0	RAP42	auc_end	rapamycin	plasma	LC MS/MS	24.0	hr	5.63	NA	NA	NA	NA	NA	ng*hr/ml	max 24
-Leung2006	S1	NA	1.0	RAP42	bp_ratio	rapamycin	blood	LC MS/MS	NA	NA	192.0	NA	NA	NA	NA	NA	dimensionless	NA
-Leung2006	S2	NA	1.0	RAP42	cmax	rapamycin	plasma	LC MS/MS	NA	NA	2.14	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S2	NA	1.0	RAP42	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S2	NA	1.0	RAP42	auc_end	rapamycin	plasma	LC MS/MS	24.0	hr	4.62	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S2	NA	1.0	RAP42	bp_ratio	rapamycin	blood	LC MS/MS	NA	NA	116.0	NA	NA	NA	NA	NA	dimensionless	NA
-Leung2006	S3	NA	1.0	RAP42	cmax	rapamycin	plasma	LC MS/MS	NA	NA	1.09	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S3	NA	1.0	RAP42	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S3	NA	1.0	RAP42	auc_end	rapamycin	plasma	LC MS/MS	24.0	hr	2.22	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S3	NA	1.0	RAP42	bp_ratio	rapamycin	blood	LC MS/MS	NA	NA	114.0	NA	NA	NA	NA	NA	dimensionless	NA
-Leung2006	S4	NA	1.0	RAP42	cmax	rapamycin	plasma	LC MS/MS	NA	NA	1.28	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S4	NA	1.0	RAP42	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S4	NA	1.0	RAP42	auc_end	rapamycin	plasma	LC MS/MS	24.0	hr	3.0	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S4	NA	1.0	RAP42	bp_ratio	rapamycin	blood	LC MS/MS	NA	NA	193.0	NA	NA	NA	NA	NA	dimensionless	NA
-Leung2006	S5	NA	1.0	RAP42	cmax	rapamycin	plasma	LC MS/MS	NA	NA	4.19	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S5	NA	1.0	RAP42	tmax	rapamycin	plasma	LC MS/MS	NA	NA	1.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S5	NA	1.0	RAP42	auc_end	rapamycin	plasma	LC MS/MS	24.0	hr	12.03	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S5	NA	1.0	RAP42	bp_ratio	rapamycin	blood	LC MS/MS	NA	NA	117.0	NA	NA	NA	NA	NA	dimensionless	NA
-Leung2006	S6	NA	1.0	RAP42	cmax	rapamycin	plasma	LC MS/MS	NA	NA	2.43	NA	NA	NA	NA	NA	ng/ml	NA
-Leung2006	S6	NA	1.0	RAP42	tmax	rapamycin	plasma	LC MS/MS	NA	NA	2.0	NA	NA	NA	NA	NA	hr	NA
-Leung2006	S6	NA	1.0	RAP42	auc_end	rapamycin	plasma	LC MS/MS	24.0	hr	8.36	NA	NA	NA	NA	NA	ng*hr/ml	NA
-Leung2006	S6	NA	1.0	RAP42	bp_ratio	rapamycin	blood	LC MS/MS	NA	NA	122.0	NA	NA	NA	NA	NA	dimensionless	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leung2006	all	NA	6	RAP42	auc_end	sample mean	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_all	24.0	hr	NA	5.98	NA	3.67	1.4982712260023774	0.61	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	NA	6	RAP42	bp_ratio	sample mean	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_all	NA	NA	NA	142.0	NA	39.0	15.921683328090658	0.27	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	NA	6	RAP42	cmax	sample mean	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_all	NA	NA	NA	2.13	NA	1.13	0.46132056822416523	0.53	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	NA	6	RAP42	tmax	sample mean	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_all	NA	NA	NA	1.2	NA	0.4	0.16329931618554522	0.35	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S1	1	RAP42	auc_end	NA	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_S1	24.0	hr	5.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	S1	1	RAP42	bp_ratio	NA	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_S1	NA	NA	192.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	S1	1	RAP42	cmax	NA	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_S1	NA	NA	1.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S1	1	RAP42	tmax	NA	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_S1	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S2	1	RAP42	auc_end	NA	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_S2	24.0	hr	4.62	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	S2	1	RAP42	bp_ratio	NA	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_S2	NA	NA	116.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	S2	1	RAP42	cmax	NA	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_S2	NA	NA	2.14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S2	1	RAP42	tmax	NA	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_S2	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S3	1	RAP42	auc_end	NA	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_S3	24.0	hr	2.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	S3	1	RAP42	bp_ratio	NA	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_S3	NA	NA	114.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	S3	1	RAP42	cmax	NA	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_S3	NA	NA	1.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S3	1	RAP42	tmax	NA	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_S3	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S4	1	RAP42	auc_end	NA	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_S4	24.0	hr	3.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	S4	1	RAP42	bp_ratio	NA	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_S4	NA	NA	193.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	S4	1	RAP42	cmax	NA	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_S4	NA	NA	1.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S4	1	RAP42	tmax	NA	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_S4	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S5	1	RAP42	auc_end	NA	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_S5	24.0	hr	12.03	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	S5	1	RAP42	bp_ratio	NA	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_S5	NA	NA	117.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	S5	1	RAP42	cmax	NA	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_S5	NA	NA	4.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S5	1	RAP42	tmax	NA	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_S5	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA
+Leung2006	all	S6	1	RAP42	auc_end	NA	NA	rapamycin	plasma	LC MS/MS	auc_end_rapamycin_plasma_RAP42_S6	24.0	hr	8.36	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng*hr/ml	AUC0-t; footnote a: AUC0-24h or less (last quantifiable time point, 24 h or earlier).
+Leung2006	all	S6	1	RAP42	bp_ratio	NA	NA	rapamycin	blood	LC MS/MS	bp_ratio_rapamycin_blood_RAP42_S6	NA	NA	122.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Whole-blood to plasma concentration ratio of sirolimus, average of the B/P values at the time points of the initial 24 h.
+Leung2006	all	S6	1	RAP42	cmax	NA	NA	rapamycin	plasma	LC MS/MS	cmax_rapamycin_plasma_RAP42_S6	NA	NA	2.43	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Leung2006	all	S6	1	RAP42	tmax	NA	NA	rapamycin	plasma	LC MS/MS	tmax_rapamycin_plasma_RAP42_S6	NA	NA	2.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	hr	NA

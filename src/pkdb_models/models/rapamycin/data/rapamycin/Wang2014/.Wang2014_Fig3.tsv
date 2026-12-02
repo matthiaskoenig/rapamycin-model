@@ -1,25 +1,27 @@
-study	individual	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	value	unit	comments
-Wang2014	EM1	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	22.2007299270073	l/hr	NA
-Wang2014	EM2	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	15.8576642335766	l/hr	NA
-Wang2014	EM3	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	11.5620437956204	l/hr	NA
-Wang2014	PM1	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	4.21532846715328	l/hr	NA
-Wang2014	PM2	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	6.26277372262773	l/hr	NA
-Wang2014	PM3	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	7.22627737226277	l/hr	NA
-Wang2014	PM4	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	7.54744525547445	l/hr	NA
-Wang2014	PM5	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	12.8467153284671	l/hr	NA
-Wang2014	PM6	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	16.5401459854014	l/hr	NA
-Wang2014	PM7	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	11.441605839416	l/hr	NA
-Wang2014	PM8	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	9.47445255474452	l/hr	NA
-Wang2014	PM9	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	9.07299270072992	l/hr	NA
-Wang2014	PM10	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	7.82846715328467	l/hr	NA
-Wang2014	PM11	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	6.86496350364963	l/hr	NA
-Wang2014	PM12	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	3.13138686131386	l/hr	NA
-Wang2014	PM13	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	NA	l/hr	hard to read
-Wang2014	IM1	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	13.2481751824817	l/hr	NA
-Wang2014	IM2	NA	1.0	RAP, CSA	clearance	rapamycin	blood	LC MS/MS	NA	NA	10.7189781021897	l/hr	NA
-Wang2014	IM3	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	13.5291970802919	l/hr	NA
-Wang2014	IM4	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	11.1605839416058	l/hr	NA
-Wang2014	IM5	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	9.51459854014598	l/hr	NA
-Wang2014	IM6	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	7.62773722627737	l/hr	NA
-Wang2014	IM7	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	5.78102189781022	l/hr	NA
-Wang2014	IM8	NA	1.0	RAP	clearance	rapamycin	blood	LC MS/MS	NA	NA	NA	l/hr	hard to read
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Wang2014	em	NA	3	RAP	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_em	NA	NA	NA	NA	15.8	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	median printed below the phenotype; the group includes patients with and without cyclosporine
+Wang2014	em	EM1	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_EM1	NA	NA	22.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	em	EM2	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_EM2	NA	NA	15.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	em	EM3	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_EM3	NA	NA	11.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	NA	8	RAP	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_im	NA	NA	NA	NA	10.9	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	median printed below the phenotype; the group includes patients with and without cyclosporine
+Wang2014	im	IM1	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_IM1	NA	NA	13.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	IM2	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_IM2	NA	NA	10.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	IM3	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_IM3	NA	NA	13.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	IM4	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_IM4	NA	NA	11.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	IM5	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_IM5	NA	NA	9.498	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	IM6	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_IM6	NA	NA	7.611	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	im	IM7	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_IM7	NA	NA	5.763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	NA	13	RAP	oral clearance	sample mean	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_pm	NA	NA	NA	NA	7.3	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	median printed below the phenotype; the group includes patients with and without cyclosporine
+Wang2014	pm	PM1	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_PM1	NA	NA	16.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM2	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_PM2	NA	NA	12.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM3	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_PM3	NA	NA	7.536	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM4	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_PM4	NA	NA	7.196	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM5	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_PM5	NA	NA	6.225	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM6	1	CSA,RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_CSA_RAP_PM6	NA	NA	4.226	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM7	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM7	NA	NA	11.42	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM8	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM8	NA	NA	9.46	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM9	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM9	NA	NA	9.083	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM10	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM10	NA	NA	7.763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM11	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM11	NA	NA	7.31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM12	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM12	NA	NA	6.933	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA
+Wang2014	pm	PM13	1	RAP	oral clearance	NA	NA	rapamycin	blood	HPLC-ESI-MS/MS	oral_clearance_rapamycin_blood_RAP_PM13	NA	NA	3.084	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/hr	NA

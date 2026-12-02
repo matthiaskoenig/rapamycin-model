@@ -1,22 +1,36 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Tortorici2013	all	27.0	TAC10	cmax	fujimycin	blood	LC MS/MS	NA	NA	61.5	NA	NA	27.7	NA	NA	ng/ml	NA
-Tortorici2013	all	27.0	TAC10	tmax	fujimycin	blood	LC MS/MS	NA	NA	1.0	0.67	5.0	NA	NA	NA	hr	NA
-Tortorici2013	all	25.0	TAC10	thalf	fujimycin	blood	LC MS/MS	NA	NA	38.5	NA	NA	15.6	NA	NA	hr	NA
-Tortorici2013	all	25.0	TAC10	auc_inf	fujimycin	blood	LC MS/MS	NA	NA	669.0	NA	NA	36.5	NA	NA	ng*hr/ml	NA
-Tortorici2013	all	25.0	TAC10	oral clearance	fujimycin	blood	LC MS/MS	NA	NA	245.0	NA	NA	38.9	NA	NA	mL/hr/kg	cl/f
-Tortorici2013	all	25.0	TAC10	bp_ratio	fujimycin	blood	LC MS/MS	NA	NA	43.8	NA	NA	22.0	NA	NA	NA	NA
-Tortorici2013	all	25.0	TAC10	vd	fujimycin	blood	LC MS/MS	NA	NA	9.56	NA	NA	30.5	NA	NA	L/kg	vss/f
-Tortorici2013	all	27.0	RAP15, TAC10	cmax	fujimycin	blood	LC MS/MS	NA	NA	55.5	NA	NA	31.6	NA	NA	ng/ml	NA
-Tortorici2013	all	27.0	RAP15, TAC10	tmax	fujimycin	blood	LC MS/MS	NA	NA	1.0	0.67	3.0	NA	NA	NA	hr	NA
-Tortorici2013	all	25.0	RAP15, TAC10	thalf	fujimycin	blood	LC MS/MS	NA	NA	37.7	NA	NA	11.4	NA	NA	hr	NA
-Tortorici2013	all	25.0	RAP15, TAC10	auc_inf	fujimycin	blood	LC MS/MS	NA	NA	619.0	NA	NA	39.3	NA	NA	ng*hr/ml	NA
-Tortorici2013	all	25.0	RAP15, TAC10	oral clearance	fujimycin	blood	LC MS/MS	NA	NA	271.0	NA	NA	42.9	NA	NA	mL/hr/kg	cl/f
-Tortorici2013	all	25.0	RAP15, TAC10	bp_ratio	fujimycin	blood	LC MS/MS	NA	NA	44.1	NA	NA	25.0	NA	NA	NA	NA
-Tortorici2013	all	25.0	RAP15, TAC10	vd	fujimycin	blood	LC MS/MS	NA	NA	10.4	NA	NA	35.4	NA	NA	L/kg	vss/f
-Tortorici2013	all	27.0	RAP15, TAC10_4H	cmax	fujimycin	blood	LC MS/MS	NA	NA	58.7	NA	NA	24.0	NA	NA	ng/ml	NA
-Tortorici2013	all	27.0	RAP15, TAC10_4H	tmax	fujimycin	blood	LC MS/MS	NA	NA	1.0	0.67	3.0	NA	NA	NA	hr	NA
-Tortorici2013	all	25.0	RAP15, TAC10_4H	thalf	fujimycin	blood	LC MS/MS	NA	NA	37.8	NA	NA	16.7	NA	NA	hr	NA
-Tortorici2013	all	25.0	RAP15, TAC10_4H	auc_inf	fujimycin	blood	LC MS/MS	NA	NA	615.0	NA	NA	31.0	NA	NA	ng*hr/ml	NA
-Tortorici2013	all	25.0	RAP15, TAC10_4H	oral clearance	fujimycin	blood	LC MS/MS	NA	NA	259.0	NA	NA	38.7	NA	NA	mL/hr/kg	cl/f
-Tortorici2013	all	25.0	RAP15, TAC10_4H	bp_ratio	fujimycin	blood	LC MS/MS	NA	NA	45.4	NA	NA	23.0	NA	NA	NA	NA
-Tortorici2013	all	25.0	RAP15, TAC10_4H	vd	fujimycin	blood	LC MS/MS	NA	NA	10.1	NA	NA	29.8	NA	NA	L/kg	vss/f
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Tortorici2013	completers	NA	25	RAP15,TAC10	auc_inf	sample mean	NA	fujimycin	blood	LC MS/MS	auc_inf_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	619.0	NA	243.26699999999997	48.65339999999999	0.39299999999999996	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Tortorici2013	completers	NA	25	RAP15,TAC10	auc_inf (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	auc_inf_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	92.0	NA	NA	percent	GLS mean ratio of AUCinf (TRL + SRL): TRL alone, 90% CI 82-102 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15,TAC10	bp_ratio	sample mean	NA	fujimycin	blood	LC MS/MS	bp_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	44.1	NA	11.025	2.205	0.25	NA	NA	NA	NA	NA	dimensionless	Blood to plasma ratio; printed with the unit L/kg, which is a typo for a ratio.
+Tortorici2013	completers	NA	25	RAP15,TAC10	bp_ratio (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	bp_ratio_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	100.0	NA	NA	percent	GLS mean ratio of B/P ratio (TRL + SRL): TRL alone, 90% CI 93-107 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	27	RAP15,TAC10	cmax	sample mean	NA	fujimycin	blood	LC MS/MS	cmax_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	55.5	NA	17.538	3.375189673682552	0.316	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	cmax (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	cmax_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	90.0	NA	NA	percent	GLS mean ratio of Cmax (TRL + SRL): TRL alone, 90% CI 81-100 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15,TAC10	oral clearance	sample mean	NA	fujimycin	blood	LC MS/MS	oral_clearance_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	271.0	NA	116.259	23.2518	0.429	NA	NA	NA	NA	NA	ml/hr/kg	CL/F normalized by body weight.
+Tortorici2013	completers	NA	25	RAP15,TAC10	oral clearance (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	oral_clearance_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	109.0	NA	NA	percent	GLS mean ratio of CL/F (TRL + SRL): TRL alone, 90% CI 98-122 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15,TAC10	thalf	sample mean	NA	fujimycin	blood	LC MS/MS	thalf_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	37.7	NA	4.2978000000000005	0.8595600000000001	0.114	NA	NA	NA	NA	NA	hr	NA
+Tortorici2013	completers	NA	25	RAP15,TAC10	thalf (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	thalf_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	98.0	NA	NA	percent	GLS mean ratio of t1/2 (TRL + SRL): TRL alone, 90% CI 93-103 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	27	RAP15,TAC10	tmax	sample mean	NA	fujimycin	blood	LC MS/MS	tmax_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	1.0	NA	NA	NA	0.67	3.0	NA	NA	NA	hr	NA
+Tortorici2013	completers	NA	27	RAP15,TAC10	tmax (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	tmax_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	93.0	NA	NA	percent	GLS mean ratio of Tmax (TRL + SRL): TRL alone, 90% CI 72-114 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15,TAC10	vd_ss	sample mean	NA	fujimycin	blood	LC MS/MS	vd_ss_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	10.4	NA	3.6816	0.73632	0.354	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent volume of distribution at steady state (CL/F times MRT).
+Tortorici2013	completers	NA	25	RAP15,TAC10	vd_ss (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	vd_ss_ratio_fujimycin_blood_RAP15_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	107.0	NA	NA	percent	GLS mean ratio of Vss/F (TRL + SRL): TRL alone, 90% CI 96-119 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	auc_inf	sample mean	NA	fujimycin	blood	LC MS/MS	auc_inf_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	615.0	NA	190.65	38.13	0.31	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	auc_inf (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	auc_inf_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	94.0	NA	NA	percent	GLS mean ratio of AUCinf (TRL 4 h before SRL): TRL alone, 90% CI 84-105 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	bp_ratio	sample mean	NA	fujimycin	blood	LC MS/MS	bp_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	45.4	NA	10.442	2.0884	0.23	NA	NA	NA	NA	NA	dimensionless	Blood to plasma ratio; printed with the unit L/kg, which is a typo for a ratio.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	bp_ratio (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	bp_ratio_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	103.0	NA	NA	percent	GLS mean ratio of B/P ratio (TRL 4 h before SRL): TRL alone, 90% CI 95-110 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	cmax	sample mean	NA	fujimycin	blood	LC MS/MS	cmax_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	58.7	NA	14.088000000000001	2.7112368641144826	0.24	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	cmax (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	cmax_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	97.0	NA	NA	percent	GLS mean ratio of Cmax (TRL 4 h before SRL): TRL alone, 90% CI 87-108 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	oral clearance	sample mean	NA	fujimycin	blood	LC MS/MS	oral_clearance_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	259.0	NA	100.233	20.0466	0.387	NA	NA	NA	NA	NA	ml/hr/kg	CL/F normalized by body weight.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	oral clearance (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	oral_clearance_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	106.0	NA	NA	percent	GLS mean ratio of CL/F (TRL 4 h before SRL): TRL alone, 90% CI 95-119 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	thalf	sample mean	NA	fujimycin	blood	LC MS/MS	thalf_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	37.8	NA	6.312599999999999	1.2625199999999999	0.16699999999999998	NA	NA	NA	NA	NA	hr	NA
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	thalf (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	thalf_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	98.0	NA	NA	percent	GLS mean ratio of t1/2 (TRL 4 h before SRL): TRL alone, 90% CI 93-103 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	tmax	sample mean	NA	fujimycin	blood	LC MS/MS	tmax_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	1.0	NA	NA	NA	0.67	3.0	NA	NA	NA	hr	NA
+Tortorici2013	completers	NA	27	RAP15_4H,TAC10	tmax (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	tmax_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	97.0	NA	NA	percent	GLS mean ratio of Tmax (TRL 4 h before SRL): TRL alone, 90% CI 76-118 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	vd_ss	sample mean	NA	fujimycin	blood	LC MS/MS	vd_ss_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	10.1	NA	3.0098	0.6019599999999999	0.298	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent volume of distribution at steady state (CL/F times MRT).
+Tortorici2013	completers	NA	25	RAP15_4H,TAC10	vd_ss (ratio)	geometric mean	NA	fujimycin	blood	LC MS/MS	vd_ss_ratio_fujimycin_blood_RAP15_4H_TAC10_completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	105.0	NA	NA	percent	GLS mean ratio of Vss/F (TRL 4 h before SRL): TRL alone, 90% CI 94-118 %; reference treatment TRL alone.
+Tortorici2013	completers	NA	25	TAC10	auc_inf	sample mean	NA	fujimycin	blood	LC MS/MS	auc_inf_fujimycin_blood_TAC10_completers	NA	NA	NA	669.0	NA	244.185	48.837	0.365	NA	NA	NA	NA	NA	ng*hr/ml	NA
+Tortorici2013	completers	NA	25	TAC10	bp_ratio	sample mean	NA	fujimycin	blood	LC MS/MS	bp_ratio_fujimycin_blood_TAC10_completers	NA	NA	NA	43.8	NA	9.636	1.9271999999999998	0.22	NA	NA	NA	NA	NA	dimensionless	Blood to plasma ratio; printed with the unit L/kg, which is a typo for a ratio.
+Tortorici2013	completers	NA	27	TAC10	cmax	sample mean	NA	fujimycin	blood	LC MS/MS	cmax_fujimycin_blood_TAC10_completers	NA	NA	NA	61.5	NA	17.0355	3.2784835035932898	0.27699999999999997	NA	NA	NA	NA	NA	ng/ml	NA
+Tortorici2013	completers	NA	25	TAC10	oral clearance	sample mean	NA	fujimycin	blood	LC MS/MS	oral_clearance_fujimycin_blood_TAC10_completers	NA	NA	NA	245.0	NA	95.305	19.061	0.389	NA	NA	NA	NA	NA	ml/hr/kg	CL/F normalized by body weight.
+Tortorici2013	completers	NA	25	TAC10	thalf	sample mean	NA	fujimycin	blood	LC MS/MS	thalf_fujimycin_blood_TAC10_completers	NA	NA	NA	38.5	NA	6.006	1.2012	0.156	NA	NA	NA	NA	NA	hr	NA
+Tortorici2013	completers	NA	27	TAC10	tmax	sample mean	NA	fujimycin	blood	LC MS/MS	tmax_fujimycin_blood_TAC10_completers	NA	NA	NA	NA	1.0	NA	NA	NA	0.67	5.0	NA	NA	NA	hr	NA
+Tortorici2013	completers	NA	25	TAC10	vd_ss	sample mean	NA	fujimycin	blood	LC MS/MS	vd_ss_fujimycin_blood_TAC10_completers	NA	NA	NA	9.56	NA	2.9158	0.58316	0.305	NA	NA	NA	NA	NA	l/kg	Vss/F, apparent volume of distribution at steady state (CL/F times MRT).

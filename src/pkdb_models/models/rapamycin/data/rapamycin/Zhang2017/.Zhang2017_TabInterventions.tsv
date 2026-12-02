@@ -1,2 +1,2 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Zhang2017	RAP5	0	NA	hr	oral	single dose	dosing	tablet	rapamycin	5	mg	5mg sirolimus tablet 
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Zhang2017	RAP5	0.0	NA	hr	NA	NA	oral	single dose	dosing	tablet	rapamycin	5.0	mg	NA

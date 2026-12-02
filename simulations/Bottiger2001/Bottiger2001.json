@@ -1,8 +1,9 @@
 {
   "experiment_id": "Bottiger2001",
-  "base_path": "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -11,32 +12,34 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/home/mkoenig/git/rapamycin-model/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
         "Afeces_rap",
+        "Afeces_rap_m",
         "Afeces_raptot",
-        "Afeces_rx",
-        "Aurine_rx",
+        "Aurine_rap_m",
+        "BW",
+        "CP_severity",
+        "Carm_blood_rap",
+        "Carm_blood_rap_m",
+        "Carm_blood_raptot",
+        "Carm_rap",
+        "Carm_raptot",
+        "FED",
+        "GU__f_abcb1",
         "GU__f_cyp3a4",
         "GU__f_cyp3a5",
-        "GU__f_pg",
-        "GU__fed",
         "IVDOSE_rap",
-        "KI__f_renal_function",
         "LI__f_cyp3a4",
         "LI__f_cyp3a5",
         "PODOSE_rap",
-        "[Cve_rx]",
-        "[Cveblood_rap]",
-        "[Cveblood_raptot]",
-        "[Cveplasma_rap]",
-        "[Cveplasma_raptot]",
-        "f_cirrhosis",
+        "f_renal_function",
+        "g_cyp3a5",
         "time"
       ],
       "parameters": {}
@@ -74,20 +77,8 @@
           "value": 10,
           "unit": "milligram"
         },
-        "GU__fed": {
+        "FED": {
           "value": 0.0,
-          "unit": "dimensionless"
-        },
-        "GU__f_cyp3a4": {
-          "value": 1.0,
-          "unit": "dimensionless"
-        },
-        "GU__f_cyp3a5": {
-          "value": 0.0,
-          "unit": "dimensionless"
-        },
-        "GU__f_pg": {
-          "value": 1.0,
           "unit": "dimensionless"
         }
       },
@@ -103,6 +94,26 @@
       "start": 0.0,
       "end": 150,
       "preinit_changes": {
+        "GU__f_cyp3a4": {
+          "value": 0.4497478440771623,
+          "unit": "dimensionless"
+        },
+        "GU__f_cyp3a5": {
+          "value": 0.4497478440771623,
+          "unit": "dimensionless"
+        },
+        "GU__f_abcb1": {
+          "value": 0.4497478440771623,
+          "unit": "dimensionless"
+        },
+        "LI__f_cyp3a4": {
+          "value": 1.0,
+          "unit": "dimensionless"
+        },
+        "LI__f_cyp3a5": {
+          "value": 1.0,
+          "unit": "dimensionless"
+        },
         "BW": {
           "value": 76.0,
           "unit": "kilogram"
@@ -111,20 +122,8 @@
           "value": 10,
           "unit": "milligram"
         },
-        "GU__fed": {
+        "FED": {
           "value": 0.0,
-          "unit": "dimensionless"
-        },
-        "GU__f_cyp3a4": {
-          "value": 0.4,
-          "unit": "dimensionless"
-        },
-        "GU__f_cyp3a5": {
-          "value": 0.0,
-          "unit": "dimensionless"
-        },
-        "GU__f_pg": {
-          "value": 0.4,
           "unit": "dimensionless"
         }
       },
@@ -175,11 +174,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__conc__Cveblood_rap": {
+    "task_rap_RAP10__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_RAP10__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -188,11 +187,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__conc__Cveplasma_rap": {
+    "task_rap_RAP10__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_RAP10__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -201,11 +200,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__conc__Cve_rx": {
+    "task_rap_RAP10__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_RAP10__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -214,11 +213,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__conc__Cveblood_raptot": {
+    "task_rap_RAP10__Carm_blood_raptot": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__conc__Cveblood_raptot",
-      "index": "Cveblood_raptot",
-      "selection": "[Cveblood_raptot]",
+      "sid": "task_rap_RAP10__Carm_blood_raptot",
+      "index": "Carm_blood_raptot",
+      "selection": "Carm_blood_raptot",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -227,11 +226,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__conc__Cveplasma_raptot": {
+    "task_rap_RAP10__Carm_raptot": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__conc__Cveplasma_raptot",
-      "index": "Cveplasma_raptot",
-      "selection": "[Cveplasma_raptot]",
+      "sid": "task_rap_RAP10__Carm_raptot",
+      "index": "Carm_raptot",
+      "selection": "Carm_raptot",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -240,11 +239,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__Aurine_rx": {
+    "task_rap_RAP10__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_RAP10__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -266,11 +265,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__Afeces_rx": {
+    "task_rap_RAP10__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_RAP10__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -292,11 +291,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__KI__f_renal_function": {
+    "task_rap_RAP10__f_renal_function": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__KI__f_renal_function",
-      "index": "KI__f_renal_function",
-      "selection": "KI__f_renal_function",
+      "sid": "task_rap_RAP10__f_renal_function",
+      "index": "f_renal_function",
+      "selection": "f_renal_function",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -305,11 +304,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__f_cirrhosis": {
+    "task_rap_RAP10__CP_severity": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__f_cirrhosis",
-      "index": "f_cirrhosis",
-      "selection": "f_cirrhosis",
+      "sid": "task_rap_RAP10__CP_severity",
+      "index": "CP_severity",
+      "selection": "CP_severity",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -318,11 +317,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__GU__fed": {
+    "task_rap_RAP10__FED": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__GU__fed",
-      "index": "GU__fed",
-      "selection": "GU__fed",
+      "sid": "task_rap_RAP10__FED",
+      "index": "FED",
+      "selection": "FED",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -331,11 +330,24 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10__GU__f_pg": {
+    "task_rap_RAP10__g_cyp3a5": {
       "type": "TASK",
-      "sid": "task_rap_RAP10__GU__f_pg",
-      "index": "GU__f_pg",
-      "selection": "GU__f_pg",
+      "sid": "task_rap_RAP10__g_cyp3a5",
+      "index": "g_cyp3a5",
+      "selection": "g_cyp3a5",
+      "unit": null,
+      "task": "task_rap_RAP10",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_rap_RAP10__GU__f_abcb1": {
+      "type": "TASK",
+      "sid": "task_rap_RAP10__GU__f_abcb1",
+      "index": "GU__f_abcb1",
+      "selection": "GU__f_abcb1",
       "unit": null,
       "task": "task_rap_RAP10",
       "dataset": null,
@@ -396,6 +408,19 @@
       "parameters": {},
       "sel": null
     },
+    "task_rap_RAP10__BW": {
+      "type": "TASK",
+      "sid": "task_rap_RAP10__BW",
+      "index": "BW",
+      "selection": "BW",
+      "unit": null,
+      "task": "task_rap_RAP10",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
     "task_rap_RAP10_DIL120__time": {
       "type": "TASK",
       "sid": "task_rap_RAP10_DIL120__time",
@@ -435,11 +460,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__conc__Cveblood_rap": {
+    "task_rap_RAP10_DIL120__Carm_blood_rap": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__conc__Cveblood_rap",
-      "index": "Cveblood_rap",
-      "selection": "[Cveblood_rap]",
+      "sid": "task_rap_RAP10_DIL120__Carm_blood_rap",
+      "index": "Carm_blood_rap",
+      "selection": "Carm_blood_rap",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -448,11 +473,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__conc__Cveplasma_rap": {
+    "task_rap_RAP10_DIL120__Carm_rap": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__conc__Cveplasma_rap",
-      "index": "Cveplasma_rap",
-      "selection": "[Cveplasma_rap]",
+      "sid": "task_rap_RAP10_DIL120__Carm_rap",
+      "index": "Carm_rap",
+      "selection": "Carm_rap",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -461,11 +486,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__conc__Cve_rx": {
+    "task_rap_RAP10_DIL120__Carm_blood_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__conc__Cve_rx",
-      "index": "Cve_rx",
-      "selection": "[Cve_rx]",
+      "sid": "task_rap_RAP10_DIL120__Carm_blood_rap_m",
+      "index": "Carm_blood_rap_m",
+      "selection": "Carm_blood_rap_m",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -474,11 +499,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__conc__Cveblood_raptot": {
+    "task_rap_RAP10_DIL120__Carm_blood_raptot": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__conc__Cveblood_raptot",
-      "index": "Cveblood_raptot",
-      "selection": "[Cveblood_raptot]",
+      "sid": "task_rap_RAP10_DIL120__Carm_blood_raptot",
+      "index": "Carm_blood_raptot",
+      "selection": "Carm_blood_raptot",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -487,11 +512,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__conc__Cveplasma_raptot": {
+    "task_rap_RAP10_DIL120__Carm_raptot": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__conc__Cveplasma_raptot",
-      "index": "Cveplasma_raptot",
-      "selection": "[Cveplasma_raptot]",
+      "sid": "task_rap_RAP10_DIL120__Carm_raptot",
+      "index": "Carm_raptot",
+      "selection": "Carm_raptot",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -500,11 +525,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__Aurine_rx": {
+    "task_rap_RAP10_DIL120__Aurine_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__Aurine_rx",
-      "index": "Aurine_rx",
-      "selection": "Aurine_rx",
+      "sid": "task_rap_RAP10_DIL120__Aurine_rap_m",
+      "index": "Aurine_rap_m",
+      "selection": "Aurine_rap_m",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -526,11 +551,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__Afeces_rx": {
+    "task_rap_RAP10_DIL120__Afeces_rap_m": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__Afeces_rx",
-      "index": "Afeces_rx",
-      "selection": "Afeces_rx",
+      "sid": "task_rap_RAP10_DIL120__Afeces_rap_m",
+      "index": "Afeces_rap_m",
+      "selection": "Afeces_rap_m",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -552,11 +577,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__KI__f_renal_function": {
+    "task_rap_RAP10_DIL120__f_renal_function": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__KI__f_renal_function",
-      "index": "KI__f_renal_function",
-      "selection": "KI__f_renal_function",
+      "sid": "task_rap_RAP10_DIL120__f_renal_function",
+      "index": "f_renal_function",
+      "selection": "f_renal_function",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -565,11 +590,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__f_cirrhosis": {
+    "task_rap_RAP10_DIL120__CP_severity": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__f_cirrhosis",
-      "index": "f_cirrhosis",
-      "selection": "f_cirrhosis",
+      "sid": "task_rap_RAP10_DIL120__CP_severity",
+      "index": "CP_severity",
+      "selection": "CP_severity",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -578,11 +603,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__GU__fed": {
+    "task_rap_RAP10_DIL120__FED": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__GU__fed",
-      "index": "GU__fed",
-      "selection": "GU__fed",
+      "sid": "task_rap_RAP10_DIL120__FED",
+      "index": "FED",
+      "selection": "FED",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -591,11 +616,24 @@
       "parameters": {},
       "sel": null
     },
-    "task_rap_RAP10_DIL120__GU__f_pg": {
+    "task_rap_RAP10_DIL120__g_cyp3a5": {
       "type": "TASK",
-      "sid": "task_rap_RAP10_DIL120__GU__f_pg",
-      "index": "GU__f_pg",
-      "selection": "GU__f_pg",
+      "sid": "task_rap_RAP10_DIL120__g_cyp3a5",
+      "index": "g_cyp3a5",
+      "selection": "g_cyp3a5",
+      "unit": null,
+      "task": "task_rap_RAP10_DIL120",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
+    },
+    "task_rap_RAP10_DIL120__GU__f_abcb1": {
+      "type": "TASK",
+      "sid": "task_rap_RAP10_DIL120__GU__f_abcb1",
+      "index": "GU__f_abcb1",
+      "selection": "GU__f_abcb1",
       "unit": null,
       "task": "task_rap_RAP10_DIL120",
       "dataset": null,
@@ -655,6 +693,19 @@
       "variables": null,
       "parameters": {},
       "sel": null
+    },
+    "task_rap_RAP10_DIL120__BW": {
+      "type": "TASK",
+      "sid": "task_rap_RAP10_DIL120__BW",
+      "index": "BW",
+      "selection": "BW",
+      "unit": null,
+      "task": "task_rap_RAP10_DIL120",
+      "dataset": null,
+      "function": null,
+      "variables": null,
+      "parameters": {},
+      "sel": null
     }
   },
   "figures": {
@@ -675,7 +726,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig1__plot0_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -706,7 +757,7 @@
                 "sid": "Fig1__plot0_curve0",
                 "name": "10 mg",
                 "x": "task_rap_RAP10__time",
-                "y": "task_rap_RAP10__conc__Cveblood_rap",
+                "y": "task_rap_RAP10__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -732,11 +783,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig1__plot0_curve1",
-                "name": "10 mg\u00b1SD (n=18)",
+                "name": "10 mg \u00b1 SD (n=18)",
                 "x": "rapamycin_RAP10__time",
                 "y": "rapamycin_RAP10__mean",
                 "xerr": null,
@@ -764,13 +817,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig1__plot0_curve2",
                 "name": "10 mg 1 h after diltiazem 120 mg",
                 "x": "task_rap_RAP10_DIL120__time",
-                "y": "task_rap_RAP10_DIL120__conc__Cveblood_rap",
+                "y": "task_rap_RAP10_DIL120__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -796,11 +851,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig1__plot0_curve3",
-                "name": "10 mg 1 h after diltiazem 120 mg\u00b1SD (n=18)",
+                "name": "10 mg 1 h after diltiazem 120 mg \u00b1 SD (n=18)",
                 "x": "rapamycin_RAP10_DIL120__time",
                 "y": "rapamycin_RAP10_DIL120__mean",
                 "xerr": null,
@@ -828,11 +885,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -847,7 +908,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig1__plot1_xaxis",
-              "name": "time [hr]",
+              "name": "time [h]",
               "label": "time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -878,7 +939,7 @@
                 "sid": "Fig1__plot1_curve0",
                 "name": "10 mg",
                 "x": "task_rap_RAP10__time",
-                "y": "task_rap_RAP10__conc__Cveblood_rap",
+                "y": "task_rap_RAP10__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -904,11 +965,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig1__plot1_curve1",
-                "name": "10 mg\u00b1SD (n=18)",
+                "name": "10 mg \u00b1 SD (n=18)",
                 "x": "rapamycin_RAP10__time",
                 "y": "rapamycin_RAP10__mean",
                 "xerr": null,
@@ -936,13 +999,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig1__plot1_curve2",
                 "name": "10 mg 1 h after diltiazem 120 mg",
                 "x": "task_rap_RAP10_DIL120__time",
-                "y": "task_rap_RAP10_DIL120__conc__Cveblood_rap",
+                "y": "task_rap_RAP10_DIL120__Carm_blood_rap",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -968,11 +1033,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig1__plot1_curve3",
-                "name": "10 mg 1 h after diltiazem 120 mg\u00b1SD (n=18)",
+                "name": "10 mg 1 h after diltiazem 120 mg \u00b1 SD (n=18)",
                 "x": "rapamycin_RAP10_DIL120__time",
                 "y": "rapamycin_RAP10_DIL120__mean",
                 "xerr": null,
@@ -1000,18 +1067,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

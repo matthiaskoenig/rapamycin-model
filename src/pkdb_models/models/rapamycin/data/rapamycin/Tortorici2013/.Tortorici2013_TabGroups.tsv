@@ -1,9 +1,11 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Tortorici2013	all	30	NA	species	28	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	One subject withdrew from the study for personal reasons (study day 1 of period 2), and this subject was not replaced
-Tortorici2013	all	30	NA	healthy	28	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
-Tortorici2013	all	30	NA	sex	28	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Tortorici2013	all	30	NA	ethnicity	28	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	white
-Tortorici2013	all	30	NA	age	28	NA	NA	31.4	NA	8.6	NA	18.0	46.0	years	NA
-Tortorici2013	all	30	NA	weight	28	NA	NA	71.4	NA	8.0	NA	57.0	91.0	kg	NA
-Tortorici2013	all	30	NA	bmi	28	NA	NA	NA	NA	NA	NA	NA	28.0	kg/m^2	NA
-Tortorici2013	all	30	NA	overnight fast	28	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Tortorici2013	all	28	NA	age	28.0	NA	NA	31.4	NA	8.6	NA	18.0	46.0	years	Inclusion criterion was an age of 18 to 45 years; the reported range is 18 to 46 years.
+Tortorici2013	all	28	NA	bmi	28.0	NA	NA	NA	NA	NA	NA	NA	28.0	kg/m^2	Inclusion criterion: body mass index of at most 28 kg/m^2; the BMI of the enrolled subjects is not reported.
+Tortorici2013	all	28	NA	ethnicity	28.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	White subjects.
+Tortorici2013	all	28	NA	fasting	28.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	Study drugs were given under fasting conditions in the morning; fasting continued until 4 h after dosing (6 h after tacrolimus in the staggered treatment).
+Tortorici2013	all	28	NA	healthy	28.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Tortorici2013	all	28	NA	sex	28.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Tortorici2013	all	28	NA	species	28.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Tortorici2013	all	28	NA	weight	28.0	NA	NA	71.4	NA	8.0	NA	57.0	91.0	kg	Inclusion criterion was a body weight above 60 kg, but the reported range starts at 57 kg.
+Tortorici2013	completers	27	all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Tortorici2013	bp10	10	completers	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

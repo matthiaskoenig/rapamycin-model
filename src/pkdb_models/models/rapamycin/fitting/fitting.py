@@ -33,10 +33,10 @@ from pkdb_models.models.rapamycin.fitting.parameters import parameters_pk
 from pkdb_models.models.rapamycin.tolerances import absolute_tolerance
 
 #: settings of the fits, stored with the result and read back by the report;
-#: the species get a tolerance of their own scale, the whole blood
-#: concentrations of the terminal phase are about 1e-10 mM, see `tolerances`
+#: the species get a tolerance of their own scale, the plasma concentrations
+#: of the terminal phase are about 1e-12 mM, see `tolerances`
 FIT_SETTINGS = default_fit_settings(
-    absolute_tolerance=absolute_tolerance(1e-6, drug=1e-13)
+    absolute_tolerance=absolute_tolerance(1e-6, drug=1e-15)
 )
 
 #: the fit problems of the rapamycin model, the keys are the `--subset` argument

@@ -1,4 +1,12 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Zimmerman2003	RAP10	0	NA	hr	oral	single dose	dosing	solution	rapamycin	10	mg	NA
-Zimmerman2003	CSA300	0	NA	hr	oral	single dose	dosing	tablet	cyclosporine	300	mg	NA
-Zimmerman2003	CSA300B	-4	NA	hr	oral	single dose	dosing	tablet	cyclosporine	300	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Zimmerman2003	CORT	NA	NA	NA	NA	NA	NR	multiple dose	qualitative dosing	NR	corticosteroid	NA	NA	Renal transplant patients of Table III received corticosteroids together with cyclosporine and sirolimus; the corticosteroid, dose, route and schedule are not reported.
+Zimmerman2003	CSA300	0.0	NA	hr	NA	NA	oral	single dose	dosing	capsule	cyclosporine	300.0	mg	Three 100-mg Neoral Soft Gelatin Capsules (microemulsion).
+Zimmerman2003	CSA300_4h_before	-4.0	NA	hr	NA	NA	oral	single dose	dosing	capsule	cyclosporine	300.0	mg	Treatment RAPA 4 h after CsA, times relative to the sirolimus dose: Neoral 4 h before sirolimus.
+Zimmerman2003	CSA_study1	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	cyclosporine	361.0	mg	Concentration-controlled cyclosporine (Neoral); mean daily dose during the 7 days before the profiling of month 6 (footnote c of Table III); daily dose; dosing frequency and form not reported.
+Zimmerman2003	CSA_study2	NA	NA	NA	NA	NA	oral	multiple dose	dosing	NR	cyclosporine	388.0	mg	Concentration-controlled cyclosporine (Neoral); mean daily dose during the 7 days before the profiling of month 3 (footnote c of Table III); daily dose; dosing frequency and form not reported.
+Zimmerman2003	RAP2_day2_5	24.0	NA	hr	24.0	4.0	oral	multiple dose	dosing	solution	rapamycin	2.0	mg	Healthy volunteers of Table III: 2-mg daily doses on days 2 to 5; pharmacokinetics on the last day.
+Zimmerman2003	RAP2_study1	NA	NA	NA	NA	NA	oral	multiple dose	dosing	solution	rapamycin	1.95	mg	2 mg/day regimen of sirolimus oral solution, 4 h after cyclosporine; dose of Table III (mg/d), given once daily; time of the dose not reported.
+Zimmerman2003	RAP2_study2	NA	NA	NA	NA	NA	oral	multiple dose	dosing	solution	rapamycin	1.94	mg	2 mg/day regimen of sirolimus oral solution, 4 h after cyclosporine; dose of Table III (mg/d), given once daily; time of the dose not reported.
+Zimmerman2003	RAP6_day1	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	6.0	mg	Healthy volunteers of Table III: 6-mg dose on day 1 of a 5-day regimen.
+Zimmerman2003	RAP10	0.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	10.0	mg	2 mL of Rapamune Oral Solution (5 mg/mL) in 120 mL water, at approximately 08:00.
+Zimmerman2003	RAP10_4h_after	4.0	NA	hr	NA	NA	oral	single dose	dosing	solution	rapamycin	10.0	mg	Treatment RAPA 4 h after CsA, times relative to the cyclosporine dose: Rapamune Oral Solution 4 h after cyclosporine.

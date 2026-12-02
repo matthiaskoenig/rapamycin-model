@@ -1,56 +1,56 @@
-study	name	group	measurement_type	substance	choice	value	unit	comments
-Brattstrom2000	RAP_A03 _S1	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A1 _S1	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A1 _S2	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A1 _S3	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A1 _S4	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A1 _S5	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A1 _S6	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A3 _S1	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A3 _S2	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A3 _S3	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A3 _S4	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A3 _S5	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A3 _S6	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A5 _S1	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A5 _S2	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A5 _S3	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A5 _S4	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A5 _S5	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A5 _S6	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A8 _S1	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A8 _S2	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A8 _S3	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A8 _S4	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A8 _S5	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_A8 _S6	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C03 _S1	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C03 _S2	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C03 _S3	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C03 _S4	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C03 _S5	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C03 _S6	RAP_D03	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C1 _S1	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C1 _S2	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C1 _S3	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C1 _S4	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C1 _S5	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C1 _S6	RAP_D1	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C3 _S1	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C3 _S2	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C3 _S3	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C3 _S4	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C3 _S5	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C3 _S6	RAP_D3	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C5 _S1	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C5 _S2	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C5 _S3	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C5 _S4	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C5 _S5	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C5 _S6	RAP_D5	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C8 _S1	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C8 _S2	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C8 _S3	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C8 _S4	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C8 _S5	RAP_D8	species	NA	homo sapiens	NA	NA	NA
-Brattstrom2000	RAP_C8 _S6	RAP_D8	species	NA	homo sapiens	NA	NA	NA
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+Brattstrom2000	RAP_A1_S1	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A1_S2	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A1_S3	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A1_S4	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A1_S5	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A1_S6	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C1_S1	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C1_S2	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C1_S3	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C1_S4	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C1_S5	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C1_S6	RAP_D1	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A03_S1	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C03_S1	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C03_S2	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C03_S3	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C03_S4	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C03_S5	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C03_S6	RAP_D03	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A3_S1	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A3_S2	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A3_S3	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A3_S4	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A3_S5	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A3_S6	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C3_S1	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C3_S2	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C3_S3	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C3_S4	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C3_S5	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C3_S6	RAP_D3	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A5_S1	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A5_S2	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A5_S3	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A5_S4	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A5_S5	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A5_S6	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C5_S1	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C5_S2	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C5_S3	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C5_S4	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C5_S5	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C5_S6	RAP_D5	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A8_S1	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A8_S2	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A8_S3	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A8_S4	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A8_S5	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_A8_S6	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C8_S1	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C8_S2	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C8_S3	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C8_S4	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C8_S5	RAP_D8	NA	NA	NA	NA	NA	NA	NA
+Brattstrom2000	RAP_C8_S6	RAP_D8	NA	NA	NA	NA	NA	NA	NA

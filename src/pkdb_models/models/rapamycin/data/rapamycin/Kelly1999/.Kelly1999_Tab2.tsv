@@ -1,24 +1,24 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	min	max	cv	sd	se	unit	comments
-Kelly1999	all	21.0	RAP_L,  CSA	auc_end	rapamycin	blood	HPLC	12.0	hr	256.5	NA	NA	NA	70.2	NA	ng*hr/ml	NA
-Kelly1999	all	21.0	RAP_L,  CSA	cmin	rapamycin	blood	HPLC	NA	NA	8.9	NA	NA	NA	3.5	NA	ng/ml	NA
-Kelly1999	all	21.0	RAP_L,  CSA	cmax	rapamycin	blood	HPLC	NA	NA	37.1	NA	NA	NA	13.3	NA	ng/ml	NA
-Kelly1999	all	21.0	RAP_L,  CSA	tmax	rapamycin	blood	HPLC	NA	NA	2.2	NA	NA	NA	1.6	NA	hr	NA
-Kelly1999	all	21.0	RAP_L,  CSA	auc_end	cyclosporine	blood	HPLC	12.0	hr	3118.0	NA	NA	NA	1141.0	NA	ng*hr/ml	monoclonal antibody-based fluorescence polarization immunoassay
-Kelly1999	all	12.0	RAP_T2, CSA	auc_end	rapamycin	blood	HPLC	12.0	hr	205.8	NA	NA	NA	59.2	NA	ng*hr/ml	NA
-Kelly1999	all	12.0	RAP_T2, CSA	cmin	rapamycin	blood	HPLC	NA	NA	9.3	NA	NA	NA	2.3	NA	ng/ml	NA
-Kelly1999	all	12.0	RAP_T2, CSA	cmax	rapamycin	blood	HPLC	NA	NA	25.3	NA	NA	NA	8.8	NA	ng/ml	NA
-Kelly1999	all	12.0	RAP_T2, CSA	tmax	rapamycin	blood	HPLC	NA	NA	2.8	NA	NA	NA	1.5	NA	hr	NA
-Kelly1999	all	12.0	RAP_T2, CSA	bioavailability	rapamycin	blood	HPLC	NA	NA	88.8	NA	NA	NA	28.9	NA	dimensionless	NA
-Kelly1999	all	12.0	RAP_T2, CSA	auc_end	cyclosporine	blood	HPLC	12.0	hr	2303.0	NA	NA	NA	714.0	NA	ng*hr/ml	NA
-Kelly1999	all	21.0	RAP_T4, CSA	auc_end	rapamycin	blood	HPLC	12.0	hr	226.1	NA	NA	NA	90.6	NA	ng*hr/ml	NA
-Kelly1999	all	21.0	RAP_T4, CSA	cmin	rapamycin	blood	HPLC	NA	NA	10.9	NA	NA	NA	5.3	NA	ng/ml	NA
-Kelly1999	all	21.0	RAP_T4, CSA	cmax	rapamycin	blood	HPLC	NA	NA	24.9	NA	NA	NA	9.7	NA	ng/ml	NA
-Kelly1999	all	21.0	RAP_T4, CSA	tmax	rapamycin	blood	HPLC	NA	NA	3.2	NA	NA	NA	1.5	NA	hr	NA
-Kelly1999	all	21.0	RAP_T4, CSA	bioavailability	rapamycin	blood	HPLC	NA	NA	91.7	NA	NA	NA	42.3	NA	dimensionless	NA
-Kelly1999	all	21.0	RAP_T4, CSA	auc_end	cyclosporine	blood	HPLC	12.0	hr	2838.0	NA	NA	NA	1222.0	NA	ng*h/ml	NA
-Kelly1999	all	21.0	RAP_T8, CSA	auc_end	rapamycin	blood	HPLC	12.0	hr	224.4	NA	NA	NA	89.0	NA	ng*h/ml	NA
-Kelly1999	all	21.0	RAP_T8, CSA	cmin	rapamycin	blood	HPLC	NA	NA	11.0	NA	NA	NA	4.7	NA	ng/ml	NA
-Kelly1999	all	21.0	RAP_T8, CSA	cmax	rapamycin	blood	HPLC	NA	NA	26.7	NA	NA	NA	11.3	NA	ng/ml	NA
-Kelly1999	all	21.0	RAP_T8, CSA	tmax	rapamycin	blood	HPLC	NA	NA	2.5	NA	NA	NA	1.2	NA	hr	NA
-Kelly1999	all	21.0	RAP_T8, CSA	bioavailability	rapamycin	blood	HPLC	NA	NA	91.6	NA	NA	NA	41.6	NA	dimensionless	NA
-Kelly1999	all	21.0	RAP_T8, CSA	auc_end	cyclosporine	blood	HPLC	12.0	hr	2902.0	NA	NA	NA	1018.0	NA	ng*hr/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Kelly1999	all	NA	21	CSA,RAP_L	auc_end	sample mean	NA	cyclosporine	blood	FPIA	auc_end_cyclosporine_blood_CSA_RAP_L_all	12.0	hr	NA	3118.0	NA	1141.0	248.98661275926733	0.3659397049390635	NA	NA	NA	NA	NA	ng*hr/ml	CsA AUC0-12 over the 12-h dosing interval, trapezoidal rule; CsA by monoclonal fluorescence polarization immunoassay (TDx)
+Kelly1999	all	NA	21	CSA,RAP_L	auc_end	sample mean	NA	rapamycin	blood	HPLC	auc_end_rapamycin_blood_CSA_RAP_L_all	12.0	hr	NA	256.5	NA	70.2	15.318895894566666	0.2736842105263158	NA	NA	NA	NA	NA	ng*hr/ml	Abbreviated AUC0-12 of the 24-h dosing interval, trapezoidal rule
+Kelly1999	all	NA	21	CSA,RAP_L	cmax	sample mean	NA	rapamycin	blood	HPLC	cmax_rapamycin_blood_CSA_RAP_L_all	NA	NA	NA	37.1	NA	13.3	2.902297940138699	0.3584905660377359	NA	NA	NA	NA	NA	ng/ml	NA
+Kelly1999	all	NA	21	CSA,RAP_L	cmin	sample mean	NA	rapamycin	blood	HPLC	cmin_rapamycin_blood_CSA_RAP_L_all	NA	NA	NA	8.9	NA	3.5	0.7637626158259734	0.3932584269662921	NA	NA	NA	NA	NA	ng/ml	Trough concentration, observed
+Kelly1999	all	NA	21	CSA,RAP_L	tmax	sample mean	NA	rapamycin	blood	HPLC	tmax_rapamycin_blood_CSA_RAP_L_all	NA	NA	NA	2.2	NA	1.6	0.34914862437758787	0.7272727272727273	NA	NA	NA	NA	NA	hr	NA
+Kelly1999	all	NA	21	CSA,RAP_T4	auc_end	sample mean	NA	cyclosporine	blood	FPIA	auc_end_cyclosporine_blood_CSA_RAP_T4_all	12.0	hr	NA	2838.0	NA	1222.0	266.6622618683827	0.43058491895701195	NA	NA	NA	NA	NA	ng*hr/ml	CsA AUC0-12 over the 12-h dosing interval, trapezoidal rule; CsA by monoclonal fluorescence polarization immunoassay (TDx)
+Kelly1999	all	NA	21	CSA,RAP_T4	auc_end	sample mean	NA	rapamycin	blood	HPLC	auc_end_rapamycin_blood_CSA_RAP_T4_all	12.0	hr	NA	226.1	NA	90.6	19.770540855380908	0.4007076514816453	NA	NA	NA	NA	NA	ng*hr/ml	Abbreviated AUC0-12 of the 24-h dosing interval, trapezoidal rule
+Kelly1999	all	NA	21	CSA,RAP_T4	auc_end (ratio)	sample mean	NA	rapamycin	blood	HPLC	auc_end_ratio_rapamycin_blood_CSA_RAP_T4_all	12.0	hr	NA	91.7	NA	42.3	9.230616756982478	0.4612868047982551	NA	NA	NA	NA	NA	percent	Relative bioavailability of tablet RAPA at 4 weeks postconversion versus the reference treatment liquid RAPA (last liquid dose before conversion, CSA,RAP_L), ratio of AUC0-12 of the same patients, mean ± SD; footnote c: [(L-RAPA AUC0-12)/(T-RAPA AUC0-12)] x 100 as printed
+Kelly1999	all	NA	21	CSA,RAP_T4	cmax	sample mean	NA	rapamycin	blood	HPLC	cmax_rapamycin_blood_CSA_RAP_T4_all	NA	NA	NA	24.9	NA	9.7	2.116713535289126	0.3895582329317269	NA	NA	NA	NA	NA	ng/ml	NA
+Kelly1999	all	NA	21	CSA,RAP_T4	cmin	sample mean	NA	rapamycin	blood	HPLC	cmin_rapamycin_blood_CSA_RAP_T4_all	NA	NA	NA	10.9	NA	5.3	1.1565548182507597	0.4862385321100917	NA	NA	NA	NA	NA	ng/ml	Trough concentration, observed
+Kelly1999	all	NA	21	CSA,RAP_T4	tmax	sample mean	NA	rapamycin	blood	HPLC	tmax_rapamycin_blood_CSA_RAP_T4_all	NA	NA	NA	3.2	NA	1.5	0.3273268353539886	0.46875	NA	NA	NA	NA	NA	hr	NA
+Kelly1999	all	NA	21	CSA,RAP_T8	auc_end	sample mean	NA	cyclosporine	blood	FPIA	auc_end_cyclosporine_blood_CSA_RAP_T8_all	12.0	hr	NA	2902.0	NA	1018.0	222.14581226024026	0.3507925568573398	NA	NA	NA	NA	NA	ng*hr/ml	CsA AUC0-12 over the 12-h dosing interval, trapezoidal rule; CsA by monoclonal fluorescence polarization immunoassay (TDx)
+Kelly1999	all	NA	21	CSA,RAP_T8	auc_end	sample mean	NA	rapamycin	blood	HPLC	auc_end_rapamycin_blood_CSA_RAP_T8_all	12.0	hr	NA	224.4	NA	89.0	19.421392231003324	0.3966131907308378	NA	NA	NA	NA	NA	ng*hr/ml	Abbreviated AUC0-12 of the 24-h dosing interval, trapezoidal rule
+Kelly1999	all	NA	21	CSA,RAP_T8	auc_end (ratio)	sample mean	NA	rapamycin	blood	HPLC	auc_end_ratio_rapamycin_blood_CSA_RAP_T8_all	12.0	hr	NA	91.6	NA	41.6	9.077864233817284	0.4541484716157206	NA	NA	NA	NA	NA	percent	Relative bioavailability of tablet RAPA at 8 weeks postconversion versus the reference treatment liquid RAPA (last liquid dose before conversion, CSA,RAP_L), ratio of AUC0-12 of the same patients, mean ± SD; footnote c: [(L-RAPA AUC0-12)/(T-RAPA AUC0-12)] x 100 as printed
+Kelly1999	all	NA	21	CSA,RAP_T8	cmax	sample mean	NA	rapamycin	blood	HPLC	cmax_rapamycin_blood_CSA_RAP_T8_all	NA	NA	NA	26.7	NA	11.3	2.465862159666714	0.42322097378277157	NA	NA	NA	NA	NA	ng/ml	NA
+Kelly1999	all	NA	21	CSA,RAP_T8	cmin	sample mean	NA	rapamycin	blood	HPLC	cmin_rapamycin_blood_CSA_RAP_T8_all	NA	NA	NA	11.0	NA	4.7	1.0256240841091642	0.4272727272727273	NA	NA	NA	NA	NA	ng/ml	Trough concentration, observed
+Kelly1999	all	NA	21	CSA,RAP_T8	tmax	sample mean	NA	rapamycin	blood	HPLC	tmax_rapamycin_blood_CSA_RAP_T8_all	NA	NA	NA	2.5	NA	1.2	0.26186146828319085	0.48	NA	NA	NA	NA	NA	hr	NA
+Kelly1999	completers	NA	12	CSA,RAP_T2	auc_end	sample mean	NA	cyclosporine	blood	FPIA	auc_end_cyclosporine_blood_CSA_RAP_T2_completers	12.0	hr	NA	2303.0	NA	714.0	206.1140461006964	0.3100303951367781	NA	NA	NA	NA	NA	ng*hr/ml	CsA AUC0-12 over the 12-h dosing interval, trapezoidal rule; CsA by monoclonal fluorescence polarization immunoassay (TDx)
+Kelly1999	completers	NA	12	CSA,RAP_T2	auc_end	sample mean	NA	rapamycin	blood	HPLC	auc_end_rapamycin_blood_CSA_RAP_T2_completers	12.0	hr	NA	205.8	NA	59.2	17.089567968012926	0.28765792031098153	NA	NA	NA	NA	NA	ng*hr/ml	Abbreviated AUC0-12 of the 24-h dosing interval, trapezoidal rule
+Kelly1999	completers	NA	12	CSA,RAP_T2	auc_end (ratio)	sample mean	NA	rapamycin	blood	HPLC	auc_end_ratio_rapamycin_blood_CSA_RAP_T2_completers	12.0	hr	NA	88.8	NA	28.9	8.342711389790093	0.32545045045045046	NA	NA	NA	NA	NA	percent	Relative bioavailability of tablet RAPA at 2 weeks postconversion versus the reference treatment liquid RAPA (last liquid dose before conversion, CSA,RAP_L), ratio of AUC0-12 of the same patients, mean ± SD; footnote c: [(L-RAPA AUC0-12)/(T-RAPA AUC0-12)] x 100 as printed
+Kelly1999	completers	NA	12	CSA,RAP_T2	cmax	sample mean	NA	rapamycin	blood	HPLC	cmax_rapamycin_blood_CSA_RAP_T2_completers	NA	NA	NA	25.3	NA	8.8	2.5403411844343537	0.3478260869565218	NA	NA	NA	NA	NA	ng/ml	NA
+Kelly1999	completers	NA	12	CSA,RAP_T2	cmin	sample mean	NA	rapamycin	blood	HPLC	cmin_rapamycin_blood_CSA_RAP_T2_completers	NA	NA	NA	9.3	NA	2.3	0.6639528095680696	0.24731182795698922	NA	NA	NA	NA	NA	ng/ml	Trough concentration, observed
+Kelly1999	completers	NA	12	CSA,RAP_T2	tmax	sample mean	NA	rapamycin	blood	HPLC	tmax_rapamycin_blood_CSA_RAP_T2_completers	NA	NA	NA	2.8	NA	1.5	0.43301270189221935	0.5357142857142857	NA	NA	NA	NA	NA	hr	NA
