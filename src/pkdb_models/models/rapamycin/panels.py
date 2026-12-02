@@ -26,22 +26,22 @@ draw no band of the fit.
 The pages answer the questions of the model:
 
 - **Dose and food**: what does a single oral dose give, and what does a meal
-  change? The knobs are the dose (0 to 20 mg, every milligram, the doses of
-  the studies 0.5 to 20 mg as its stops, starting at 15 mg; the value axis of
-  a panel holds the curves of the whole range of the knob a reader moves, so
-  the range ends at the largest dose of the studies and the curve of the start
-  fills its axis) and the food (fasted, a light
-  breakfast and a high-fat meal, `FED` 0, 0.5 and 1 of `fasting_map`). 15 mg
+  change? The knobs are the dose (0 to 45 mg, every milligram, the doses of
+  the studies 0.5 to 42 mg as its stops, starting at 15 mg; the value axis of
+  a panel follows the drawn curves, so the curve of every dose fills its
+  axis) and the food (fasted, a light breakfast and a high-fat meal, `FED` 0,
+  0.5 and 1 of `fasting_map`). 15 mg
   fasted peak at 41.4 ng/ml after 1.5 hr with a terminal half-life of 69 hr; a
   high-fat meal lowers the peak to 37.7 ng/ml, delays it to 3.6 hr and raises
   the AUC over six days by 60 %. The data are the healthy fasted and fed arms
   without an interacting drug, which train the fit: Zimmerman1999 (15 mg,
   fasted and fed), Tortorici2013 (15 mg), Zha2022 (2 mg), Korth-Bradley2012 (5
   mg, the Rapamune tablet, its two figures), Leelahavanichkul2005 (6 mg),
-  Böttiger2001 and Zimmerman2003 (10 mg) and Tortorici2014 (20 mg). Left out
-  are Leung2006 (42 mg, above the range of the knob), Brattstrom2000 (doses per
-  body surface area of groups of their own) and BasaDenes2019 (a nano-amorphous
-  formulation, a limitation of the model).
+  Böttiger2001 and Zimmerman2003 (10 mg), Tortorici2014 (20 mg) and Leung2006
+  (42 mg of the oral solution, whose peak of 151 ng/ml the model reaches to
+  116 ng/ml). Left out are Brattstrom2000 (doses per body surface area of
+  groups of their own) and BasaDenes2019 (a nano-amorphous formulation, a
+  limitation of the model).
 - **CYP3A and drugs**: how do the genotypes of CYP3A4 and CYP3A5 and the
   drugs which inhibit or induce CYP3A and ABCB1 change the exposure? The knobs
   are the dose (as above, starting at 10 mg, the dose of the interaction
@@ -84,27 +84,32 @@ The pages answer the questions of the model:
   Rogers2008 (end stage renal disease after a gastric bypass) is a limitation.
 - **Repeated doses**: how do the dose and the regimen reach the steady state
   of the therapeutic drug monitoring? The knobs are the dose of every
-  administration (0 to 8 mg, every milligram, starting at the 3.6 mg once
-  daily of Kelly1999), the dosing (once or twice daily), the loading dose (none,
-  twice or three times the dose as the first dose; the label of Rapamune loads
-  with three times the daily dose, 6 mg and then 2 mg, or 15 mg and then 5 mg),
-  the comedication (cyclosporine of the transplant studies among the drugs),
-  the food and the CYP3A5 genotype. The panel of the first weeks gives the
+  administration (0 to 13 mg, every milligram, starting at the 3.6 mg once
+  daily of Kelly1999), the dosing (once or twice daily), the loading dose (the
+  first dose in mg in place of the dose of every administration: none, or the
+  6 mg and the 15 mg of the label of Rapamune, which loads with 6 mg and then
+  gives 2 mg daily, or up to 15 mg and then 5 mg daily), the comedication
+  (cyclosporine of the transplant studies among the drugs), the food and the
+  CYP3A5 genotype. Both panels draw the therapeutic range of the trough in
+  transplantation, 5 to 15 ng/ml (`Panel.bands`). The panel of the first weeks gives the
   doses of 13 days and the morning of day 14 (the 27 twice daily doses of
   Zimmerman1997, 14 once daily doses) and shows their wash out until day 20;
   the panel of the steady state shows the day after the last of 8 weeks of
   doses (Kelly1999), when the accumulation of rapamycin, whose half-life is
   about 3 days, is complete. At 3.6 mg once daily with cyclosporine the trough
   rises from 4.9 ng/ml after the first dose to 20.8 ng/ml on day 13 and is 21.7
-  ng/ml at the steady state, three times the dose as the first dose gives a
-  trough of 14.8 ng/ml after the first day; 2 mg once daily without
-  cyclosporine gives a trough of 3.7 ng/ml at the steady state, 1.8 ng/ml in
-  CYP3A5 *1/*1. The data are the dose groups of Zimmerman1997 (twice daily per
-  body surface area, cyclosporine 3 hr after rapamycin and a light breakfast;
-  its 6.5 mg/m2 group, 12.3 mg twice daily, is above the range of the knob) and
-  Kelly1999 (the solution and the tablet after 2, 4 and 8 weeks, cyclosporine
-  together with rapamycin), validation data. The doses are timed changes of
-  the oral dose (`PanelChange`), the first one multiplied by the loading dose,
+  ng/ml at the steady state, a loading dose of 15 mg gives a trough of 20.5
+  ng/ml after the first day. The regimen of the label, 6 mg and then 2 mg once
+  daily with cyclosporine together, reaches the range on the first day (a
+  trough of 8.2 ng/ml, 2.7 ng/ml without the loading dose) and stays in it,
+  12.1 ng/ml at the steady state; 2 mg once daily without cyclosporine gives a
+  trough of 3.7 ng/ml at the steady state, 1.8 ng/ml in CYP3A5 *1/*1. The data
+  are the dose groups of Zimmerman1997 (twice daily per body surface area,
+  0.5 to 6.5 mg/m2, cyclosporine 3 hr after rapamycin and a light breakfast)
+  and Kelly1999 (the solution and the tablet after 2, 4 and 8 weeks,
+  cyclosporine together with rapamycin), validation data. The first dose is a
+  derived target of the knobs (`FIRST_DOSE`, the loading dose where there is
+  one), every further dose a timed change of the oral dose (`PanelChange`),
   since the protocol of `PanelDosing` gives every dose alike.
 - **Whole-body model**: the body figure of the model, whose places open the
   time courses of the organs, the samples and the processes at the dose and
@@ -137,6 +142,7 @@ from sbmlsim.panel import (
     LinearConversion,
     PageScan,
     Panel,
+    PanelBand,
     PanelChange,
     PanelCurve,
     PanelData,
@@ -220,7 +226,9 @@ def series(
 # ---------------------------------------------------------------------------
 
 #: the single oral doses of the study data [mg], the stops of the dose knob
-SINGLE_DOSES = (0.5, 2.0, 5.0, 6.0, 10.0, 15.0, 20.0)
+SINGLE_DOSES = (0.5, 2.0, 5.0, 6.0, 10.0, 15.0, 20.0, 42.0)
+#: the largest single dose of the knob [mg], above the 42 mg of Leung2006
+SINGLE_DOSE_MAX = 45.0
 
 
 def dose_knob(default: float) -> Knob:
@@ -231,7 +239,7 @@ def dose_knob(default: float) -> Knob:
             the page.
 
     Returns:
-        The oral dose from 0 to 20 mg, every milligram, with the doses of the
+        The oral dose from 0 to 45 mg, every milligram, with the doses of the
         study data as its stops.
     """
     return Knob(
@@ -241,8 +249,8 @@ def dose_knob(default: float) -> Knob:
         unit="mg",
         kind="range",
         min=0.0,
-        max=20.0,
-        steps=21,
+        max=SINGLE_DOSE_MAX,
+        steps=int(SINGLE_DOSE_MAX) + 1,
         choices=tuple(Choice(label=mg(dose), value=dose) for dose in SINGLE_DOSES),
         default=default,
     )
@@ -613,6 +621,13 @@ DOSE_DATA = (
         "rapamycin_RAP20",
         {"dose": 20.0, "food": 0.0},
     ),
+    series(
+        "leung2006",
+        "Leung 2006",
+        "Leung2006_Fig2",
+        "rapamycin_blood",
+        {"dose": 42.0, "food": 0.0},
+    ),
 )
 
 DOSE_EARLY, DOSE_TERMINAL = blood_panels(
@@ -848,19 +863,25 @@ ZIMMERMAN1997_DOSES = {
     "RAP1_5": 1.5,
     "RAP2_5": 2.5,
     "RAP3_5": 3.5,
+    "RAP6_5": 6.5,
 }
 #: the daily dose of Kelly1999 [mg]
 KELLY1999_DOSE = 3.6
 
+#: the largest dose of every administration of the knob [mg], above the 12.3 mg
+#: of the 6.5 mg/m2 of Zimmerman1997
+MAINTENANCE_MAX = 13.0
+
+#: the dose of every administration, without a target: the first dose is the
+#: loading dose or this dose (`FIRST_DOSE`), every further dose adds it
 MAINTENANCE = Knob(
     id="maintenance",
     label="dose",
-    target="PODOSE_rap",
     unit="mg",
     kind="range",
     min=0.0,
-    max=8.0,
-    steps=9,
+    max=MAINTENANCE_MAX,
+    steps=int(MAINTENANCE_MAX) + 1,
     choices=(
         *(Choice(label=mg(value), value=value) for value in (1.0, 2.0, 5.0)),
         Choice(label=f"{mg(KELLY1999_DOSE)}, Kelly 1999", value=KELLY1999_DOSE),
@@ -874,20 +895,25 @@ MAINTENANCE = Knob(
     ),
     default=KELLY1999_DOSE,
 )
-#: the loading dose, a multiple of the maintenance dose: the label of
-#: Rapamune loads with three times the daily dose (6 mg and then 2 mg daily, or
-#: 15 mg and then 5 mg daily)
+#: the loading doses of the label of Rapamune [mg]: 6 mg and then 2 mg daily,
+#: or up to 15 mg and then 5 mg daily for a patient at high immunological risk
+LOADING_DOSES = (6.0, 15.0)
+#: the loading dose, the first dose in mg in place of the dose of the knob
+#: `maintenance`, none (0) by default
 LOADING = Knob(
     id="loading",
     label="loading dose",
+    unit="mg",
     kind="choice",
     choices=(
-        Choice(label="none", value=1.0),
-        Choice(label="twice the dose", value=2.0),
-        Choice(label="three times the dose", value=3.0),
+        Choice(label="none", value=0.0),
+        *(Choice(label=mg(dose), value=dose) for dose in LOADING_DOSES),
     ),
-    default=1.0,
+    default=0.0,
 )
+#: the first dose: the loading dose where there is one, else the dose of every
+#: administration
+FIRST_DOSE = "piecewise(loading, loading > 0, maintenance)"
 REGIMEN_COMEDICATION = comedication_knob(
     (NONE, CYCLOSPORINE, CYCLOSPORINE_APART, DILTIAZEM, RIFAMPIN, RITONAVIR)
 ).model_copy(update={"default": float(CYCLOSPORINE)})
@@ -918,9 +944,10 @@ STEADY_END = STEADY_DOSE + DAY
 def dose_changes(last: float, end: float) -> tuple[PanelChange, ...]:
     """Get the repeated doses of the two intervals, after the first dose.
 
-    The first dose is the loading dose or the maintenance dose (`REGIMEN_DOSE`),
-    every further dose adds the maintenance dose to the oral dose of the model
-    at its time, in the state before it, as `PanelDosing` does.
+    The first dose is the loading dose or the maintenance dose (`FIRST_DOSE`,
+    a derived target), every further dose adds the maintenance dose to the
+    oral dose of the model at its time, in the state before it, as
+    `PanelDosing` does.
 
     Args:
         last: the time of the last dose [min].
@@ -929,10 +956,7 @@ def dose_changes(last: float, end: float) -> tuple[PanelChange, ...]:
     Returns:
         The changes of both intervals, each for its choice of the knob.
     """
-    # the first dose is the maintenance dose of the knob times the loading
-    changes = [
-        PanelChange(time=0.0, target="PODOSE_rap", formula="loading * PODOSE_rap")
-    ]
+    changes = []
     for interval in INTERVALS.values():
         step = interval * HOUR
         k = 1
@@ -949,7 +973,8 @@ def dose_changes(last: float, end: float) -> tuple[PanelChange, ...]:
     return tuple(sorted(changes, key=lambda change: change.time))
 
 
-REGIMEN_DERIVED = DRUG_DERIVED
+#: the activities of the comedication and the first dose
+REGIMEN_DERIVED = {**DRUG_DERIVED, "PODOSE_rap": FIRST_DOSE}
 
 WEEKS_SIMULATION = PanelSimulation(
     end=WEEKS_END,
@@ -979,7 +1004,7 @@ ZIMMERMAN1997_DATA = tuple(
         {
             "maintenance": round(ZIMMERMAN1997_DOSES[key] * ZIMMERMAN1997_BSA, 3),
             "interval": INTERVALS["twice daily"],
-            "loading": 1.0,
+            "loading": 0.0,
             "comedication": float(CYCLOSPORINE_APART),
             "food": 0.5,
             "cyp3a5": 0.0,
@@ -990,6 +1015,7 @@ ZIMMERMAN1997_DATA = tuple(
         "RAP1_5": "blood_D1_5",
         "RAP2_5": "blood_D2_5A",
         "RAP3_5": "blood_D3_5",
+        "RAP6_5": "blood_D6_5",
     }.items()
 )
 KELLY1999_DATA = tuple(
@@ -1001,7 +1027,7 @@ KELLY1999_DATA = tuple(
         {
             "maintenance": KELLY1999_DOSE,
             "interval": INTERVALS["once daily"],
-            "loading": 1.0,
+            "loading": 0.0,
             "comedication": float(CYCLOSPORINE),
             "food": 0.0,
             "cyp3a5": 0.0,
@@ -1015,6 +1041,11 @@ KELLY1999_DATA = tuple(
     }.items()
 )
 
+#: the therapeutic range of the trough of rapamycin in whole blood [ng/ml], about
+#: 5 to 15 ng/ml in transplantation, drawn on the panels of repeated doses,
+#: whose troughs it is about
+THERAPEUTIC_RANGE = PanelBand(low=5.0, high=15.0, label="therapeutic range")
+
 WEEKS_PANEL = Panel(
     id="weeks",
     title="The first weeks",
@@ -1022,6 +1053,7 @@ WEEKS_PANEL = Panel(
     y_label=BLOOD_AXIS,
     knobs=REGIMEN_KNOBS,
     curves=(BLOOD,),
+    bands=(THERAPEUTIC_RANGE,),
     data=ZIMMERMAN1997_DATA,
     simulation=WEEKS_SIMULATION,
 )
@@ -1037,6 +1069,7 @@ STEADY_PANEL = Panel(
     # fluctuation between trough and peak as if the trough were zero
     y_min=0.0,
     x_max=24.0,
+    bands=(THERAPEUTIC_RANGE,),
     data=KELLY1999_DATA,
     simulation=STEADY_SIMULATION,
 )

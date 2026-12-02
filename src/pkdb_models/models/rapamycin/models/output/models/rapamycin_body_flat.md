@@ -1,6 +1,6 @@
 # Rapamycin body model
 
-Model `rapamycin_body`, SBML Level 3 Version 2, read from rapamycin\_body\_flat.xml, written by sbmlsim-core 0.63.0.
+Model `rapamycin_body`, SBML Level 3 Version 2, read from rapamycin\_body\_flat.xml, written by sbmlsim-core 0.64.0.
 
 Physiologically based pharmacokinetic (PBPK) model rapamycin (body model)
 

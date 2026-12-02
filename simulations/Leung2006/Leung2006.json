@@ -1,9 +1,9 @@
 {
   "experiment_id": "Leung2006",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin",
+  "base_path": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/home/mkoenig/git/rapamycin-model-release-0.7.0/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,

@@ -63,10 +63,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-02T08:41:03Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-02T15:49:18Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-02T08:41:03Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-02T15:49:18Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:is>
             <rdf:Bag>
@@ -91,7 +91,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
       <panels xmlns="https://sbmlsim.org/ns/panel/2">
         <panel id="dose_early" title="The first two days" subtitle="rapamycin in whole blood, a man of 73 kg" xLabel="time" yLabel="blood conc." xMax="48.0">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -99,6 +99,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -158,10 +159,15 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <at knob="dose" value="20.0"/>
             <at knob="food" value="0.0"/>
           </data>
+          <data id="leung2006" label="Leung 2006" curve="Carm_blood_rap" dataset="Leung2006_Fig2" x="time" y="mean" yerr="mean_sd">
+            <select column="label" value="rapamycin_blood"/>
+            <at knob="dose" value="42.0"/>
+            <at knob="food" value="0.0"/>
+          </data>
         </panel>
         <panel id="dose_terminal" title="The terminal phase" subtitle="rapamycin in whole blood, a man of 73 kg" xLabel="time" yLabel="blood conc." pk="True">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -169,6 +175,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -228,6 +235,11 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <at knob="dose" value="20.0"/>
             <at knob="food" value="0.0"/>
           </data>
+          <data id="leung2006" label="Leung 2006" curve="Carm_blood_rap" dataset="Leung2006_Fig2" x="time" y="mean" yerr="mean_sd">
+            <select column="label" value="rapamycin_blood"/>
+            <at knob="dose" value="42.0"/>
+            <at knob="food" value="0.0"/>
+          </data>
         </panel>
         <panel id="cyp3a_early" title="The first two days" subtitle="rapamycin in whole blood, a man of 73 kg" xLabel="time" yLabel="blood conc." xMax="48.0">
           <simulation end="28800.0" points="1920" xUnit="hr">
@@ -237,7 +249,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="LI__f_cyp3a4" formula="cyp3a4 * piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
             <derived target="LI__f_cyp3a5" formula="piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
           </simulation>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="10.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="10.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -245,6 +257,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="comedication" label="comedication" kind="choice" steps="5" default="0.0">
             <option label="none" value="0.0"/>
@@ -405,7 +418,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="LI__f_cyp3a4" formula="cyp3a4 * piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
             <derived target="LI__f_cyp3a5" formula="piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
           </simulation>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="10.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="10.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -413,6 +426,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="comedication" label="comedication" kind="choice" steps="5" default="0.0">
             <option label="none" value="0.0"/>
@@ -569,7 +583,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           <simulation end="18720.0" points="1560" xUnit="hr">
             <derived target="f_renal_function" formula="crcl / (125 * piecewise(1, cirrhosis &lt; 1, 1 - 0.3 * (cirrhosis - 1), cirrhosis &lt; 2, 0.7 - 0.34 * (cirrhosis - 2), cirrhosis &lt; 3, 0.36))"/>
           </simulation>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -577,6 +591,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="cirrhosis" label="cirrhosis" target="CP_severity" kind="range" min="0.0" max="3.0" steps="7" default="0.0">
             <option label="healthy" value="0.0"/>
@@ -613,7 +628,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           <simulation end="18720.0" points="1560" xUnit="hr">
             <derived target="f_renal_function" formula="crcl / (125 * piecewise(1, cirrhosis &lt; 1, 1 - 0.3 * (cirrhosis - 1), cirrhosis &lt; 2, 0.7 - 0.34 * (cirrhosis - 2), cirrhosis &lt; 3, 0.36))"/>
           </simulation>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -621,6 +636,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="cirrhosis" label="cirrhosis" target="CP_severity" kind="range" min="0.0" max="3.0" steps="7" default="0.0">
             <option label="healthy" value="0.0"/>
@@ -660,7 +676,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="GU__f_abcb1" formula="piecewise(0.4497478440771623, comedication == 1, 0.0, comedication == 2, 0.35011783506055394, comedication == 3, 3.5, comedication == 4, 1)"/>
             <derived target="LI__f_cyp3a4" formula="piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
             <derived target="LI__f_cyp3a5" formula="piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
-            <change time="0.0" target="PODOSE_rap" formula="loading * PODOSE_rap"/>
+            <derived target="PODOSE_rap" formula="piecewise(loading, loading &gt; 0, maintenance)"/>
             <change time="720.0" target="PODOSE_rap" formula="PODOSE_rap + maintenance">
               <at knob="interval" value="12.0"/>
             </change>
@@ -779,7 +795,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
               <at knob="interval" value="12.0"/>
             </change>
           </simulation>
-          <knob id="maintenance" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="8.0" steps="9" default="3.6">
+          <knob id="maintenance" label="dose" unit="mg" kind="range" min="0.0" max="13.0" steps="14" default="3.6">
             <option label="1 mg" value="1.0"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -788,15 +804,16 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="2.835 mg, 1.5 mg/m²" value="2.835"/>
             <option label="4.725 mg, 2.5 mg/m²" value="4.725"/>
             <option label="6.615 mg, 3.5 mg/m²" value="6.615"/>
+            <option label="12.285 mg, 6.5 mg/m²" value="12.285"/>
           </knob>
           <knob id="interval" label="dosing" unit="hr" kind="choice" steps="5" default="24.0">
             <option label="once daily" value="24.0"/>
             <option label="twice daily" value="12.0"/>
           </knob>
-          <knob id="loading" label="loading dose" kind="choice" steps="5" default="1.0">
-            <option label="none" value="1.0"/>
-            <option label="twice the dose" value="2.0"/>
-            <option label="three times the dose" value="3.0"/>
+          <knob id="loading" label="loading dose" unit="mg" kind="choice" steps="5" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="6 mg" value="6.0"/>
+            <option label="15 mg" value="15.0"/>
           </knob>
           <knob id="comedication" label="comedication" kind="choice" steps="5" default="2.0">
             <option label="none" value="0.0"/>
@@ -823,7 +840,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="blood_D0_5"/>
             <at knob="maintenance" value="0.945"/>
             <at knob="interval" value="12.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="3.0"/>
             <at knob="food" value="0.5"/>
             <at knob="cyp3a5" value="0.0"/>
@@ -832,7 +849,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="blood_D1_5"/>
             <at knob="maintenance" value="2.835"/>
             <at knob="interval" value="12.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="3.0"/>
             <at knob="food" value="0.5"/>
             <at knob="cyp3a5" value="0.0"/>
@@ -841,7 +858,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="blood_D2_5A"/>
             <at knob="maintenance" value="4.725"/>
             <at knob="interval" value="12.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="3.0"/>
             <at knob="food" value="0.5"/>
             <at knob="cyp3a5" value="0.0"/>
@@ -850,11 +867,21 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="blood_D3_5"/>
             <at knob="maintenance" value="6.615"/>
             <at knob="interval" value="12.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="3.0"/>
             <at knob="food" value="0.5"/>
             <at knob="cyp3a5" value="0.0"/>
           </data>
+          <data id="zimmerman1997_rap6_5" label="Zimmerman 1997" curve="Carm_blood_rap" dataset="Zimmerman1997_Fig1" x="time" y="mean" yerr="mean_sd">
+            <select column="label" value="blood_D6_5"/>
+            <at knob="maintenance" value="12.285"/>
+            <at knob="interval" value="12.0"/>
+            <at knob="loading" value="0.0"/>
+            <at knob="comedication" value="3.0"/>
+            <at knob="food" value="0.5"/>
+            <at knob="cyp3a5" value="0.0"/>
+          </data>
+          <band low="5.0" high="15.0" label="therapeutic range"/>
         </panel>
         <panel id="steady_state" title="A day at steady state" subtitle="rapamycin in whole blood, a man of 73 kg" xLabel="time" yLabel="blood conc." yMin="0.0" xMax="24.0">
           <simulation end="80640.0" points="200" xUnit="hr" output="times" timeShift="-79200.0" times="79200.0 79206.0 79212.0 79218.0 79224.0 79230.0 79236.0 79242.0 79248.0 79254.0 79260.0 79266.0 79272.0 79278.0 79284.0 79290.0 79296.0 79302.0 79308.0 79314.0 79320.0 79326.0 79332.0 79338.0 79344.0 79350.0 79356.0 79362.0 79368.0 79374.0 79380.0 79386.0 79392.0 79398.0 79404.0 79410.0 79416.0 79422.0 79428.0 79434.0 79440.0 79446.0 79452.0 79458.0 79464.0 79470.0 79476.0 79482.0 79488.0 79494.0 79500.0 79506.0 79512.0 79518.0 79524.0 79530.0 79536.0 79542.0 79548.0 79554.0 79560.0 79566.0 79572.0 79578.0 79584.0 79590.0 79596.0 79602.0 79608.0 79614.0 79620.0 79626.0 79632.0 79638.0 79644.0 79650.0 79656.0 79662.0 79668.0 79674.0 79680.0 79686.0 79692.0 79698.0 79704.0 79710.0 79716.0 79722.0 79728.0 79734.0 79740.0 79746.0 79752.0 79758.0 79764.0 79770.0 79776.0 79782.0 79788.0 79794.0 79800.0 79806.0 79812.0 79818.0 79824.0 79830.0 79836.0 79842.0 79848.0 79854.0 79860.0 79866.0 79872.0 79878.0 79884.0 79890.0 79896.0 79902.0 79908.0 79914.0 79920.0 79926.0 79932.0 79938.0 79944.0 79950.0 79956.0 79962.0 79968.0 79974.0 79980.0 79986.0 79992.0 79998.0 80004.0 80010.0 80016.0 80022.0 80028.0 80034.0 80040.0 80046.0 80052.0 80058.0 80064.0 80070.0 80076.0 80082.0 80088.0 80094.0 80100.0 80106.0 80112.0 80118.0 80124.0 80130.0 80136.0 80142.0 80148.0 80154.0 80160.0 80166.0 80172.0 80178.0 80184.0 80190.0 80196.0 80202.0 80208.0 80214.0 80220.0 80226.0 80232.0 80238.0 80244.0 80250.0 80256.0 80262.0 80268.0 80274.0 80280.0 80286.0 80292.0 80298.0 80304.0 80310.0 80316.0 80322.0 80328.0 80334.0 80340.0 80346.0 80352.0 80358.0 80364.0 80370.0 80376.0 80382.0 80388.0 80394.0 80400.0 80406.0 80412.0 80418.0 80424.0 80430.0 80436.0 80442.0 80448.0 80454.0 80460.0 80466.0 80472.0 80478.0 80484.0 80490.0 80496.0 80502.0 80508.0 80514.0 80520.0 80526.0 80532.0 80538.0 80544.0 80550.0 80556.0 80562.0 80568.0 80574.0 80580.0 80586.0 80592.0 80598.0 80604.0 80610.0 80616.0 80622.0 80628.0 80634.0 80640.0">
@@ -863,7 +890,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="GU__f_abcb1" formula="piecewise(0.4497478440771623, comedication == 1, 0.0, comedication == 2, 0.35011783506055394, comedication == 3, 3.5, comedication == 4, 1)"/>
             <derived target="LI__f_cyp3a4" formula="piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
             <derived target="LI__f_cyp3a5" formula="piecewise(1.1, comedication == 4, 0.05, comedication == 5, 1)"/>
-            <change time="0.0" target="PODOSE_rap" formula="loading * PODOSE_rap"/>
+            <derived target="PODOSE_rap" formula="piecewise(loading, loading &gt; 0, maintenance)"/>
             <change time="720.0" target="PODOSE_rap" formula="PODOSE_rap + maintenance">
               <at knob="interval" value="12.0"/>
             </change>
@@ -1363,7 +1390,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
               <at knob="interval" value="12.0"/>
             </change>
           </simulation>
-          <knob id="maintenance" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="8.0" steps="9" default="3.6">
+          <knob id="maintenance" label="dose" unit="mg" kind="range" min="0.0" max="13.0" steps="14" default="3.6">
             <option label="1 mg" value="1.0"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1372,15 +1399,16 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="2.835 mg, 1.5 mg/m²" value="2.835"/>
             <option label="4.725 mg, 2.5 mg/m²" value="4.725"/>
             <option label="6.615 mg, 3.5 mg/m²" value="6.615"/>
+            <option label="12.285 mg, 6.5 mg/m²" value="12.285"/>
           </knob>
           <knob id="interval" label="dosing" unit="hr" kind="choice" steps="5" default="24.0">
             <option label="once daily" value="24.0"/>
             <option label="twice daily" value="12.0"/>
           </knob>
-          <knob id="loading" label="loading dose" kind="choice" steps="5" default="1.0">
-            <option label="none" value="1.0"/>
-            <option label="twice the dose" value="2.0"/>
-            <option label="three times the dose" value="3.0"/>
+          <knob id="loading" label="loading dose" unit="mg" kind="choice" steps="5" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="6 mg" value="6.0"/>
+            <option label="15 mg" value="15.0"/>
           </knob>
           <knob id="comedication" label="comedication" kind="choice" steps="5" default="2.0">
             <option label="none" value="0.0"/>
@@ -1407,7 +1435,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="rapamycin_RAP_L_CSA"/>
             <at knob="maintenance" value="3.6"/>
             <at knob="interval" value="24.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="2.0"/>
             <at knob="food" value="0.0"/>
             <at knob="cyp3a5" value="0.0"/>
@@ -1416,7 +1444,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="rapamycin_RAP_T2_CSA"/>
             <at knob="maintenance" value="3.6"/>
             <at knob="interval" value="24.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="2.0"/>
             <at knob="food" value="0.0"/>
             <at knob="cyp3a5" value="0.0"/>
@@ -1425,7 +1453,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="rapamycin_RAP_T4_CSA"/>
             <at knob="maintenance" value="3.6"/>
             <at knob="interval" value="24.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="2.0"/>
             <at knob="food" value="0.0"/>
             <at knob="cyp3a5" value="0.0"/>
@@ -1434,15 +1462,16 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <select column="label" value="rapamycin_RAP_T8_CSA"/>
             <at knob="maintenance" value="3.6"/>
             <at knob="interval" value="24.0"/>
-            <at knob="loading" value="1.0"/>
+            <at knob="loading" value="0.0"/>
             <at knob="comedication" value="2.0"/>
             <at knob="food" value="0.0"/>
             <at knob="cyp3a5" value="0.0"/>
           </data>
+          <band low="5.0" high="15.0" label="therapeutic range"/>
         </panel>
         <panel id="lu" title="lung" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1450,6 +1479,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1463,7 +1493,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="lu_rap" title="rapamycin, lung" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1471,6 +1501,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1483,7 +1514,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="lu_rap_m" title="rapamycin metabolites, lung" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1491,6 +1522,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1501,7 +1533,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="he" title="heart" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1509,6 +1541,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1522,7 +1555,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="he_rap" title="rapamycin, heart" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1530,6 +1563,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1542,7 +1576,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="he_rap_m" title="rapamycin metabolites, heart" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1550,6 +1584,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1560,7 +1595,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="br" title="brain" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1568,6 +1603,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1581,7 +1617,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="br_rap" title="rapamycin, brain" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1589,6 +1625,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1601,7 +1638,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="br_rap_m" title="rapamycin metabolites, brain" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1609,6 +1646,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1619,7 +1657,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="li" title="liver" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1627,6 +1665,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1644,7 +1683,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="li_rap" title="rapamycin, liver" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1652,6 +1691,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1664,7 +1704,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="li_rap_m" title="rapamycin metabolites, liver" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1672,6 +1712,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1686,7 +1727,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="li_txt_MET__RAP2RX__rap____rap_m_by_CYP3A4__first_order_" title="RAP2RX, liver" xLabel="time" yLabel="flux">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1694,6 +1735,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1704,7 +1746,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="li_txt_MET__RAP2RX5__rap____rap_m_by_CYP3A5__first_order_" title="RAP2RX5, liver" xLabel="time" yLabel="flux">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1712,6 +1754,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1722,7 +1765,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="li_txt_TRA__RXBEX__rap_m_cell____bile__first_order_" title="RXBEX, liver" xLabel="time" yLabel="flux">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1730,6 +1773,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1740,7 +1784,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="ki" title="kidney" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1748,6 +1792,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1761,7 +1806,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="ki_rap" title="rapamycin, kidney" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1769,6 +1814,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1781,7 +1827,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="ki_rap_m" title="rapamycin metabolites, kidney" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1789,6 +1835,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1799,7 +1846,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="st" title="stomach" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1807,6 +1854,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1820,7 +1868,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="st_rap" title="rapamycin, stomach" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1828,6 +1876,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1840,7 +1889,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="st_rap_m" title="rapamycin metabolites, stomach" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1848,6 +1897,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1858,7 +1908,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="si" title="small intestine" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1866,6 +1916,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1877,7 +1928,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="si_rap" title="rapamycin, small intestine" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1885,6 +1936,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1895,7 +1947,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="si_rap_m" title="rapamycin metabolites, small intestine" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1903,6 +1955,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1913,7 +1966,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sp" title="spleen" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1921,6 +1974,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1934,7 +1988,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sp_rap" title="rapamycin, spleen" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1942,6 +1996,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1954,7 +2009,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sp_rap_m" title="rapamycin metabolites, spleen" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1962,6 +2017,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1972,7 +2028,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="pa" title="pancreas" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -1980,6 +2036,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -1993,7 +2050,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="pa_rap" title="rapamycin, pancreas" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2001,6 +2058,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2013,7 +2071,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="pa_rap_m" title="rapamycin metabolites, pancreas" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2021,6 +2079,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2031,7 +2090,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="mu" title="muscle" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2039,6 +2098,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2052,7 +2112,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="mu_rap" title="rapamycin, muscle" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2060,6 +2120,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2072,7 +2133,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="mu_rap_m" title="rapamycin metabolites, muscle" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2080,6 +2141,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2090,7 +2152,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sk" title="skin" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2098,6 +2160,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2111,7 +2174,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sk_rap" title="rapamycin, skin" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2119,6 +2182,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2131,7 +2195,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sk_rap_m" title="rapamycin metabolites, skin" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2139,6 +2203,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2149,7 +2214,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="ad" title="adipose tissue" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2157,6 +2222,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2170,7 +2236,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="ad_rap" title="rapamycin, adipose tissue" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2178,6 +2244,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2190,7 +2257,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="ad_rap_m" title="rapamycin metabolites, adipose tissue" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2198,6 +2265,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2208,7 +2276,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="bo" title="bone" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2216,6 +2284,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2229,7 +2298,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="bo_rap" title="rapamycin, bone" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2237,6 +2306,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2249,7 +2319,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="bo_rap_m" title="rapamycin metabolites, bone" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2257,6 +2327,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2267,7 +2338,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="go" title="gonads" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2275,6 +2346,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2288,7 +2360,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="go_rap" title="rapamycin, gonads" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2296,6 +2368,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2308,7 +2381,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="go_rap_m" title="rapamycin metabolites, gonads" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2316,6 +2389,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2326,7 +2400,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="blood" title="blood sample" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2334,6 +2408,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2349,7 +2424,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="blood_rap" title="rapamycin, blood sample" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2357,6 +2432,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2369,7 +2445,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="blood_rap_m" title="rapamycin metabolites, blood sample" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2377,6 +2453,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2389,7 +2466,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="blood_txt_OBS__arm_vein__the_observer_Carm_of_every_substance" title="blood sample" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2397,6 +2474,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2412,7 +2490,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="sample" title="blood sample" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2420,6 +2498,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2435,7 +2514,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="rap" title="rapamycin" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2443,6 +2522,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2455,7 +2535,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="rap_m" title="rapamycin metabolites" xLabel="time" yLabel="concentration">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2463,6 +2543,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2475,7 +2556,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="lumen_rapamycin" title="intestinal lumen, rapamycin" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2483,6 +2564,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2504,7 +2586,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="lumen_rapamycin_metabolites" title="intestinal lumen, rapamycin metabolites" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2512,6 +2594,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2533,7 +2616,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="lumen_rap" title="rapamycin, intestinal lumen" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2541,6 +2624,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2562,7 +2646,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="lumen_rap_m" title="rapamycin metabolites, intestinal lumen" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2570,6 +2654,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2591,7 +2676,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="urine_amount" title="urine" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2599,6 +2684,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2609,7 +2695,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="urine_rate" title="urine" xLabel="time" yLabel="rate">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2617,6 +2703,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2627,7 +2714,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="urine_rap_m_amount" title="rapamycin metabolites, urine" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2635,6 +2722,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2645,7 +2733,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="urine_rap_m_rate" title="rapamycin metabolites, urine" xLabel="time" yLabel="rate">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2653,6 +2741,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2663,7 +2752,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="feces" title="feces" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2671,6 +2760,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2682,7 +2772,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="feces_rap" title="rapamycin, feces" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2690,6 +2780,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>
@@ -2700,7 +2791,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
         </panel>
         <panel id="feces_rap_m" title="rapamycin metabolites, feces" xLabel="time" yLabel="amount">
           <simulation end="8640.0" points="1440" xUnit="hr"/>
-          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="20.0" steps="21" default="15.0">
+          <knob id="dose" label="dose" target="PODOSE_rap" unit="mg" kind="range" min="0.0" max="45.0" steps="46" default="15.0">
             <option label="0.5 mg" value="0.5"/>
             <option label="2 mg" value="2.0"/>
             <option label="5 mg" value="5.0"/>
@@ -2708,6 +2799,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="10 mg" value="10.0"/>
             <option label="15 mg" value="15.0"/>
             <option label="20 mg" value="20.0"/>
+            <option label="42 mg" value="42.0"/>
           </knob>
           <knob id="food" label="food" target="FED" kind="choice" steps="5" default="0.0">
             <option label="fasted" value="0.0"/>

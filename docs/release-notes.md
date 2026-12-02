@@ -1,5 +1,75 @@
 # Release notes
 
+## Release notes for rapamycin-model 0.7.1
+
+Made from pkdb_models 432233026f with pkpdsim 0.58.0.
+
+App: <https://matthiaskoenig.github.io/rapamycin-model/rapamycin_app.html>
+
+The changes since 0.7.0.
+
+### Core libraries
+
+pkpdsim 0.57.0 → 0.58.0 (latest 5 of 6):
+
+- **Requires sbmlsim 0.66.0 and sbmlsim-core 0.64.0.**
+- **`PKPDReleaseSettings` requires `data_license`**, the field of sbmlsim's `ReleaseSettings` without a default: `License.CC_BY_4_0` or `License.CC_BY_SA_4_0` of `sbmlsim.licenses` for a package whose data have a license of their own, `None` for none.
+- **The default app names the licenses of the release** (`PKPDModel.default_app` passes `Project.default_app_licenses()`, the data license among them) instead of the fixed `Models: CC BY-SA 4.0` and `Source code: MIT`; a model without release settings names no license.
+- **The anatomical figure draws the builds of the model** (`anatomy_figure(..., sexes=...)`, which `create_archive` passes, and the interactive figure): a model of one build shows its body alone, which carries both columns of labels, the blood sample and the intravenous dose, and the cards of the interactive figure give the reference volumes of the drawn builds only.
+- The examples of the cardiovascular system and of the lobes of the liver are exported again with sbmlsim-core 0.64.0: the runtime is the one of 0.64.0, the models and the trajectories are unchanged and the provenance names the new releases.
+
+sbmlsim 0.64.0 → 0.66.1 (latest 5 of 31):
+
+- **sbmlsim-web 0.11.6 is vendored** (from 0.11.4, [#829](https://github.com/matthiaskoenig/sbmlsim/pull/829), [#832](https://github.com/matthiaskoenig/sbmlsim/pull/832)).
+- **A bundle exported on windows has LF line ends** ([#832](https://github.com/matthiaskoenig/sbmlsim/pull/832)).
+- **Requires sbmlsim-core 0.64.0** (`sbmlsim-core>=0.64.0`, from 0.63.0): 0.63.0 lets the memories of wasm32 grow to 4 GiB, 0.63.1 queues a band of many draws instead of refusing it (up to 256 draws), and 0.64.0 reads `panelbundle/4` and answers `panel/2`.
+- **The payload of a panel is `panel/2`** (`sbmlsim.panel.CONTRACT`, from `panel/1`), with the field `bands` next to `curves` and `data`, always written.
+- **The exported bundle is `panelbundle/4`** (from `panelbundle/3`): every linear form of a change carries the field `when`, the condition of the knobs under which it applies (`null` when it always applies).
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.57.0 | 0.58.0 |
+| `pkpdutils` | 2.0.1 | 2.0.2 |
+| `sbmlsim` | 0.64.0 | 0.66.1 |
+| `sbmlsim-core` | 0.63.0 | 0.64.0 |
+
+2 other packages changed.
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.57.0 | 0.58.0 |
+| `pkpdutils` | 2.0.1 | 2.0.2 |
+| `pkpdutils-core` | 0.7.1 | 0.8.0 |
+| `pymetadata-core` | 0.4.0 | 0.5.0 |
+| `sbmlsim` | 0.64.0 | 0.66.1 |
+| `sbmlsim-core` | 0.63.0 | 0.64.0 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `rapamycin_body.xml`: changed, with the same species, reactions and parameter values
+- `rapamycin_body_flat.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for rapamycin-model 0.7.0
 
 Made from pkdb_models c685248cce with pkpdsim 0.57.0.
