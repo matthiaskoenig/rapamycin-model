@@ -35,12 +35,12 @@ The figures of the simulation experiments with the models of this release. Every
 <figure class="release-figure" data-figure="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_IV" data-figure-spec-src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_IV.spec.js"><img src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_IV.svg" alt="Fig_dose_dependency_rap_IV" loading="lazy"><figcaption><b>Fig_dose_dependency_rap_IV</b>: Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites 
  blood [nM], rapamycin metabolites 
 urine [μmol], rapamycin feces [μmol] and rapamycin metabolites 
-feces [μmol] over time [h] in 9 panels. Lines are the simulations of the model.</figcaption></figure>
+feces [μmol] over time [h] in 9 panels. Lines are the simulations of the model (2 mg IV, 5 mg IV, 10 mg IV, 15 mg IV, 20 mg IV and 40 mg IV).</figcaption></figure>
 
 <figure class="release-figure" data-figure="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_PO" data-figure-spec-src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_PO.spec.js"><img src="simulations/DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_PO.svg" alt="Fig_dose_dependency_rap_PO" loading="lazy"><figcaption><b>Fig_dose_dependency_rap_PO</b>: Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites 
  blood [nM], rapamycin metabolites 
 urine [μmol], rapamycin feces [μmol] and rapamycin metabolites 
-feces [μmol] over time [h] in 9 panels. Lines are the simulations of the model.</figcaption></figure>
+feces [μmol] over time [h] in 9 panels. Lines are the simulations of the model (2 mg PO, 5 mg PO, 10 mg PO, 15 mg PO, 20 mg PO and 40 mg PO).</figcaption></figure>
 
 ## Kelly1999
 
