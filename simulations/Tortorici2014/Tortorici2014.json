@@ -1,9 +1,9 @@
 {
   "experiment_id": "Tortorici2014",
   "engine": "core",
-  "base_path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin",
+  "base_path": "../../../src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "../../../src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,

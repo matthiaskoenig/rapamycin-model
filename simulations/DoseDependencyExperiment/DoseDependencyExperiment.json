@@ -1,9 +1,9 @@
 {
   "experiment_id": "DoseDependencyExperiment",
   "engine": "core",
-  "base_path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin",
+  "base_path": "../../../src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "../../../src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -14701,7 +14701,7 @@
         "legend_scope": "row",
         "fig_subplots_wspace": 0.4
       },
-      "caption": "Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites \n blood [nM], rapamycin metabolites \nurine [\u03bcmol], rapamycin feces [\u03bcmol] and rapamycin metabolites \nfeces [\u03bcmol] over time [h] in 9 panels. Lines are the simulations of the model.",
+      "caption": "Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites \n blood [nM], rapamycin metabolites \nurine [\u03bcmol], rapamycin feces [\u03bcmol] and rapamycin metabolites \nfeces [\u03bcmol] over time [h] in 9 panels. Lines are the simulations of the model (2 mg PO, 5 mg PO, 10 mg PO, 15 mg PO, 20 mg PO and 40 mg PO).",
       "subplots": [
         {
           "sid": null,
@@ -16967,7 +16967,7 @@
         "legend_scope": "row",
         "fig_subplots_wspace": 0.4
       },
-      "caption": "Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites \n blood [nM], rapamycin metabolites \nurine [\u03bcmol], rapamycin feces [\u03bcmol] and rapamycin metabolites \nfeces [\u03bcmol] over time [h] in 9 panels. Lines are the simulations of the model.",
+      "caption": "Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites \n blood [nM], rapamycin metabolites \nurine [\u03bcmol], rapamycin feces [\u03bcmol] and rapamycin metabolites \nfeces [\u03bcmol] over time [h] in 9 panels. Lines are the simulations of the model (2 mg IV, 5 mg IV, 10 mg IV, 15 mg IV, 20 mg IV and 40 mg IV).",
       "subplots": [
         {
           "sid": null,
