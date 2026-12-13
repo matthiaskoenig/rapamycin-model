@@ -1,9 +1,9 @@
 {
   "experiment_id": "DoseDependencyExperiment",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin",
+  "base_path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -14701,6 +14701,7 @@
         "legend_scope": "row",
         "fig_subplots_wspace": 0.4
       },
+      "caption": "Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites \n blood [nM], rapamycin metabolites \nurine [\u03bcmol], rapamycin feces [\u03bcmol] and rapamycin metabolites \nfeces [\u03bcmol] over time [h] in 9 panels. Lines are the simulations of the model.",
       "subplots": [
         {
           "sid": null,
@@ -16966,6 +16967,7 @@
         "legend_scope": "row",
         "fig_subplots_wspace": 0.4
       },
+      "caption": "Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites \n blood [nM], rapamycin metabolites \nurine [\u03bcmol], rapamycin feces [\u03bcmol] and rapamycin metabolites \nfeces [\u03bcmol] over time [h] in 9 panels. Lines are the simulations of the model.",
       "subplots": [
         {
           "sid": null,

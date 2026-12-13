@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -188,9 +204,13 @@ pre.code {
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* the figures of an experiment are thumbnails of one height, a click opens
-     a figure in full size */
-  #experiments figure img { height: 220px; object-fit: contain; }
+  /* the figures of an experiment one below the other in their own size, at
+     most the width of the page, so the legend entries and the points of an
+     interactive figure are read and hit as on the page of the experiment */
+  #experiments .grid { grid-template-columns: minmax(0, 1fr); }
+  #experiments figure img, #experiments figure svg {
+    width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto;
+  }
   .chip[data-kind="passed"][aria-pressed="true"] { background: var(--training); }
   .chip[data-kind="failed"][aria-pressed="true"] { background: var(--outlier); }
 </style>
@@ -224,19 +244,13 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">3 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_individuals.svg" alt="Fig1_individuals">
-        <figcaption>Fig1_individuals</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_dose.svg" alt="Fig1_dose">
-        <figcaption>Fig1_dose</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_food.svg" alt="Fig1_food">
-        <figcaption>Fig1_food</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_individuals" data-figure-spec-src="BasaDenes2019/BasaDenes2019_Fig1_individuals.spec.js">
+  <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_individuals.svg" alt="Fig1_individuals">
+        <figcaption><span class="mono">Fig1_individuals</span>: Rapamycin blood [nM] over time [h] in 5 panels (0.5 mg; 2 mg; 10 mg; 40 mg; 40 mg fed). Lines are the simulations of the model and markers the measured data.</figcaption></figure><figure data-figure="Fig1_dose" data-figure-spec-src="BasaDenes2019/BasaDenes2019_Fig1_dose.spec.js">
+  <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_dose.svg" alt="Fig1_dose">
+        <figcaption><span class="mono">Fig1_dose</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig1_food" data-figure-spec-src="BasaDenes2019/BasaDenes2019_Fig1_food.spec.js">
+  <img loading="lazy" src="BasaDenes2019/BasaDenes2019_Fig1_food.svg" alt="Fig1_food">
+        <figcaption><span class="mono">Fig1_food</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -244,11 +258,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Bottiger2001/Bottiger2001_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Bottiger2001/Bottiger2001_Fig1.spec.js">
+  <img loading="lazy" src="Bottiger2001/Bottiger2001_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -256,15 +268,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Brattstrom2000/Brattstrom2000_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Brattstrom2000/Brattstrom2000_Fig1_12h.svg" alt="Fig1_12h">
-        <figcaption>Fig1_12h</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Brattstrom2000/Brattstrom2000_Fig1.spec.js">
+  <img loading="lazy" src="Brattstrom2000/Brattstrom2000_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig1_12h" data-figure-spec-src="Brattstrom2000/Brattstrom2000_Fig1_12h.spec.js">
+  <img loading="lazy" src="Brattstrom2000/Brattstrom2000_Fig1_12h.svg" alt="Fig1_12h">
+        <figcaption><span class="mono">Fig1_12h</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -272,11 +280,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Kelly1999/Kelly1999_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Kelly1999/Kelly1999_Fig1.spec.js">
+  <img loading="lazy" src="Kelly1999/Kelly1999_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h] in 3 panels (week 2; week 4; week 8). Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -284,11 +290,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="KorthBradley2012/KorthBradley2012_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="KorthBradley2012/KorthBradley2012_Fig1.spec.js">
+  <img loading="lazy" src="KorthBradley2012/KorthBradley2012_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -296,15 +300,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Leelahavanichkul2005/Leelahavanichkul2005_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Leelahavanichkul2005/Leelahavanichkul2005_Tab3.svg" alt="Tab3">
-        <figcaption>Tab3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Leelahavanichkul2005/Leelahavanichkul2005_Fig1.spec.js">
+  <img loading="lazy" src="Leelahavanichkul2005/Leelahavanichkul2005_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data.</figcaption></figure><figure data-figure="Tab3" data-figure-spec-src="Leelahavanichkul2005/Leelahavanichkul2005_Tab3.spec.js">
+  <img loading="lazy" src="Leelahavanichkul2005/Leelahavanichkul2005_Tab3.svg" alt="Tab3">
+        <figcaption><span class="mono">Tab3</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -312,15 +312,13 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Leung2006/Leung2006_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Leung2006/Leung2006_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Leung2006/Leung2006_Fig2.spec.js">
+  <img loading="lazy" src="Leung2006/Leung2006_Fig2.svg" alt="Fig2">
+        <figcaption><span class="mono">Fig2</span>: Rapamycin blood [nM] and rapamycin plasma [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig1" data-figure-spec-src="Leung2006/Leung2006_Fig1.spec.js">
+  <img loading="lazy" src="Leung2006/Leung2006_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin and metabolites 
+ blood [nM] and rapamycin and metabolites 
+ plasma [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -328,11 +326,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Renders2007/Renders2007_Fig4.svg" alt="Fig4">
-        <figcaption>Fig4</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig4" data-figure-spec-src="Renders2007/Renders2007_Fig4.spec.js">
+  <img loading="lazy" src="Renders2007/Renders2007_Fig4.svg" alt="Fig4">
+        <figcaption><span class="mono">Fig4</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -340,11 +336,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Rogers2008/Rogers2008_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Rogers2008/Rogers2008_Fig1.spec.js">
+  <img loading="lazy" src="Rogers2008/Rogers2008_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -352,11 +346,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Tortorici2013/Tortorici2013_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Tortorici2013/Tortorici2013_Fig1.spec.js">
+  <img loading="lazy" src="Tortorici2013/Tortorici2013_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -364,11 +356,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Tortorici2014/Tortorici2014_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Tortorici2014/Tortorici2014_Fig1.spec.js">
+  <img loading="lazy" src="Tortorici2014/Tortorici2014_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -376,11 +366,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Wang2014/Wang2014_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Wang2014/Wang2014_Fig1.spec.js">
+  <img loading="lazy" src="Wang2014/Wang2014_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -388,11 +376,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zha2022/Zha2022_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Zha2022/Zha2022_Fig2.spec.js">
+  <img loading="lazy" src="Zha2022/Zha2022_Fig2.svg" alt="Fig2">
+        <figcaption><span class="mono">Fig2</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -400,15 +386,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zhang2017/Zhang2017_Fig1_CYP3A4.svg" alt="Fig1_CYP3A4">
-        <figcaption>Fig1_CYP3A4</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Zhang2017/Zhang2017_Fig1_CYP3A5.svg" alt="Fig1_CYP3A5">
-        <figcaption>Fig1_CYP3A5</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_CYP3A4" data-figure-spec-src="Zhang2017/Zhang2017_Fig1_CYP3A4.spec.js">
+  <img loading="lazy" src="Zhang2017/Zhang2017_Fig1_CYP3A4.svg" alt="Fig1_CYP3A4">
+        <figcaption><span class="mono">Fig1_CYP3A4</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig1_CYP3A5" data-figure-spec-src="Zhang2017/Zhang2017_Fig1_CYP3A5.spec.js">
+  <img loading="lazy" src="Zhang2017/Zhang2017_Fig1_CYP3A5.svg" alt="Fig1_CYP3A5">
+        <figcaption><span class="mono">Fig1_CYP3A5</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -416,11 +398,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zimmerman1997/Zimmerman1997_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Zimmerman1997/Zimmerman1997_Fig1.spec.js">
+  <img loading="lazy" src="Zimmerman1997/Zimmerman1997_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [d]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -428,11 +408,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zimmerman1999/Zimmerman1999_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Zimmerman1999/Zimmerman1999_Fig1.spec.js">
+  <img loading="lazy" src="Zimmerman1999/Zimmerman1999_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -440,11 +418,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zimmerman2003/Zimmerman2003_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Zimmerman2003/Zimmerman2003_Fig1.spec.js">
+  <img loading="lazy" src="Zimmerman2003/Zimmerman2003_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -452,15 +428,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zimmerman2005/Zimmerman2005_Tab2.svg" alt="Tab2">
-        <figcaption>Tab2</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Zimmerman2005/Zimmerman2005_Tab2_pk.svg" alt="Tab2_pk">
-        <figcaption>Tab2_pk</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Tab2" data-figure-spec-src="Zimmerman2005/Zimmerman2005_Tab2.spec.js">
+  <img loading="lazy" src="Zimmerman2005/Zimmerman2005_Tab2.svg" alt="Tab2">
+        <figcaption><span class="mono">Tab2</span>: Rapamycin blood [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Tab2_pk" data-figure-spec-src="Zimmerman2005/Zimmerman2005_Tab2_pk.spec.js">
+  <img loading="lazy" src="Zimmerman2005/Zimmerman2005_Tab2_pk.svg" alt="Tab2_pk">
+        <figcaption><span class="mono">Tab2_pk</span></figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -468,11 +440,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zimmerman2008/Zimmerman2008_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Zimmerman2008/Zimmerman2008_Fig1.spec.js">
+  <img loading="lazy" src="Zimmerman2008/Zimmerman2008_Fig1.svg" alt="Fig1">
+        <figcaption><span class="mono">Fig1</span>: Rapamycin blood [nM] over time [h]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -480,15 +450,17 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_PO.svg" alt="Fig_dose_dependency_rap_PO">
-        <figcaption>Fig_dose_dependency_rap_PO</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_IV.svg" alt="Fig_dose_dependency_rap_IV">
-        <figcaption>Fig_dose_dependency_rap_IV</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig_dose_dependency_rap_PO" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_PO.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_PO.svg" alt="Fig_dose_dependency_rap_PO">
+        <figcaption><span class="mono">Fig_dose_dependency_rap_PO</span>: Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites 
+ blood [nM], rapamycin metabolites 
+urine [μmol], rapamycin feces [μmol] and rapamycin metabolites 
+feces [μmol] over time [h] in 9 panels. Lines are the simulations of the model.</figcaption></figure><figure data-figure="Fig_dose_dependency_rap_IV" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_IV.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_rap_IV.svg" alt="Fig_dose_dependency_rap_IV">
+        <figcaption><span class="mono">Fig_dose_dependency_rap_IV</span>: Rapamycin blood [nM], rapamycin plasma [nM], rapamycin metabolites 
+ blood [nM], rapamycin metabolites 
+urine [μmol], rapamycin feces [μmol] and rapamycin metabolites 
+feces [μmol] over time [h] in 9 panels. Lines are the simulations of the model.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -496,63 +468,35 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">14 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__dose_scan.svg" alt="timecourse__dose_scan">
-        <figcaption>timecourse__dose_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__food_scan.svg" alt="timecourse__food_scan">
-        <figcaption>timecourse__food_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__hepatic_scan.svg" alt="timecourse__hepatic_scan">
-        <figcaption>timecourse__hepatic_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__renal_scan.svg" alt="timecourse__renal_scan">
-        <figcaption>timecourse__renal_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__cyp3a4_scan.svg" alt="timecourse__cyp3a4_scan">
-        <figcaption>timecourse__cyp3a4_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__cyp3a5_scan.svg" alt="timecourse__cyp3a5_scan">
-        <figcaption>timecourse__cyp3a5_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__pgp_scan.svg" alt="timecourse__pgp_scan">
-        <figcaption>timecourse__pgp_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_dose_scan.svg" alt="pk_dose_scan">
-        <figcaption>pk_dose_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_food_scan.svg" alt="pk_food_scan">
-        <figcaption>pk_food_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_hepatic_scan.svg" alt="pk_hepatic_scan">
-        <figcaption>pk_hepatic_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_renal_scan.svg" alt="pk_renal_scan">
-        <figcaption>pk_renal_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_cyp3a4_scan.svg" alt="pk_cyp3a4_scan">
-        <figcaption>pk_cyp3a4_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_cyp3a5_scan.svg" alt="pk_cyp3a5_scan">
-        <figcaption>pk_cyp3a5_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_pgp_scan.svg" alt="pk_pgp_scan">
-        <figcaption>pk_pgp_scan</figcaption>
-      </figure>
-    </div>
+<figure data-figure="timecourse__dose_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__dose_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__dose_scan.svg" alt="timecourse__dose_scan">
+        <figcaption><span class="mono">timecourse__dose_scan</span></figcaption></figure><figure data-figure="timecourse__food_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__food_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__food_scan.svg" alt="timecourse__food_scan">
+        <figcaption><span class="mono">timecourse__food_scan</span></figcaption></figure><figure data-figure="timecourse__hepatic_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__hepatic_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__hepatic_scan.svg" alt="timecourse__hepatic_scan">
+        <figcaption><span class="mono">timecourse__hepatic_scan</span></figcaption></figure><figure data-figure="timecourse__renal_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__renal_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__renal_scan.svg" alt="timecourse__renal_scan">
+        <figcaption><span class="mono">timecourse__renal_scan</span></figcaption></figure><figure data-figure="timecourse__cyp3a4_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__cyp3a4_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__cyp3a4_scan.svg" alt="timecourse__cyp3a4_scan">
+        <figcaption><span class="mono">timecourse__cyp3a4_scan</span></figcaption></figure><figure data-figure="timecourse__cyp3a5_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__cyp3a5_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__cyp3a5_scan.svg" alt="timecourse__cyp3a5_scan">
+        <figcaption><span class="mono">timecourse__cyp3a5_scan</span></figcaption></figure><figure data-figure="timecourse__pgp_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_timecourse__pgp_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_timecourse__pgp_scan.svg" alt="timecourse__pgp_scan">
+        <figcaption><span class="mono">timecourse__pgp_scan</span></figcaption></figure><figure data-figure="pk_dose_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_dose_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_dose_scan.svg" alt="pk_dose_scan">
+        <figcaption><span class="mono">pk_dose_scan</span></figcaption></figure><figure data-figure="pk_food_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_food_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_food_scan.svg" alt="pk_food_scan">
+        <figcaption><span class="mono">pk_food_scan</span></figcaption></figure><figure data-figure="pk_hepatic_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_hepatic_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_hepatic_scan.svg" alt="pk_hepatic_scan">
+        <figcaption><span class="mono">pk_hepatic_scan</span></figcaption></figure><figure data-figure="pk_renal_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_renal_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_renal_scan.svg" alt="pk_renal_scan">
+        <figcaption><span class="mono">pk_renal_scan</span></figcaption></figure><figure data-figure="pk_cyp3a4_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_cyp3a4_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_cyp3a4_scan.svg" alt="pk_cyp3a4_scan">
+        <figcaption><span class="mono">pk_cyp3a4_scan</span></figcaption></figure><figure data-figure="pk_cyp3a5_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_cyp3a5_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_cyp3a5_scan.svg" alt="pk_cyp3a5_scan">
+        <figcaption><span class="mono">pk_cyp3a5_scan</span></figcaption></figure><figure data-figure="pk_pgp_scan" data-figure-spec-src="RapamycinParameterScan/RapamycinParameterScan_pk_pgp_scan.spec.js">
+  <img loading="lazy" src="RapamycinParameterScan/RapamycinParameterScan_pk_pgp_scan.svg" alt="pk_pgp_scan">
+        <figcaption><span class="mono">pk_pgp_scan</span></figcaption></figure>    </div>
   </div>
   <p class="empty hidden" data-empty>No experiment matches the search.</p>
 </section>
@@ -560,10 +504,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 </main>
 
 <footer>
-<br>created by sbmlsim 0.66.1</footer>
+<br>created by sbmlsim 0.77.0</footer>
 
 <div id="lightbox"></div>
-
+<script src="figures.js" defer></script>
 <script>
 (function () {
   "use strict";

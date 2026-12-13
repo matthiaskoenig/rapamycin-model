@@ -1,9 +1,9 @@
 {
   "experiment_id": "Leung2006",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin",
+  "base_path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin",
   "data_path": [
-    "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/data/rapamycin"
+    "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/data/rapamycin"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
-        "path": "/home/mkoenig/git/rapamycin-model-release-0.7.1/repository/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "source": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
+        "path": "/datam2/worktrees/rapamycin-model-core-0.87/src/pkdb_models/models/rapamycin/models/output/models/rapamycin_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -375,6 +375,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "Rapamycin blood [nM] and rapamycin plasma [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -615,6 +616,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "Rapamycin and metabolites \n blood [nM] and rapamycin and metabolites \n plasma [nM] over time [h] in 2 panels. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
