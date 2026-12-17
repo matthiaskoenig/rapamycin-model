@@ -8421,8 +8421,8 @@ model *rapamycin_body()
   model hasTaxon "https://identifiers.org/taxonomy:9606"
   model hasProperty "https://identifiers.org/mamo:MAMO_0000046",
                     "https://identifiers.org/ncit:C15299"
-  model created "2026-12-13T21:45:39Z"
-  model modified "2026-12-13T21:45:39Z"
+  model created "2026-12-17T08:53:01Z"
+  model modified "2026-12-17T08:53:01Z"
   model creator1.givenName "Monika"
   model creator1.familyName "Jesionek"
   model creator1.organization "Faculty of Pharmacy, Jagiellonian University Medical College, Krakow, Poland"
